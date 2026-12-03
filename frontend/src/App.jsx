@@ -14,11 +14,12 @@ import SrsReview from "./panels/SrsReview";
 import HomePage from "./panels/HomePage";
 import SyncPanel from "./panels/SyncPanel";
 import VerbsPanel from "./panels/VerbsPanel";
+import RoutePanel from "./panels/RoutePanel";
 import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState } from "./components/StateViews";
 
 // Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs"]);
+const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route"]);
 const PANEL_TITLES = {
   home: "Inicio",
   highlights: "Destacados",
@@ -27,6 +28,7 @@ const PANEL_TITLES = {
   srs: "Repaso diario",
   sync: "Sincronizar",
   verbs: "Verbos",
+  route: "Recorrido",
 };
 
 function scrollToSection(idx) {
@@ -228,6 +230,8 @@ export default function App() {
           <SrsReview />
         ) : current === "sync" ? (
           <SyncPanel />
+        ) : current === "route" ? (
+          <RoutePanel onSelectBlock={go} onGoToSection={goToSection} />
         ) : current === "verbs" ? (
           <VerbsPanel initialVerb={verbToOpen} />
         ) : !block ? (

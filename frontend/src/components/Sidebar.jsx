@@ -81,6 +81,7 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
       expanded !== "srs" &&
       expanded !== "verbs" &&
       expanded !== "sync" &&
+      expanded !== "route" &&
       !secCache[expanded]
     ) {
       api
@@ -226,6 +227,24 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
               />
             </svg>
             Inicio
+          </button>
+
+          <button
+            className={"nav-pin" + (current === "route" ? " current" : "")}
+            onClick={() => onSelectBlock("route")}
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <path
+                d="M6 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeDasharray="0"
+              />
+            </svg>
+            Recorrido
           </button>
 
           <button

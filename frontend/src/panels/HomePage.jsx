@@ -6,6 +6,7 @@ import { srsFromProgress, stats, earnedBadges } from "../srs";
 import { K_LAST_BLOCK, K_PLACEMENT } from "../keys";
 import SpeakButton from "../components/SpeakButton";
 import { audioEnabled } from "../audio/player";
+import { RouteStrip } from "./RoutePanel";
 
 function parse(raw) {
   try {
@@ -111,6 +112,8 @@ export default function HomePage({ index, onSelectBlock }) {
           </dl>
         </button>
       )}
+
+      <RouteStrip onOpen={() => onSelectBlock("route")} />
 
       <div className="home-grid">
         <section className="home-card">

@@ -1,0 +1,424 @@
+/* ============================================================
+   Recorrido — itinerario A1 → C1
+   Tarjetas de tinta (cards.css) unidas por un camino punteado
+   de cuaderno. Sin bloqueos ni puntos: solo dónde estás.
+   ============================================================ */
+
+.route { max-width: 860px; }
+
+/* ---------- Resumen del proceso ---------- */
+.route-summary {
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--hard);
+  padding: 1.2rem 1.3rem 1rem;
+  margin: 0 0 2rem;
+}
+.route-summary-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.8rem;
+  margin-bottom: 1rem;
+}
+.route-summary-main .home-card-tag { width: 100%; }
+.route-summary-pct {
+  font-family: var(--display);
+  font-size: 2.4rem;
+  line-height: 1;
+  font-weight: 600;
+}
+.route-summary-sub { color: var(--ink-soft); font-size: 0.92rem; }
+
+.route-legs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+.route-leg {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: var(--leg);
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-md);
+  box-shadow: var(--hard-sm);
+  padding: 0.55rem 0.6rem 0.6rem;
+  min-width: 0;
+}
+.route-leg.is-here { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--leg-tone), var(--hard-sm); }
+.route-leg-level {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.route-leg-name {
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+  line-height: 1.2;
+  min-height: 2.4em;
+}
+.route-leg-bar,
+.route-bar {
+  display: block;
+  height: 8px;
+  background: var(--surface);
+  border: 1.5px solid var(--edge);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.route-leg-bar > span,
+.route-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--leg-tone, var(--stage-tone));
+  transition: width 0.5s var(--ease-out);
+}
+.route-leg-pct { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-soft); }
+
+.route-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin: 0.9rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.route-legend > span { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+/* Marca de estado de un epígrafe */
+.route-mark {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid var(--edge);
+  background: var(--surface);
+  color: var(--ink);
+}
+.route-mark.is-done { background: var(--tone-mint); color: #fff; }
+.route-mark.is-started { background: linear-gradient(90deg, var(--tone-yellow) 50%, var(--surface) 50%); }
+.route-mark.is-read { border-style: dashed; border-color: var(--ink-faint); }
+
+/* ---------- Etapa ---------- */
+.route-stage { margin: 0 0 2.4rem; }
+.route-stage-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  background: var(--stage);
+  border: 2px solid var(--edge);
+  border-radius: var(--r-xl);
+  box-shadow: var(--hard);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.2rem;
+}
+.route-stage-level {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--stage-tone);
+  transform: rotate(-4deg);
+}
+.route-stage-kicker {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-soft);
+}
+.route-stage-text h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.45rem;
+  line-height: 1.15;
+  margin: 0.1rem 0 0.2rem;
+}
+.route-stage-text p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
+.route-stage-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1rem;
+  text-align: right;
+}
+.route-stage-meter strong { font-family: var(--mono); font-size: 1.4rem; line-height: 1; }
+.route-stage-meter span { font-size: 0.74rem; color: var(--ink-soft); white-space: nowrap; }
+.route-visa {
+  font-family: var(--hand);
+  font-size: 1.15rem !important;
+  color: var(--stamp) !important;
+  border: 1.5px solid var(--stamp);
+  border-radius: 6px;
+  padding: 0 0.4rem;
+  transform: rotate(-5deg);
+  margin-bottom: 0.25rem;
+}
+
+/* ---------- Paradas unidas por el camino ---------- */
+.route-stops {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 3.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+/* el camino: trazo punteado de cuaderno */
+.route-stops::before {
+  content: "";
+  position: absolute;
+  left: 1.15rem;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  border-left: 3px dashed color-mix(in srgb, var(--edge) 55%, transparent);
+}
+.route-stop { position: relative; }
+.route-node {
+  position: absolute;
+  left: -3.2rem;
+  top: 0.9rem;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--ink);
+  z-index: 1;
+}
+.route-stop.is-done .route-node { background: var(--tone-mint); color: #fff; }
+.route-stop.is-started .route-node { background: var(--stage); }
+.route-stop.is-here .route-node {
+  background: var(--stage-tone);
+  color: #fff;
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--stage-tone);
+}
+
+.route-card {
+  position: relative;
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--hard);
+  padding: 0.95rem 1.1rem 1rem;
+}
+.route-stop.is-here .route-card {
+  background: color-mix(in srgb, var(--stage) 45%, var(--surface));
+}
+.route-here {
+  position: absolute;
+  top: -0.85rem;
+  right: 1rem;
+  font-family: var(--hand);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--stamp);
+  background: var(--surface);
+  border: 1.5px solid var(--stamp);
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem 0.2rem;
+  transform: rotate(3deg);
+}
+.route-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.15rem;
+}
+.route-card-num,
+.route-card-state {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+.route-stop.is-done .route-card-state { color: var(--tone-mint); font-weight: 700; }
+.route-stop.is-started .route-card-state { color: var(--stage-tone); font-weight: 700; }
+.route-card-title {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.22rem;
+  line-height: 1.2;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.route-card-title:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.route-card-why { margin: 0.15rem 0 0.7rem; color: var(--ink-soft); font-size: 0.88rem; }
+.route-card-progress {
+  display: grid;
+  grid-template-columns: minmax(80px, 1fr) auto;
+  align-items: center;
+  gap: 0.8rem;
+}
+.route-card-nums { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-soft); white-space: nowrap; }
+.route-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 0.85rem;
+}
+.route-open {
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--stage);
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-sm);
+  box-shadow: var(--hard-sm);
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+  transition: transform 0.12s var(--ease), box-shadow 0.12s var(--ease);
+}
+.route-open:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--hard-c); }
+.route-open:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--hard-c); }
+.route-toggle {
+  font: inherit;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 0;
+  padding: 0.2rem 0;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.route-toggle:hover { color: var(--ink); }
+
+/* Epígrafes como renglones de cuaderno */
+.route-sections {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0.3rem 0 0;
+  border-top: 1.5px dashed color-mix(in srgb, var(--edge) 40%, transparent);
+}
+.route-sections button {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 0.45rem 0.2rem;
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.route-sections li:last-child button { border-bottom: 0; }
+.route-sections button:hover { background: color-mix(in srgb, var(--stage) 40%, transparent); }
+.route-sec-idx { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-faint); min-width: 2.6em; }
+.route-sec-title { flex: 1; min-width: 0; }
+.route-sec-level {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  color: var(--ink-soft);
+  border: 1px solid var(--line-strong);
+  border-radius: 99px;
+  padding: 0 0.4rem;
+  white-space: nowrap;
+}
+
+/* ---------- Consulta ---------- */
+.route-reference { margin: 0 0 2rem; }
+.route-reference-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.6rem;
+}
+.route-ref {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-align: left;
+  font: inherit;
+  color: var(--ink);
+  background: var(--tint-paper);
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-md);
+  box-shadow: var(--hard-sm);
+  padding: 0.8rem 0.95rem;
+  cursor: pointer;
+  transition: transform 0.12s var(--ease), box-shadow 0.12s var(--ease);
+}
+.route-ref:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--hard-c); }
+.route-ref-title { font-family: var(--display); font-weight: 600; font-size: 1.05rem; }
+.route-ref .route-card-why { margin: 0; }
+
+/* ---------- Tira en Inicio ---------- */
+.route-strip {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+  margin: 1.4rem 0 0;
+  text-align: left;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--hard);
+  padding: 0.9rem 1.1rem 1rem;
+  cursor: pointer;
+  transition: transform 0.12s var(--ease), box-shadow 0.12s var(--ease);
+}
+.route-strip:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--hard-c); }
+.route-strip-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.route-strip-count { font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+.route-strip-legs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
+.route-strip .route-leg { padding: 0.4rem 0.5rem 0.5rem; }
+.route-strip-cta { font-size: 0.86rem; font-weight: 600; color: var(--stamp); }
+
+@media (max-width: 640px) {
+  .route-legs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .route-legs > li:last-child { grid-column: 1 / -1; }
+  .route-stage-head { grid-template-columns: auto minmax(0, 1fr); }
+  .route-stage-meter {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  .route-stops { padding-left: 2.6rem; }
+  .route-stops::before { left: 0.9rem; }
+  .route-node { left: -2.6rem; width: 2rem; height: 2rem; font-size: 0.74rem; }
+  .route-card-progress { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
+  .route-strip-legs { gap: 0.3rem; }
+  .route-strip .route-leg { padding: 0.35rem 0.35rem 0.45rem; }
+}
