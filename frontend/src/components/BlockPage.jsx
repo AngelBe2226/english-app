@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import RichText from "./RichText";
 import SectionCard from "./SectionCard";
 import { useProgress } from "../progress";
+import { tintOf } from "../data/route";
 
 // Legend chips cycle through the role colors so each block's legend is
 // visually distinct even though the JSON only carries label + description.
@@ -32,7 +33,13 @@ export default function BlockPage({ block, onReset }) {
   const pct = total ? Math.round((correct / total) * 100) : 0;
 
   return (
-    <article className="block-page">
+    <article
+      className="block-page"
+      style={{
+        "--blk-tint": `var(--tint-${tintOf(block.block)})`,
+        "--blk-tone": `var(--tone-${tintOf(block.block)})`,
+      }}
+    >
       {/* Cabecera como tarjeta de embarque: cuerpo + talón troquelado. */}
       <header className="ticket">
         <div className="ticket-main">

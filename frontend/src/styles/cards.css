@@ -1,0 +1,289 @@
+/* ============================================================
+   Tarjetas de tinta — contorno marcado + sombra dura
+   Capa sobre "Pasaporte + Cuaderno": no cambia estructuras,
+   solo convierte los contenedores en tarjetas con contorno de
+   tinta, sombra sólida desplazada y superficies de color.
+   Se carga después de learn.css (y antes de mobile.css).
+   --blk-tint: color de la etapa del bloque (lo fija BlockPage).
+   ============================================================ */
+
+:root { --blk-tint: var(--tint-sky); --blk-tone: var(--tone-sky); }
+
+/* ---------- Base común de tarjeta ---------- */
+.ticket,
+.section-card,
+.home-card,
+.home-stats,
+.reading,
+.dialogue,
+.translate,
+.analysis,
+.exam-task,
+.srs-card,
+.hl-card,
+.tense-card,
+.placement-levelcard,
+.sync-card,
+.flash,
+.pq,
+.state-empty {
+  border: 2px solid var(--edge);
+  box-shadow: var(--hard);
+}
+
+/* Las tarjetas ya no "flotan" al pasar: la sombra dura es fija y tranquila */
+.section-card:hover,
+.flash:hover {
+  transform: none;
+  border-color: var(--edge);
+  box-shadow: var(--hard);
+}
+
+/* ---------- Cabecera de bloque (tarjeta de embarque) ---------- */
+.ticket { box-shadow: var(--hard-lg); overflow: visible; }
+.ticket-main {
+  background: var(--blk-tint);
+  border-radius: calc(var(--r-xl) - 2px) calc(var(--r-xl) - 2px) 0 0;
+}
+.ticket-stub { border-top: 2px dashed var(--edge); }
+.ticket-stub::before,
+.ticket-stub::after { border: 2px solid var(--edge); }
+.ticket-stub > div + div { border-left-color: color-mix(in srgb, var(--edge) 25%, transparent); }
+.ticket .block-kicker {
+  background: var(--surface);
+  border-style: solid;
+  border-color: var(--edge);
+  color: var(--ink);
+  box-shadow: var(--hard-sm);
+}
+
+/* ---------- Leyenda y progreso del bloque ---------- */
+.legend {
+  background: color-mix(in srgb, var(--blk-tint) 45%, var(--surface));
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.track {
+  height: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--edge);
+  box-shadow: none;
+}
+.track.big { height: 16px; }
+.track .fill {
+  background: var(--blk-tone);
+  border-radius: 0;
+  box-shadow: none;
+}
+.reset-btn {
+  border: 1.5px solid var(--edge);
+  color: var(--ink);
+  box-shadow: var(--hard-sm);
+}
+
+/* ---------- Epígrafes ---------- */
+.sec-idx {
+  background: var(--blk-tint);
+  color: var(--ink);
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-xs);
+  padding: 0.05rem 0.4rem;
+  box-shadow: var(--hard-sm);
+}
+.level-badge { border: 1.5px solid var(--edge); box-shadow: var(--hard-sm); }
+
+/* Regla: ficha de color con sello */
+.rule-box {
+  background: color-mix(in srgb, var(--blk-tint) 62%, var(--surface));
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.rule-box::before { display: none; }
+.rule-tag { background: var(--surface); }
+
+/* Notas: contorno de tinta y su color de siempre en el canto */
+.note:not(.note-tip) {
+  border: 1.5px solid var(--edge);
+  border-left: 6px solid var(--ink-faint);
+  box-shadow: var(--hard-sm);
+}
+.note-why:not(.note-tip),
+.note-emphasis { border-left-color: var(--iris); }
+.note-exception { border-left-color: var(--no); background: color-mix(in srgb, var(--tint-coral) 55%, var(--surface)); }
+/* El post-it conserva su celo, ahora con sombra dura */
+.note-tip { box-shadow: var(--hard-sm); border: 1.5px solid var(--edge); }
+
+/* Tablas */
+.table-wrap {
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  background: var(--surface);
+}
+.ref-table th {
+  background: color-mix(in srgb, var(--blk-tint) 70%, var(--surface));
+  border-bottom: 1.5px solid var(--edge);
+}
+
+/* ---------- Ejercicios ---------- */
+.quiz {
+  background: var(--surface);
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.opts button {
+  border: 1.5px solid var(--edge);
+  background: var(--tint-paper);
+  box-shadow: var(--hard-sm);
+  font-weight: 500;
+}
+.opts button:hover:not(:disabled) {
+  border-color: var(--edge);
+  background: var(--blk-tint);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--hard-c);
+}
+.opts button:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--hard-c);
+}
+.opts button.correct {
+  background: var(--tint-mint);
+  border-color: var(--edge);
+  color: var(--ink);
+  box-shadow: var(--hard-sm), inset 0 0 0 1.5px var(--ok);
+}
+.opts button.wrong {
+  background: var(--tint-coral);
+  border-color: var(--edge);
+  color: var(--ink);
+  text-decoration: line-through;
+  text-decoration-color: var(--no);
+}
+.opts button:disabled:not(.correct):not(.wrong) { opacity: 0.6; box-shadow: none; }
+
+/* Escritura: el papel pautado con contorno */
+.produce textarea { border: 1.5px solid var(--edge); box-shadow: var(--hard-sm); }
+
+/* ---------- Botones primarios: pulsables ---------- */
+.placement-start,
+.exam-check,
+.srs-show,
+.produce .save {
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  transition: transform 0.12s var(--ease), box-shadow 0.12s var(--ease);
+}
+.placement-start:hover,
+.exam-check:hover,
+.srs-show:hover,
+.produce .save:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--hard-c);
+  filter: none;
+}
+.placement-start:active,
+.exam-check:active,
+.srs-show:active,
+.produce .save:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--hard-c);
+}
+
+/* ---------- Otras tarjetas de contenido ---------- */
+.dialogue { background: color-mix(in srgb, var(--tint-sky) 35%, var(--surface)); }
+.translate { background: color-mix(in srgb, var(--tint-mint) 35%, var(--surface)); }
+.analysis { background: color-mix(in srgb, var(--tint-lilac) 35%, var(--surface)); }
+.reading { background: var(--surface); }
+.pq { box-shadow: var(--hard-sm); border-width: 1.5px; }
+.pq:focus-within { box-shadow: var(--hard); border-color: var(--edge); }
+.pq-opt,
+.srs-btn,
+.ct-level,
+.ct-part,
+.rp-btn {
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.ct-level.active,
+.ct-part.active,
+.pq-opt.chosen,
+.rp-btn.active { border: 1.5px solid var(--edge); box-shadow: var(--hard-sm); }
+.placement-route-block {
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.placement-route-block:hover {
+  transform: translate(-1px, -1px);
+  border-color: var(--edge);
+  box-shadow: 3px 3px 0 var(--hard-c);
+}
+.srs-card { background: color-mix(in srgb, var(--tint-yellow) 40%, var(--surface)); }
+.srs-front { border: 1.5px solid var(--edge); }
+.hl-card:nth-child(4n + 1) { background: color-mix(in srgb, var(--tint-yellow) 45%, var(--surface)); }
+.hl-card:nth-child(4n + 2) { background: color-mix(in srgb, var(--tint-mint) 45%, var(--surface)); }
+.hl-card:nth-child(4n + 3) { background: color-mix(in srgb, var(--tint-sky) 45%, var(--surface)); }
+.hl-card:nth-child(4n + 4) { background: color-mix(in srgb, var(--tint-lilac) 45%, var(--surface)); }
+
+/* ---------- Inicio ---------- */
+.home-continue { --blk-tint: var(--tint-yellow); }
+.home-continue:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--hard-c); }
+.home-continue:active { transform: translate(2px, 2px); box-shadow: var(--hard); }
+.home-card { background: var(--surface); }
+.home-grid > .home-card:nth-child(1) { background: var(--tint-mint); }
+.home-grid > .home-card:nth-child(2) { background: var(--tint-sky); }
+.home-card-tag { color: var(--ink-soft); }
+.home-phrase.note-tip { box-shadow: var(--hard); }
+.home-stats {
+  border-style: solid;
+  background: var(--surface);
+  box-shadow: var(--hard-sm);
+}
+.home-stats > div + div { border-left-color: color-mix(in srgb, var(--edge) 25%, transparent); }
+.home-tool {
+  border: 1.5px solid var(--edge);
+  box-shadow: var(--hard-sm);
+}
+.home-tool:nth-child(1) { background: var(--tint-lilac); }
+.home-tool:nth-child(2) { background: var(--tint-coral); }
+.home-tool:nth-child(3) { background: var(--tint-yellow); }
+.home-tool:hover {
+  transform: translate(-1px, -1px);
+  border-color: var(--edge);
+  box-shadow: 3px 3px 0 var(--hard-c);
+}
+.home-tool-desc { color: var(--ink-soft); }
+
+/* ---------- Menú lateral ---------- */
+.nav-search-input { border: 1.5px solid var(--edge); }
+.nav-pin { border: 1.5px solid transparent; }
+.nav-pin:hover { border-color: var(--edge); color: var(--ink); }
+.nav-pin.current,
+.nav-row.current {
+  background: var(--tint-yellow);
+  border: 1.5px solid var(--edge);
+  color: var(--ink);
+  box-shadow: var(--hard-sm);
+}
+.nav-pin.current svg { color: var(--ink); }
+.nav-row.current::before { display: none; }
+.nav-row.current .nav-item,
+.nav-row.current .nav-num { color: var(--ink); }
+.nav-row.current:hover { background: var(--tint-yellow); }
+.brand-mark { border: 1.5px solid var(--edge); box-shadow: var(--hard-sm); }
+
+/* ---------- Pantallas pequeñas: sombras algo más cortas ---------- */
+@media (max-width: 560px) {
+  .ticket,
+  .section-card,
+  .home-card,
+  .reading,
+  .dialogue,
+  .translate,
+  .analysis,
+  .srs-card,
+  .hl-card,
+  .tense-card,
+  .flash,
+  .pq { box-shadow: 3px 3px 0 var(--hard-c); }
+  .ticket { box-shadow: var(--hard); }
+}

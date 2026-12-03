@@ -33,4 +33,22 @@ const searchIndex = index.map((item) => {
 });
 writeFileSync(join(OUT, "search-index.json"), JSON.stringify(searchIndex));
 
-console.log(`[bundle-content] ${files.length} archivos + search-index.json → public/content/`);
+// Índice ligero del recorrido: por epígrafe, sus preguntas [id, correcta],
+// para medir el avance sin descargar todos los bloques.
+const routeIndex = index.map((item) => {
+  const block = JSON.parse(readFileSync(join(SRC, `block_${item.block}.json`), "utf8"));
+  return {
+    block: item.block,
+    title: item.title || "",
+    sections: (block.sections || []).map((s) => ({
+      idx: s.idx,
+      title: s.title,
+      level: s.level || "",
+      quiz: (s.quiz || []).map((q) => [q.id, q.correctIndex]),
+      produce: s.produce?.id || null,
+    })),
+  };
+});
+writeFileSync(join(OUT, "route-index.json"), JSON.stringify(routeIndex));
+
+console.log(`[bundle-content] ${files.length} archivos + search-index.json + route-index.json → public/content/`);

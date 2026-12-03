@@ -41,6 +41,29 @@
   --tape:rgba(255,255,255,.6);
   --margin-red:rgba(205,84,62,.4);
 
+
+  /* ---- tarjetas de tinta: contorno + sombra dura (cuaderno con pegatinas) ---- */
+  --edge:#1C2640;
+  --hard-c:#1C2640;
+  --hard-sm:2px 2px 0 var(--hard-c);
+  --hard:4px 4px 0 var(--hard-c);
+  --hard-lg:6px 6px 0 var(--hard-c);
+  /* superficies de color (papel de colores) */
+  --tint-yellow:#FFE49A;
+  --tint-mint:#C6E9D3;
+  --tint-sky:#CFE0F5;
+  --tint-lilac:#DFD5F3;
+  --tint-coral:#F7CDBA;
+  --tint-sand:#EEDDBA;
+  --tint-paper:#FFFDF7;
+  /* tinta fuerte de cada color (números, nodos, barras) */
+  --tone-yellow:#B98A00;
+  --tone-mint:#24855A;
+  --tone-sky:#2C68AE;
+  --tone-lilac:#6650AE;
+  --tone-coral:#C2532D;
+  --tone-sand:#94692C;
+
   /* ---- paleta pedagógica ---- */
   --a1:#5C9A4E;
   --a2:#2E9187;
@@ -164,6 +187,22 @@
     --shadow-iris:0 8px 24px -8px rgba(229,138,94,.35);
 
     --ring:0 0 0 3px rgba(229,138,94,.4);
+
+    --edge:rgba(242,234,219,.72);
+    --hard-c:#04060B;
+    --tint-yellow:#3A3118;
+    --tint-mint:#16322A;
+    --tint-sky:#172941;
+    --tint-lilac:#251F40;
+    --tint-coral:#3B2219;
+    --tint-sand:#31281A;
+    --tint-paper:#1A2233;
+    --tone-yellow:#F0C54A;
+    --tone-mint:#5FCB96;
+    --tone-sky:#6FA8E8;
+    --tone-lilac:#A792EA;
+    --tone-coral:#F08A62;
+    --tone-sand:#D9AE6C;
   }
 }
 
@@ -219,6 +258,22 @@
   --shadow-iris:0 8px 24px -8px rgba(229,138,94,.35);
 
   --ring:0 0 0 3px rgba(229,138,94,.4);
+
+  --edge:rgba(242,234,219,.72);
+  --hard-c:#04060B;
+  --tint-yellow:#3A3118;
+  --tint-mint:#16322A;
+  --tint-sky:#172941;
+  --tint-lilac:#251F40;
+  --tint-coral:#3B2219;
+  --tint-sand:#31281A;
+  --tint-paper:#1A2233;
+  --tone-yellow:#F0C54A;
+  --tone-mint:#5FCB96;
+  --tone-sky:#6FA8E8;
+  --tone-lilac:#A792EA;
+  --tone-coral:#F08A62;
+  --tone-sand:#D9AE6C;
 }
 
 /* Compatibilidad: alias del token de sombra antiguo */

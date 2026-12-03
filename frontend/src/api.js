@@ -51,6 +51,9 @@ export const api = {
       .then(json)
       .catch(() => fetch(staticUrl("content/search-index.json")).then(json)),
 
+  // Índice ligero del recorrido (epígrafes + preguntas), solo estático.
+  routeIndex: () => fetch(staticUrl("content/route-index.json")).then(json),
+
   getBlock: (block) =>
     fetch(`/api/blocks/${block}`)
       .then(json)
