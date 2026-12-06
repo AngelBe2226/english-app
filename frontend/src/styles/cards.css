@@ -398,3 +398,37 @@
 .route-strip:hover { box-shadow: var(--hard); background: var(--surface-2); }
 .nav-pin:hover { background: var(--surface-3); border-color: transparent; }
 .nav-pin.current:hover { border-color: var(--edge); background: var(--tint-yellow); }
+
+/* ---------- Botones de audio: pegatina pulsable ----------
+   Cuadrado redondeado con contorno de tinta, color de la etapa y sombra
+   dura. Al pulsar se hunde; mientras suena queda hundido y en tinta. */
+.speak-btn,
+.examples .ex-speak {
+  width: 1.85rem;
+  height: 1.85rem;
+  border: 1.5px solid var(--edge);
+  border-radius: 8px;
+  background: var(--blk-tint);
+  color: var(--ink);
+  box-shadow: var(--hard-sm);
+  transition: background 0.15s, color 0.15s, filter 0.15s, transform 0.1s, box-shadow 0.1s;
+}
+.examples .ex-speak { width: 1.7rem; height: 1.7rem; margin-left: 0.45rem; vertical-align: -2px; }
+.dlg-speak { width: 1.65rem; height: 1.65rem; }
+.speak-btn .speak-ico { width: 15px; height: 15px; }
+.speak-btn:hover { border-color: var(--edge); filter: brightness(0.95); }
+.speak-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--hard-c);
+}
+.speak-btn.speaking {
+  background: var(--grad-iris);
+  border-color: var(--edge);
+  color: #fff;
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--hard-c);
+}
+.speak-btn:focus-visible { outline: none; box-shadow: var(--hard-sm), var(--ring); }
+@media (max-width: 560px) {
+  .speak-btn, .examples .ex-speak { width: 2rem; height: 2rem; }
+}
