@@ -355,10 +355,13 @@
   background: none;
   clip-path: none;
 }
-.ticket-main::before { left: -14px; bottom: -14px; }
-.ticket-main::after { right: -14px; bottom: -14px; }
-.ticket-stub::before { left: -14px; top: -14px; }
-.ticket-stub::after { right: -14px; top: -14px; }
+/* Las coordenadas de un hijo absoluto parten del borde interior: se resta
+   el grosor del contorno (2px) para centrar el arco en la esquina exterior,
+   que es donde corta la máscara. */
+.ticket-main::before { left: -16px; bottom: -14px; }
+.ticket-main::after { right: -16px; bottom: -14px; }
+.ticket-stub::before { left: -16px; top: -16px; }
+.ticket-stub::after { right: -16px; top: -16px; }
 .home-continue:hover { box-shadow: none; transform: none; filter: drop-shadow(6px 6px 0 var(--hard-c)) brightness(0.98); }
 .home-continue:active { box-shadow: none; transform: translate(2px, 2px); filter: drop-shadow(3px 3px 0 var(--hard-c)); }
 @media (max-width: 560px) {
