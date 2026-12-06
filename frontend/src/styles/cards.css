@@ -307,3 +307,91 @@
 @media (max-width: 560px) {
   .examples li { padding: 0.6rem 2.6rem 0.65rem 0.8rem; }
 }
+
+/* ---------- Ticket con muescas reales (forma integrada) ----------
+   El contorno lo llevan las dos mitades; cada una recorta su cuarto de
+   círculo con mask y dibuja el arco con un anillo. La sombra dura sale
+   de un drop-shadow, que sigue la forma recortada. */
+.ticket,
+.home-continue.ticket {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(6px 6px 0 var(--hard-c));
+}
+.ticket-main,
+.ticket-stub {
+  position: relative;
+  border: 2px solid var(--edge);
+  --cut: radial-gradient(circle at 0 var(--ny), transparent 12px, #000 12.5px),
+         radial-gradient(circle at 100% var(--ny), transparent 12px, #000 12.5px);
+  -webkit-mask: var(--cut);
+  -webkit-mask-composite: source-in;
+  mask: var(--cut);
+  mask-composite: intersect;
+}
+.ticket-main {
+  --ny: 100%;
+  border-bottom: 0;
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+}
+.ticket-stub {
+  --ny: 0%;
+  border-top: 2px dashed var(--edge);
+  background: var(--surface);
+  border-radius: 0 0 var(--r-xl) var(--r-xl);
+}
+.ticket-main::before,
+.ticket-main::after,
+.ticket-stub::before,
+.ticket-stub::after {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  box-sizing: border-box;
+  border: 2px solid var(--edge);
+  border-radius: 50%;
+  background: none;
+  clip-path: none;
+}
+.ticket-main::before { left: -14px; bottom: -14px; }
+.ticket-main::after { right: -14px; bottom: -14px; }
+.ticket-stub::before { left: -14px; top: -14px; }
+.ticket-stub::after { right: -14px; top: -14px; }
+.home-continue:hover { box-shadow: none; transform: none; filter: drop-shadow(6px 6px 0 var(--hard-c)) brightness(0.98); }
+.home-continue:active { box-shadow: none; transform: translate(2px, 2px); filter: drop-shadow(3px 3px 0 var(--hard-c)); }
+@media (max-width: 560px) {
+  .ticket { box-shadow: none; filter: drop-shadow(4px 4px 0 var(--hard-c)); }
+}
+
+/* ---------- Hover tranquilo (como la app de alemán) ----------
+   Sin saltos: al pasar solo cambia el fondo o el contorno. */
+.opts button:hover:not(:disabled),
+.placement-start:hover,
+.exam-check:hover,
+.srs-show:hover,
+.produce .save:hover,
+.home-tool:hover,
+.route-open:hover,
+.route-ref:hover,
+.route-strip:hover,
+.placement-route-block:hover,
+.pq-opt:hover,
+.srs-btn:hover,
+.nav-pin:hover {
+  transform: none;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, filter 0.15s;
+}
+.opts button:hover:not(:disabled) { box-shadow: var(--hard-sm); background: var(--blk-tint); }
+.placement-start:hover,
+.exam-check:hover,
+.srs-show:hover,
+.produce .save:hover { box-shadow: var(--hard-sm); filter: brightness(1.12); }
+.home-tool:hover,
+.route-open:hover,
+.route-ref:hover,
+.placement-route-block:hover { box-shadow: var(--hard-sm); filter: brightness(0.97); }
+.route-strip:hover { box-shadow: var(--hard); background: var(--surface-2); }
+.nav-pin:hover { background: var(--surface-3); border-color: transparent; }
+.nav-pin.current:hover { border-color: var(--edge); background: var(--tint-yellow); }
