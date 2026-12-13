@@ -6,7 +6,8 @@
 #   - FRONTEND: reconstruye dist/ (que no va en git) cuando cambia el fuente del
 #     frontend, da igual si el cambio es local o llega por pull. Lo decide por
 #     huella del código (no por el diff del pull), así también refleja TUS
-#     ediciones en esta misma máquina.
+#     ediciones en esta misma máquina. Si cambian las DEPENDENCIAS
+#     (package-lock.json) o falta node_modules, instala antes de construir.
 #   - BACKEND: si el pull trae cambios de Python, reinicia el servidor.
 # Desatendido: si el rebase choca, aborta y solo deja aviso en el log.
 set -uo pipefail
@@ -19,6 +20,7 @@ cd "$REPO_DIR" || exit 1
 
 FRONT_DIR="$REPO_DIR/frontend"
 FRONT_MARKER="$FRONT_DIR/.dist-src-hash"   # huella del fuente ya construido (local, no va en git)
+DEPS_MARKER="$FRONT_DIR/.deps-hash"        # huella de las dependencias ya instaladas (local, no va en git)
 
 log() { echo "$(date '+%F %T') [auto-sync] $1"; }
 
@@ -58,6 +60,33 @@ resolve_npm() {
     return 1
 }
 
+# Instala las dependencias del frontend si cambió package-lock.json / package.json
+# (o si falta node_modules). Prefiere `npm ci` (instala exactamente lo del lock y
+# quita lo obsoleto); si no hay lock o `ci` falla, cae a `npm install`.
+install_deps_if_needed() {
+    local fp cur ok
+    fp="$( { shasum "$FRONT_DIR/package.json" "$FRONT_DIR/package-lock.json" 2>/dev/null; } | shasum | awk '{print $1}')"
+    cur="$(cat "$DEPS_MARKER" 2>/dev/null || true)"
+    if [ -d "$FRONT_DIR/node_modules" ] && [ "$fp" = "$cur" ]; then
+        return 0   # dependencias al día
+    fi
+    log "Dependencias del frontend cambiaron o faltan — instalando…"
+    ok=1
+    if [ -f "$FRONT_DIR/package-lock.json" ]; then
+        npm --prefix "$FRONT_DIR" ci >/tmp/english-app-sync-npm.log 2>&1 && ok=0
+    fi
+    if [ "$ok" != 0 ]; then
+        npm --prefix "$FRONT_DIR" install >/tmp/english-app-sync-npm.log 2>&1 && ok=0
+    fi
+    if [ "$ok" = 0 ]; then
+        echo "$fp" > "$DEPS_MARKER"
+        log "Dependencias instaladas."
+        return 0
+    fi
+    log "Fallo al instalar dependencias — detalle en /tmp/english-app-sync-npm.log"
+    return 1
+}
+
 # Huella estable del fuente del frontend (ignora node_modules y dist).
 frontend_fingerprint() {
     {
@@ -79,13 +108,7 @@ rebuild_frontend_if_changed() {
         log "Frontend cambió pero no encuentro npm/node — build omitido (instala Node o ajusta PATH)."
         return 1
     fi
-    if [ ! -d "$FRONT_DIR/node_modules" ]; then
-        log "Instalando dependencias del frontend (primera vez)…"
-        if ! npm --prefix "$FRONT_DIR" ci >/tmp/english-app-sync-npmci.log 2>&1; then
-            log "npm ci falló — detalle en /tmp/english-app-sync-npmci.log"
-            return 1
-        fi
-    fi
+    install_deps_if_needed || return 1
     log "Frontend cambió — reconstruyendo (npm run build)…"
     if npm --prefix "$FRONT_DIR" run build >/tmp/english-app-sync-build.log 2>&1; then
         echo "$fp" > "$FRONT_MARKER"
