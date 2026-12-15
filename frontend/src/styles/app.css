@@ -2721,3 +2721,124 @@ b.hl,
 .srs-group:hover { border-color: var(--iris); color: var(--iris); }
 .srs-group.active { background: var(--iris); border-color: var(--iris); color: #fff; }
 .srs-group-n { font-family: var(--mono); font-size: 0.7rem; opacity: 0.75; }
+
+/* ---- Logros (sellos del pasaporte) ---- */
+.ach { max-width: 860px; }
+.ach-sub { color: var(--ink-faint); line-height: 1.6; margin: 0 0 1.1rem; }
+.ach-summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1.4rem;
+}
+.ach-summary-big { font-family: var(--serif, Georgia, serif); font-size: 2.4rem; font-weight: 700; line-height: 1; }
+.ach-summary-big small { font-size: 1.1rem; color: var(--ink-faint); }
+.ach-summary-label { color: var(--ink-soft); }
+.ach-bar, .ach-progress-bar { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.ach-bar-fill, .ach-progress-bar > span { display: block; height: 100%; background: var(--iris); border-radius: 99px; }
+.ach-cat { margin-bottom: 1.4rem; }
+.ach-cat-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--iris);
+  margin: 0 0 0.6rem;
+}
+.ach-cat-title span { color: var(--ink-faint); }
+.ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 0.6rem; }
+.ach-stamp {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.2rem;
+  padding: 0.8rem 0.6rem 0.7rem;
+  border-radius: 12px;
+  border: 1.5px dashed var(--line-strong);
+  background: var(--surface);
+}
+.ach-stamp.earned {
+  border: 2px solid var(--iris);
+  background: color-mix(in srgb, var(--iris) 8%, var(--surface));
+  transform: rotate(-1.2deg);
+}
+.ach-stamp.earned:nth-child(2n) { transform: rotate(1deg); }
+.ach-icon { font-size: 1.9rem; line-height: 1.1; }
+.ach-stamp.locked .ach-icon { filter: grayscale(1); opacity: 0.45; }
+.ach-label { font-weight: 700; font-size: 0.92rem; }
+.ach-desc { font-size: 0.78rem; color: var(--ink-faint); line-height: 1.35; }
+.ach-ok {
+  margin-top: 0.25rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--iris);
+  border: 1.5px solid var(--iris);
+  border-radius: 4px;
+  padding: 0 0.3rem;
+}
+.ach-progress { width: 100%; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.4rem; margin-top: 0.3rem; }
+.ach-progress-bar { grid-column: auto; height: 5px; }
+.ach-progress-n { font-family: var(--mono); font-size: 0.66rem; color: var(--ink-faint); }
+.ach-new {
+  position: absolute;
+  top: -0.55rem;
+  right: -0.35rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--iris);
+  border-radius: 99px;
+  padding: 0.05rem 0.45rem;
+}
+.ach-stamp.just { animation: ach-pop 0.6s ease-out; }
+@keyframes ach-pop { 0% { transform: scale(0.7); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
+.srs-badges-all {
+  margin-left: auto;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: var(--iris);
+}
+.ach-toast {
+  position: fixed;
+  z-index: 60;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 330px;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  color: var(--ink);
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 0.7rem 0.9rem;
+  animation: ach-in 0.4s ease-out;
+}
+.ach-toast-icon { font-size: 2rem; }
+.ach-toast-text { display: flex; flex-direction: column; gap: 0.05rem; font-size: 0.85rem; }
+.ach-toast-text b { font-size: 1rem; }
+.ach-toast-kicker { font-family: var(--mono); font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--iris); }
+@keyframes ach-in { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (max-width: 700px) {
+  .ach-toast { left: 1rem; right: 1rem; bottom: calc(4.6rem + env(safe-area-inset-bottom)); max-width: none; }
+}

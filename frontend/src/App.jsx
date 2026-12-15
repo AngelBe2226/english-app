@@ -10,6 +10,8 @@ import Block15Page from "./panels/Block15Page";
 import HighlightsPanel from "./panels/HighlightsPanel";
 import PlacementTest from "./panels/PlacementTest";
 import CambridgeExam from "./panels/CambridgeExam";
+import AchievementsPanel from "./panels/AchievementsPanel";
+import AchievementToast from "./components/AchievementToast";
 import SrsReview from "./panels/SrsReview";
 import HomePage from "./panels/HomePage";
 import SyncPanel from "./panels/SyncPanel";
@@ -29,13 +31,14 @@ import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState } from "./components/StateViews";
 
 // Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture"]);
+const PANELS = new Set(["home", "achievements", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture"]);
 const PANEL_TITLES = {
   home: "Inicio",
   highlights: "Destacados",
   placement: "Test de nivel",
   cambridge: "Simulacro Cambridge",
   srs: "Repaso diario",
+  achievements: "Logros",
   sync: "Sincronizar",
   verbs: "Verbos",
   route: "Recorrido",
@@ -259,7 +262,9 @@ export default function App() {
         ) : current === "cambridge" ? (
           <CambridgeExam />
         ) : current === "srs" ? (
-          <SrsReview />
+          <SrsReview onOpenAchievements={() => go("achievements")} />
+        ) : current === "achievements" ? (
+          <AchievementsPanel />
         ) : current === "sync" ? (
           <SyncPanel />
         ) : current === "shadowing" ? (
@@ -290,6 +295,7 @@ export default function App() {
           <BlockPage block={block} onReset={handleReset} />
         )}
       </main>
+      <AchievementToast onOpen={() => go("achievements")} />
 
       {/* Pestañas inferiores (solo móvil): destinos frecuentes al alcance del pulgar */}
       <nav className="tabbar" aria-label="Navegación principal">

@@ -1,13 +1,15 @@
 import { useMemo, useRef, useState } from "react";
 import { DECK, DECK_GROUPS, deckFor } from "../data/deck";
-import { srsFromProgress, srsDiff, buildSession, rate, stats, earnedBadges } from "../srs";
+import { srsFromProgress, srsDiff, buildSession, rate, stats } from "../srs";
+import { evaluate } from "../achievements";
+import { Stamp } from "./AchievementsPanel";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
 
 // Repaso espaciado (SRS) con gamificación. Muestra el español, el alumno
 // intenta producir el inglés y lo comprueba al voltear; valora la tarjeta
 // (otra vez / bien / fácil) y el algoritmo programa el próximo repaso.
-export default function SrsReview() {
+export default function SrsReview({ onOpenAchievements }) {
   const byId = useMemo(() => {
     const m = {};
     for (const c of DECK) m[c.id] = c;
@@ -36,7 +38,7 @@ export default function SrsReview() {
 
   // Logros: los ya desbloqueados al abrir el panel se recuerdan para poder
   // animar solo los que se desbloqueen durante esta sesión.
-  const badges = earnedBadges(stAll);
+  const badges = evaluate(progress).filter((a) => a.cat === "Repaso diario");
   const initialEarned = useRef(null);
   if (initialEarned.current === null) {
     initialEarned.current = new Set(badges.filter((b) => b.earned).map((b) => b.id));
@@ -192,29 +194,20 @@ export default function SrsReview() {
 
       <section className="srs-badges">
         <h3 className="srs-badges-title">
-          Logros
+          Sellos del repaso
           <span className="srs-badges-count">
             {badges.filter((b) => b.earned).length}/{badges.length}
           </span>
+          {onOpenAchievements && (
+            <button className="srs-badges-all" onClick={onOpenAchievements}>
+              Ver todos los logros →
+            </button>
+          )}
         </h3>
-        <div className="srs-badge-grid">
-          {badges.map((b) => {
-            const isNew = b.earned && !initialEarned.current.has(b.id);
-            return (
-              <div
-                key={b.id}
-                className={
-                  "srs-badge" + (b.earned ? " earned" : " locked") + (isNew ? " just" : "")
-                }
-                title={`${b.label} — ${b.desc}${b.earned ? "" : " (bloqueado)"}`}
-              >
-                <span className="srs-badge-icon">{b.earned ? b.icon : "🔒"}</span>
-                <span className="srs-badge-label">{b.label}</span>
-                <span className="srs-badge-desc">{b.desc}</span>
-                {isNew && <span className="srs-badge-new">¡Nuevo!</span>}
-              </div>
-            );
-          })}
+        <div className="ach-grid">
+          {badges.map((b) => (
+            <Stamp key={b.id} a={b} isNew={b.earned && !initialEarned.current.has(b.id)} />
+          ))}
         </div>
       </section>
     </div>

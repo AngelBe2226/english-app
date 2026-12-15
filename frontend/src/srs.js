@@ -196,19 +196,3 @@ export function stats(deck, state, now = Date.now()) {
     goal: DAILY_GOAL,
   };
 }
-
-// Logros / insignias. Cada uno se desbloquea al cumplir su condición sobre las
-// estadísticas. earned() devuelve la lista con su estado para pintarlos.
-export const ACHIEVEMENTS = [
-  { id: "streak3", icon: "🔥", label: "En racha", desc: "3 días seguidos", test: (s) => s.bestStreak >= 3 },
-  { id: "streak7", icon: "⚡", label: "Semana perfecta", desc: "7 días seguidos", test: (s) => s.bestStreak >= 7 },
-  { id: "streak30", icon: "🏆", label: "Imparable", desc: "30 días seguidos", test: (s) => s.bestStreak >= 30 },
-  { id: "rev50", icon: "🌱", label: "Constante", desc: "50 repasos", test: (s) => s.totalReviews >= 50 },
-  { id: "rev200", icon: "🌳", label: "Veterano", desc: "200 repasos", test: (s) => s.totalReviews >= 200 },
-  { id: "master10", icon: "🧠", label: "Buena memoria", desc: "10 tarjetas dominadas", test: (s) => s.mastered >= 10 },
-  { id: "masterAll", icon: "👑", label: "Maestría", desc: "Mazo completo dominado", test: (s) => s.total > 0 && s.mastered >= s.total },
-];
-
-export function earnedBadges(st) {
-  return ACHIEVEMENTS.map((a) => ({ ...a, earned: !!a.test(st) }));
-}

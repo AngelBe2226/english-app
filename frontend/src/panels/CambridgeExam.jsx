@@ -2,6 +2,7 @@ import { Fragment, useMemo, useState } from "react";
 import { CAMBRIDGE, partMeta, matchesAny, READING_TYPES } from "../data/cambridge";
 import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
+import { useProgress } from "../progress";
 import { Explanations } from "../components/Quiz";
 
 const LEVELS = ["B2", "C1"];
@@ -20,6 +21,7 @@ export default function CambridgeExam() {
   const [partIndex, setPartIndex] = useState(0);
   const [resp, setResp] = useState({});
   const [checked, setChecked] = useState(false);
+  const { getVal, setVal } = useProgress();
 
   const task = CAMBRIDGE[level].parts[partIndex];
   const meta = partMeta(task.type);
@@ -215,7 +217,18 @@ export default function CambridgeExam() {
       </div>
 
       <div className="exam-actions">
-        <button className="exam-check" onClick={() => setChecked(true)}>
+        <button
+          className="exam-check"
+          onClick={() => {
+            setChecked(true);
+            // Mejor nota de cada parte (para los logros y el seguimiento).
+            const answered = Object.values(resp).some((v) => v != null && v !== "");
+            if (!answered) return;
+            const key = `cam:${level}-${task.part}`;
+            const pct = Math.round((correct / total) * 100);
+            if (pct > (Number(getVal(key)) || 0) || getVal(key) == null) setVal(key, String(pct));
+          }}
+        >
           Comprobar respuestas
         </button>
         <button

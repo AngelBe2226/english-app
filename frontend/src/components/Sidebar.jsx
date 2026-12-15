@@ -374,6 +374,23 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
             </svg>
             Repaso diario
           </button>
+
+          <button
+            className={"nav-pin" + (current === "achievements" ? " current" : "")}
+            onClick={() => onSelectBlock("achievements")}
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <path
+                d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z M8 21h8"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+            Logros
+          </button>
           <nav className="toc">{blocksOf("practice").map(chapter)}</nav>
           </div>
 

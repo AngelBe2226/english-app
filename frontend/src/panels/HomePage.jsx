@@ -3,7 +3,8 @@ import { useProgress } from "../progress";
 import { VOCAB } from "../data/vocab";
 import { DECK } from "../data/deck";
 import { ROUTES } from "../data/placement";
-import { srsFromProgress, stats, earnedBadges } from "../srs";
+import { srsFromProgress, stats } from "../srs";
+import { evaluate } from "../achievements";
 import { K_LAST_BLOCK, K_PLACEMENT } from "../keys";
 import SpeakButton from "../components/SpeakButton";
 import { audioEnabled } from "../audio/player";
@@ -48,7 +49,8 @@ export default function HomePage({ index, onSelectBlock }) {
   const blocksStarted = Object.keys(answeredByBlock).length;
 
   const srs = stats(DECK, srsFromProgress(progress));
-  const badgesEarned = earnedBadges(srs).filter((b) => b.earned).length;
+  const achList = evaluate(progress);
+  const badgesEarned = achList.filter((b) => b.earned).length;
   const placement = parse(getVal(K_PLACEMENT));
 
   const last = getVal(K_LAST_BLOCK);
@@ -177,7 +179,7 @@ export default function HomePage({ index, onSelectBlock }) {
         <div>
           <dt>Sellos</dt>
           <dd>
-            {badgesEarned}/{earnedBadges(srs).length}
+            {badgesEarned}/{achList.length}
           </dd>
         </div>
         <div>
