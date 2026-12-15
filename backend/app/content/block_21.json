@@ -19,6 +19,50 @@
       "title": "Recomendar qué ver y hacer",
       "level": "A2–B1",
       "rule": "Recomendar bien fideliza y llena excursiones. Fórmulas: <b class=\"hl\">I'd definitely recommend…</b>, <b class=\"hl\">If you have time, you should…</b>, <b class=\"hl\">A must-see is…</b>, <b class=\"hl\">It's well worth a visit.</b>. Personaliza según el huésped: <b class=\"hl\">Are you more into history, food or nature?</b>. Da un dato práctico con cada recomendación (horario, precio, cuánto se tarda): <b class=\"hl\">It's about a 10-minute walk.</b>",
+      "lesson": [
+        {
+          "def": "Recomendar bien llena excursiones y fideliza. <b>Pregunta primero</b> qué le gusta al huésped y después recomienda."
+        },
+        {
+          "table": {
+            "head": [
+              "Fuerza",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Muy fuerte",
+                "You really can't miss… · A must-see is…"
+              ],
+              [
+                "Fuerte",
+                "I'd definitely recommend…"
+              ],
+              [
+                "Media",
+                "It's well worth a visit. · If you have time, you should…"
+              ],
+              [
+                "Suave",
+                "You might enjoy… · It could be worth checking out…"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>worth + -ing</i>: <i>It's worth <b>visiting</b></i> (✗ <i>worth to visit</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.3",
+              "label": "Sugerir y aconsejar"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Un huésped pide recomendaciones",
       "dialogue": [
         {
@@ -230,6 +274,76 @@
       "title": "Direcciones y cómo llegar",
       "level": "A2–B1",
       "rule": "Dar direcciones claras es una habilidad clave. Verbos: <b class=\"hl\">go straight on, turn left/right, take the first turning, cross the square, go past…</b>. Puntos de referencia: <b class=\"hl\">on your left, opposite the bank, next to the church, at the end of the street</b>. Da distancia y tiempo: <b class=\"hl\">it's a five-minute walk</b>. Ofrece un mapa y confirma: <b class=\"hl\">Would you like me to mark it on a map?</b>",
+      "lesson": [
+        {
+          "def": "Dar direcciones claras: <b>verbo + punto de referencia</b>, paso a paso."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbos",
+              "Referencias"
+            ],
+            "rows": [
+              [
+                "go straight on / ahead",
+                "at the traffic lights"
+              ],
+              [
+                "turn left / right",
+                "at the roundabout"
+              ],
+              [
+                "take the first / second turning on the left",
+                "on the corner"
+              ],
+              [
+                "cross the square / the street",
+                "opposite the church"
+              ],
+              [
+                "go past the bank",
+                "next to / between…"
+              ],
+              [
+                "it's on your left / right",
+                "you can't miss it"
+              ]
+            ]
+          }
+        },
+        {
+          "scene": {
+            "title": "¿Cómo llego al museo?",
+            "lines": [
+              {
+                "en": "Go out of the hotel and turn right. Go straight on until you reach the square.",
+                "es": "Salga del hotel y gire a la derecha. Siga recto hasta la plaza."
+              },
+              {
+                "en": "Cross the square and take the second street on the left. The museum is opposite the park.",
+                "es": "Cruce la plaza y tome la segunda a la izquierda. El museo está enfrente del parque."
+              },
+              {
+                "en": "It's about a ten-minute walk.",
+                "es": "Son unos diez minutos andando."
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.3",
+              "label": "Preposiciones de movimiento"
+            },
+            {
+              "idx": "2.1",
+              "label": "Preposiciones de lugar"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Cómo llegar al museo",
       "dialogue": [
         {
@@ -449,6 +563,58 @@
       "title": "Transporte: taxi, bus, metro y traslados",
       "level": "B1",
       "rule": "Ayudar con el transporte evita problemas y quejas. Frases: <b class=\"hl\">Shall I call you a taxi?</b>, <b class=\"hl\">The bus stop is just outside.</b>, <b class=\"hl\">You'll need to change at…</b>, <b class=\"hl\">It runs every 20 minutes.</b>. Para traslados del hotel: <b class=\"hl\">We offer a shuttle to the airport.</b>. Informa de precio y duración: <b class=\"hl\">It takes about half an hour and costs around €25.</b>",
+      "lesson": [
+        {
+          "def": "Ayudar con el transporte evita problemas: <b>qué tomar, dónde, cuánto tarda y cuánto cuesta</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Necesidad",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Taxi",
+                "Shall I call you a taxi? It'll be here in five minutes."
+              ],
+              [
+                "Bus",
+                "The bus stop is just outside. Take the number 27."
+              ],
+              [
+                "Metro",
+                "Take line 3 and change at Sol."
+              ],
+              [
+                "Frecuencia",
+                "It runs every ten minutes."
+              ],
+              [
+                "Duración",
+                "It takes about 20 minutes to the airport."
+              ],
+              [
+                "Precio",
+                "A single ticket costs €2. · The fare is around €30."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>take</i> para transporte (<i>take the bus</i>); <i>get on / off</i> para subir y bajar; <i>by bus / by taxi</i> para el medio."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.10",
+              "label": "by car / on foot"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Cómo ir al aeropuerto",
       "dialogue": [
         {
@@ -668,6 +834,53 @@
       "title": "Reservar excursiones, entradas y mesa",
       "level": "B1",
       "rule": "El conserje gestiona reservas de todo tipo. Ofrece y confirma: <b class=\"hl\">Would you like me to book that for you?</b>, <b class=\"hl\">I can arrange a guided tour.</b>, <b class=\"hl\">Let me check availability.</b>. Confirma detalles (fecha, hora, número de personas) y da la logística: <b class=\"hl\">The tour leaves at nine from the lobby.</b>. Cierra por escrito: <b class=\"hl\">I'll print the confirmation for you.</b>",
+      "lesson": [
+        {
+          "def": "El conserje gestiona reservas de todo tipo: <b>ofrecer, comprobar, confirmar</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Paso",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Ofrecer",
+                "Would you like me to book that for you?"
+              ],
+              [
+                "Comprobar",
+                "Let me check availability for tomorrow."
+              ],
+              [
+                "Opciones",
+                "There's a tour at 10 or at 4. Which would you prefer?"
+              ],
+              [
+                "Datos",
+                "How many people will that be for?"
+              ],
+              [
+                "Confirmar",
+                "That's all booked. Here's your confirmation."
+              ],
+              [
+                "Recordatorio",
+                "The pick-up is at 9:15 at the main entrance."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.14",
+              "label": "Presente para horarios"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Reservando una excursión",
       "dialogue": [
         {
@@ -887,6 +1100,54 @@
       "title": "Emergencias y situaciones difíciles",
       "level": "B1–B2",
       "rule": "Cuando algo va mal (pasaporte perdido, robo, problema médico), tu calma es lo primero. Frases: <b class=\"hl\">Try not to worry — we'll help you.</b>, <b class=\"hl\">Let me call…</b>, <b class=\"hl\">I'll contact the police / a doctor right away.</b>. Recaba datos con claridad: <b class=\"hl\">When did you last have it?</b>, <b class=\"hl\">Are you hurt?</b>. Conoce los recursos: emergencias (112 en Europa), hospital, embajada, farmacia de guardia.",
+      "lesson": [
+        {
+          "def": "En una emergencia, tu <b>calma</b> es lo primero: tranquiliza, actúa y explica el siguiente paso."
+        },
+        {
+          "table": {
+            "head": [
+              "Situación",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Tranquilizar",
+                "Try not to worry — we'll help you."
+              ],
+              [
+                "Médica",
+                "I'll call a doctor right away. · Do you need an ambulance?"
+              ],
+              [
+                "Robo",
+                "Let me call the police. You'll need to file a report."
+              ],
+              [
+                "Pasaporte perdido",
+                "You should contact your embassy. I'll find the number for you."
+              ],
+              [
+                "Siguiente paso",
+                "Here's what we'll do next…"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "En Europa, el número de emergencias es el <b>112</b>; en EE. UU., el <b>911</b>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.8",
+              "label": "Obligación y consejo"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Un huésped pierde el pasaporte",
       "dialogue": [
         {
@@ -1106,6 +1367,53 @@
       "title": "Clima, consejos prácticos y despedida",
       "level": "A2–B1",
       "rule": "Los pequeños consejos marcan la diferencia. Clima: <b class=\"hl\">It's going to be sunny, so take sun cream.</b>, <b class=\"hl\">You might want an umbrella — it may rain later.</b>. Consejos prácticos: <b class=\"hl\">Shops close for lunch.</b>, <b class=\"hl\">Tap water is safe to drink.</b>, <b class=\"hl\">Keep your valuables safe.</b>. Y despide con calidez: <b class=\"hl\">Have a wonderful day.</b>, <b class=\"hl\">Enjoy the rest of your stay.</b>",
+      "lesson": [
+        {
+          "def": "Los pequeños consejos prácticos <b>marcan la diferencia</b>: tiempo, costumbres y seguridad."
+        },
+        {
+          "table": {
+            "head": [
+              "Tema",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Tiempo",
+                "It's going to be sunny, so take sun cream."
+              ],
+              [
+                "Lluvia",
+                "You might want an umbrella — it may rain later."
+              ],
+              [
+                "Costumbres",
+                "Shops usually close from 2 to 5. · People have dinner quite late here."
+              ],
+              [
+                "Seguridad",
+                "Keep an eye on your bag in crowded areas."
+              ],
+              [
+                "Despedida",
+                "Have a wonderful day! Let me know how it goes."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.9",
+              "label": "will / going to"
+            },
+            {
+              "idx": "10.7",
+              "label": "may / might"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Últimos consejos antes de salir",
       "dialogue": [
         {

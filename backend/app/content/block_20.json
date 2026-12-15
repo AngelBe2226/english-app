@@ -19,6 +19,51 @@
       "title": "Recibir y sentar al comensal",
       "level": "A2",
       "rule": "La acogida marca la experiencia. Fórmulas clave: <b class=\"hl\">Good evening, do you have a reservation?</b>, <b class=\"hl\">A table for how many?</b>, <b class=\"hl\">Follow me, please.</b>, <b class=\"hl\">Would this table be all right?</b>. Ofrece opciones (dentro/fuera, terraza) y anticipa necesidades: <b class=\"hl\">Can I take your coats?</b>. Registro cortés, con <b>please</b> y <b>sir/madam</b> cuando encaje. Entrega la carta con <b class=\"hl\">Here are the menus. I'll be right back to take your order.</b>",
+      "lesson": [
+        {
+          "def": "En sala, la acogida marca la experiencia: <b>saludo, reserva, mesa</b>, en ese orden."
+        },
+        {
+          "scene": {
+            "title": "Entrada al restaurante",
+            "lines": [
+              {
+                "en": "Good evening. Do you have a reservation?",
+                "es": "Buenas noches. ¿Tienen reserva?"
+              },
+              {
+                "en": "No, we don't. Do you have a table for two?",
+                "es": "No. ¿Tienen mesa para dos?"
+              },
+              {
+                "en": "Certainly. Would this table by the window be all right?",
+                "es": "Claro. ¿Les parece bien esta mesa junto a la ventana?"
+              },
+              {
+                "en": "Perfect, thank you.",
+                "es": "Perfecta, gracias."
+              },
+              {
+                "en": "Here are your menus. Your waiter will be with you shortly.",
+                "es": "Aquí tienen la carta. Enseguida viene su camarero."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Si hay espera: <i>There'll be a short wait of about 15 minutes. Would you like a drink at the bar in the meantime?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "20.2",
+              "label": "Tomar la comanda"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Llegada al restaurante",
       "dialogue": [
         {
@@ -239,6 +284,61 @@
       "title": "Tomar la comanda",
       "level": "A2–B1",
       "rule": "Para tomar nota: <b class=\"hl\">Are you ready to order?</b>, <b class=\"hl\">What would you like to start with?</b>, <b class=\"hl\">And for your main course?</b>. Recomienda con seguridad: <b class=\"hl\">I'd recommend…</b>, <b class=\"hl\">Our specialty is…</b>, <b class=\"hl\">Today's special is…</b>. Confirma y precisa: <b class=\"hl\">How would you like your steak?</b> (rare / medium / well done). Cierra repitiendo la comanda: <b class=\"hl\">So that's…</b> para evitar errores.",
+      "lesson": [
+        {
+          "def": "Tomar la comanda tiene un <b>orden</b>: bebidas, entrantes, principales y comprobación final."
+        },
+        {
+          "table": {
+            "head": [
+              "Fase",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Bebidas",
+                "Can I get you something to drink?"
+              ],
+              [
+                "Listos",
+                "Are you ready to order, or do you need a few more minutes?"
+              ],
+              [
+                "Entrante",
+                "What would you like to start with?"
+              ],
+              [
+                "Principal",
+                "And for your main course?"
+              ],
+              [
+                "Punto de la carne",
+                "How would you like your steak? — Rare / medium / well done."
+              ],
+              [
+                "Recomendar",
+                "I'd recommend the sea bass — it's very popular."
+              ],
+              [
+                "Comprobar",
+                "So that's one soup and two paellas. Anything else?"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "20.3",
+              "label": "Describir platos"
+            },
+            {
+              "idx": "22.2",
+              "label": "Pedir y ofrecer"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Tomando nota",
       "dialogue": [
         {
@@ -463,6 +563,61 @@
       "title": "Describir platos y maridaje",
       "level": "B1–B2",
       "rule": "Vender un plato es describirlo con apetito. Estructura: <b class=\"hl\">It's [tipo de plato] made with [ingredientes], served with [guarnición].</b> Usa adjetivos sensoriales: <b class=\"hl\">rich, tender, creamy, crispy, fresh, delicate</b>. Para el maridaje: <b class=\"hl\">It pairs beautifully with…</b>, <b class=\"hl\">I'd suggest a glass of…</b>. Y explica métodos de cocción: grilled, roasted, steamed, pan-fried, slow-cooked.",
+      "lesson": [
+        {
+          "def": "Vender un plato es <b>describirlo con apetito</b>: qué es, cómo se hace, con qué se sirve."
+        },
+        {
+          "formula": [
+            "It's",
+            "+",
+            "tipo de plato",
+            "+",
+            "made with…",
+            "+",
+            "served with…"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Cocción",
+              "Textura y sabor"
+            ],
+            "rows": [
+              [
+                "grilled, roasted, fried, stewed",
+                "crispy, tender, juicy, creamy"
+              ],
+              [
+                "baked, steamed, slow-cooked",
+                "rich, light, spicy, tangy"
+              ],
+              [
+                "marinated, smoked, cured",
+                "fresh, smoky, delicate"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Maridaje: <i>It goes really well with… / I'd pair it with a glass of Albariño.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "4.1",
+              "label": "Orden de adjetivos"
+            },
+            {
+              "idx": "8.1",
+              "label": "Pasiva"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Describiendo un plato y su vino",
       "dialogue": [
         {
@@ -681,6 +836,77 @@
       "title": "Alergias y dietas",
       "level": "B1",
       "rule": "La seguridad alimentaria es crítica: aquí no se improvisa. Pregunta siempre: <b class=\"hl\">Do you have any allergies or dietary requirements?</b>. Si el cliente avisa, confirma con precisión y verifica en cocina: <b class=\"hl\">Let me check with the kitchen.</b>. Nunca digas 'creo que no lleva…': confirma. Vocabulario clave: allergy, gluten-free, dairy-free, nut-free, vegetarian, vegan, contains traces of…",
+      "lesson": [
+        {
+          "def": "Las alergias son un asunto de <b>seguridad</b>: aquí no se improvisa ni se adivina."
+        },
+        {
+          "table": {
+            "head": [
+              "Pregunta / respuesta",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Preguntar",
+                "Do you have any allergies or dietary requirements?"
+              ],
+              [
+                "Confirmar",
+                "So you're allergic to nuts. I'll let the kitchen know."
+              ],
+              [
+                "No sabes",
+                "Let me check with the chef to be completely sure."
+              ],
+              [
+                "Contiene",
+                "I'm afraid this dish contains gluten."
+              ],
+              [
+                "Alternativa",
+                "We can prepare it without the sauce."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Vocabulario",
+            "head": [
+              "Inglés",
+              "Español"
+            ],
+            "rows": [
+              [
+                "nuts / peanuts",
+                "frutos secos / cacahuetes"
+              ],
+              [
+                "shellfish / seafood",
+                "marisco"
+              ],
+              [
+                "dairy",
+                "lácteos"
+              ],
+              [
+                "gluten-free",
+                "sin gluten"
+              ],
+              [
+                "vegan / vegetarian",
+                "vegano / vegetariano"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Nunca digas <i>I think it doesn't have nuts</i>. Si no estás seguro: <b>pregunta al chef</b>."
+          }
+        }
+      ],
       "dialogueTitle": "Un cliente con alergia",
       "dialogue": [
         {
@@ -900,6 +1126,50 @@
       "title": "Quejas en la mesa",
       "level": "B1–B2",
       "rule": "Una queja bien resuelta salva la velada. Igual que en recepción, aplica <b>LAST</b>: <b class=\"hl\">Listen, Apologise, Solve, Thank</b>. Frases: <b class=\"hl\">I'm so sorry about that.</b>, <b class=\"hl\">Let me take that back to the kitchen.</b>, <b class=\"hl\">I'll bring you a fresh one right away.</b>. Nunca discutas ni culpes al cliente. Compensa cuando proceda: <b class=\"hl\">This will be off your bill.</b>, <b class=\"hl\">Dessert is on the house.</b>",
+      "lesson": [
+        {
+          "def": "Una queja en la mesa bien resuelta <b>salva la velada</b>. Igual que en recepción: LAST."
+        },
+        {
+          "table": {
+            "head": [
+              "Queja",
+              "Respuesta"
+            ],
+            "rows": [
+              [
+                "My steak is overcooked.",
+                "I'm so sorry. Let me take that back and have the chef prepare a new one."
+              ],
+              [
+                "We've been waiting for 40 minutes.",
+                "I do apologize for the wait. Let me check on your order right away."
+              ],
+              [
+                "This isn't what I ordered.",
+                "I'm sorry about the mix-up. I'll bring the right dish immediately."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Un detalle compensa mucho: <i>The dessert is on the house.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "18.4",
+              "label": "Quejas en recepción"
+            },
+            {
+              "idx": "7.5",
+              "label": "do enfático"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Un plato mal preparado",
       "dialogue": [
         {
@@ -1111,6 +1381,47 @@
       "title": "La cuenta y la despedida",
       "level": "A2–B1",
       "rule": "El final deja la última impresión. Ofrece postre y café antes de la cuenta: <b class=\"hl\">Would you like to see the dessert menu?</b>, <b class=\"hl\">Can I get you any coffee?</b>. Para la cuenta: <b class=\"hl\">Would you like the bill?</b>, <b class=\"hl\">How would you like to pay?</b> (card / cash), <b class=\"hl\">Together or separately?</b>. Despide con calidez: <b class=\"hl\">Thank you, do come again.</b>. Sobre la propina, en muchos sitios ya va incluida: <b class=\"hl\">Service is included.</b>",
+      "lesson": [
+        {
+          "def": "El final deja la última impresión: postre, cuenta y despedida <b>sin prisas</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Fase",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Postre",
+                "Would you like to see the dessert menu?"
+              ],
+              [
+                "Café",
+                "Can I get you any coffee or tea?"
+              ],
+              [
+                "Cuenta",
+                "Here's your bill. — Could we have the check, please? (EE. UU.)"
+              ],
+              [
+                "Pago",
+                "Will you be paying by card or cash? · Would you like to split the bill?"
+              ],
+              [
+                "Despedida",
+                "Thank you for coming. We hope to see you again soon."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "<i>bill</i> (R. U.) = <i>check</i> (EE. UU.). Propina: <i>tip</i>; <i>service charge</i> = servicio incluido."
+          }
+        }
+      ],
       "dialogueTitle": "Cerrando la mesa",
       "dialogue": [
         {

@@ -19,6 +19,54 @@
       "title": "Descubrir necesidades",
       "level": "B1",
       "rule": "Vender empieza por <b>escuchar</b>, no por hablar. Usa <b class=\"hl\">preguntas abiertas</b> (empiezan por what, how, why, which) para que el cliente cuente sus necesidades: <b class=\"hl\">What are you looking for?</b>, <b class=\"hl\">How can we make this trip special?</b>, <b class=\"hl\">What's most important to you?</b>. Cualifica con tacto: presupuesto, fechas, para quién. Fórmulas corteses para preguntar: <b class=\"hl\">May I ask…?</b>, <b class=\"hl\">Could you tell me a little about…?</b>. Y demuestra escucha activa: <b class=\"hl\">So, if I understand correctly…</b>",
+      "lesson": [
+        {
+          "def": "Vender empieza por <b>escuchar</b>. Las preguntas abiertas hacen que el cliente te cuente lo que necesita."
+        },
+        {
+          "table": {
+            "head": [
+              "Abiertas (descubrir)",
+              "Cerradas (confirmar)"
+            ],
+            "rows": [
+              [
+                "What brings you to Madrid?",
+                "Is it a business trip?"
+              ],
+              [
+                "What's most important for you in a hotel?",
+                "Do you need parking?"
+              ],
+              [
+                "How do you usually spend your holidays?",
+                "Will you be travelling with children?"
+              ],
+              [
+                "Which areas are you interested in?",
+                "Is a sea view important?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Regla 70/30: el cliente habla el 70 %. Resume lo que oyes para demostrar que escuchas: <i>So, if I understand correctly, you're looking for…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.2",
+              "label": "Presentar beneficios"
+            },
+            {
+              "idx": "5.6",
+              "label": "Formación de preguntas"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Cualificando a un cliente",
       "dialogue": [
         {
@@ -230,6 +278,54 @@
       "title": "Presentar: características y beneficios",
       "level": "B1–B2",
       "rule": "No vendas características, vende <b>beneficios</b>: traduce cada dato en una ventaja para el cliente con <b class=\"hl\">which means…</b> o <b class=\"hl\">so you can…</b>. Ej.: 'The suite has a private terrace, <b>which means</b> you can enjoy breakfast with a sea view.' Usa <b class=\"hl\">superlativos</b> (the best, the most popular) y lenguaje sensorial para que se lo imagine. Conecta siempre con lo que descubriste: <b class=\"hl\">Based on what you told me…</b>",
+      "lesson": [
+        {
+          "def": "No vendas <b>características</b>, vende <b>beneficios</b>: traduce cada dato en una ventaja para ese cliente."
+        },
+        {
+          "formula": [
+            "característica",
+            "+",
+            "which means… / so you can…",
+            "→",
+            "beneficio"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Característica",
+              "Beneficio"
+            ],
+            "rows": [
+              [
+                "The suite has a private terrace,",
+                "<b>so you can</b> have breakfast with a sea view."
+              ],
+              [
+                "We're five minutes from the station,",
+                "<b>which means</b> you won't waste time on transfers."
+              ],
+              [
+                "Late check-out is included,",
+                "<b>so you can</b> enjoy your last morning without rushing."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.3",
+              "label": "Upselling"
+            },
+            {
+              "idx": "12.5",
+              "label": "Idioms de dinero"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Presentando una suite (o una vivienda)",
       "dialogue": [
         {
@@ -441,6 +537,50 @@
       "title": "Upselling y cross-selling",
       "level": "B1–B2",
       "rule": "<b>Upselling</b> = ofrecer una categoría superior; <b>cross-selling</b> = añadir productos complementarios. Ofrécelo como un valor, no como un gasto: <b class=\"hl\">For just €30 more, you could…</b>, <b class=\"hl\">Would you consider…?</b>, <b class=\"hl\">Many guests choose to add…</b>. Ancla en el beneficio y en la ocasión. Cierra la oferta con una pregunta suave: <b class=\"hl\">Shall I include that for you?</b>. Nunca presiones: si dicen que no, sigue igual de amable.",
+      "lesson": [
+        {
+          "def": "<b>Upselling</b> = ofrecer una categoría superior; <b>cross-selling</b> = añadir un producto complementario. Preséntalo como valor, no como gasto."
+        },
+        {
+          "table": {
+            "head": [
+              "Técnica",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Upselling",
+                "For just €30 more per night, you could have a room with a sea view."
+              ],
+              [
+                "Cross-selling",
+                "Would you like to add our spa package? It's perfect after a long flight."
+              ],
+              [
+                "Escasez (honesta)",
+                "We only have two suites left for those dates."
+              ],
+              [
+                "Personalizar",
+                "Since it's your anniversary, may I suggest…?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Di el precio como <b>diferencia</b> (<i>just €30 more</i>), no como total. Y acepta el «no» con una sonrisa: <i>No problem at all.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.2",
+              "label": "Beneficios"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Subiendo de categoría y añadiendo extras",
       "dialogue": [
         {
@@ -652,6 +792,64 @@
       "title": "Manejar objeciones",
       "level": "B2",
       "rule": "Una objeción no es un 'no', es una petición de más información. No discutas: <b>reconoce y responde</b>. Técnica <b class=\"hl\">feel–felt–found</b>: 'I understand how you <b>feel</b>; other clients <b>felt</b> the same, but they <b>found</b> that…'. Fórmulas: <b class=\"hl\">I understand, and…</b> (mejor que 'but'), <b class=\"hl\">That's a fair point.</b>, <b class=\"hl\">Let me put it in perspective.</b>. Para el precio, reconduce a valor: <b class=\"hl\">It's an investment in…</b>",
+      "lesson": [
+        {
+          "def": "Una objeción no es un «no»: es una petición de más información. No discutas: <b>reconoce y responde</b>."
+        },
+        {
+          "model": {
+            "title": "Técnica feel – felt – found",
+            "parts": [
+              {
+                "label": "Feel · empatizar",
+                "text": "I understand how you feel about the price."
+              },
+              {
+                "label": "Felt · normalizar",
+                "text": "Many of our guests felt the same at first."
+              },
+              {
+                "label": "Found · resolver",
+                "text": "But they found that breakfast and parking included made it great value."
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Objeción",
+              "Respuesta"
+            ],
+            "rows": [
+              [
+                "It's too expensive.",
+                "I understand. Shall I show you what's included?"
+              ],
+              [
+                "I need to think about it.",
+                "Of course. Is there anything I can clarify for you?"
+              ],
+              [
+                "The other hotel is cheaper.",
+                "That's true. What we offer, though, is…"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.4",
+              "label": "Acuerdo y desacuerdo"
+            },
+            {
+              "idx": "19.5",
+              "label": "Negociar y cerrar"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Objeción de precio",
       "dialogue": [
         {
@@ -863,6 +1061,58 @@
       "title": "Negociar y cerrar",
       "level": "B2",
       "rule": "Cerrar es pedir la decisión con naturalidad. <b>Cierre de prueba</b> (mide temperatura): <b class=\"hl\">How does that sound so far?</b>. <b>Cierre asumido</b>: <b class=\"hl\">Shall we go ahead and book it?</b>. <b>Cierre de alternativa</b>: <b class=\"hl\">Would you prefer the June or the July dates?</b>. En negociación, toda concesión va condicionada: <b class=\"hl\">If you book today, I can include…</b> (nunca regales sin recibir). Y confirma por escrito lo acordado.",
+      "lesson": [
+        {
+          "def": "Cerrar es <b>pedir la decisión</b> con naturalidad, cuando el cliente da señales de compra."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo de cierre",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "De prueba (medir)",
+                "How does that sound so far?"
+              ],
+              [
+                "Asumido",
+                "Shall we go ahead and book it for you?"
+              ],
+              [
+                "Alternativo",
+                "Would you prefer the 14th or the 15th?"
+              ],
+              [
+                "Con concesión",
+                "If you confirm today, I can include breakfast."
+              ],
+              [
+                "Resumen",
+                "So that's three nights, sea view, breakfast included. Shall I confirm?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "En negociación, cada concesión pide algo a cambio: <i><b>If</b> you book five rooms, <b>we can</b> offer…</i> (condicional 1)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.2",
+              "label": "Condicional 1"
+            },
+            {
+              "idx": "19.6",
+              "label": "Seguimiento"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "El cierre",
       "dialogue": [
         {
@@ -1079,6 +1329,49 @@
       "title": "Seguimiento y postventa",
       "level": "B1–B2",
       "rule": "La venta no acaba al cerrar: el <b>seguimiento</b> genera repetición y recomendaciones. Agradece, confirma por escrito y mantén el contacto: <b class=\"hl\">Thank you for choosing us.</b>, <b class=\"hl\">I'll be your point of contact.</b>, <b class=\"hl\">Do get in touch if…</b>. Tras la estancia/compra, pide feedback y una recomendación con tacto: <b class=\"hl\">We'd love your feedback.</b>, <b class=\"hl\">If you know anyone who…</b>. Registro de email: saludo, cuerpo claro, cierre formal.",
+      "lesson": [
+        {
+          "def": "La venta no acaba al cerrar: el <b>seguimiento</b> genera repetición y recomendaciones."
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Agradecer",
+                "Thank you for choosing us."
+              ],
+              [
+                "Confirmar por escrito",
+                "I'll send you a confirmation email shortly."
+              ],
+              [
+                "Seguimiento",
+                "I'm just following up on our conversation last week."
+              ],
+              [
+                "Después de la estancia",
+                "I hope you enjoyed your stay. We'd love to hear your feedback."
+              ],
+              [
+                "Fidelizar",
+                "As a returning guest, you'll get 10% off your next stay."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "26.6",
+              "label": "Despedidas y fidelización"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Llamada de seguimiento",
       "dialogue": [
         {

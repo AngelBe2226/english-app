@@ -19,6 +19,73 @@
       "title": "Bienvenida y saludo",
       "level": "A2",
       "rule": "La bienvenida marca el tono de toda la estancia. Fórmulas clave: <b class=\"hl\">Welcome to…</b>, <b class=\"hl\">Good morning/afternoon/evening</b>, <b class=\"hl\">How may I help you?</b> (más formal que 'How can I help you?'). Para iniciar el trámite: <b class=\"hl\">Do you have a reservation?</b> y <b class=\"hl\">Under what name, please?</b> El registro es siempre cortés y con <b>please</b>/<b>thank you</b>; se trata al huésped de usted (en inglés, con tono y fórmulas, ya que no hay 'usted').",
+      "lesson": [
+        {
+          "def": "La bienvenida marca el tono de toda la estancia: <b>sonrisa, contacto visual y una fórmula cálida</b> antes de cualquier trámite."
+        },
+        {
+          "scene": {
+            "title": "Llegada a recepción",
+            "lines": [
+              {
+                "en": "Good afternoon, and welcome to the Hotel Mar Azul. How may I help you?",
+                "es": "Buenas tardes y bienvenidos. ¿En qué puedo ayudarles?"
+              },
+              {
+                "en": "Hi, we have a reservation under Miller.",
+                "es": "Hola, tenemos una reserva a nombre de Miller."
+              },
+              {
+                "en": "Wonderful, Mr. Miller. Did you have a good journey?",
+                "es": "Estupendo, señor Miller. ¿Han tenido buen viaje?"
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Saludo según la hora",
+                "Good morning (hasta 12) · Good afternoon (12–18) · Good evening (desde 18)"
+              ],
+              [
+                "Ofrecer ayuda",
+                "How may I help you? · What can I do for you?"
+              ],
+              [
+                "Si hay cola",
+                "I'll be with you in just a moment."
+              ],
+              [
+                "Tratamiento",
+                "Mr. / Mrs. / Ms. + apellido · sir / madam"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>Good night</i> es solo para <b>despedirse</b> por la noche, no para saludar: al llegar, <i>Good evening</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.1",
+              "label": "Saludar y presentarse"
+            },
+            {
+              "idx": "18.2",
+              "label": "Check-in"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Llegada de un huésped",
       "dialogue": [
         {
@@ -225,6 +292,59 @@
       "title": "El check-in paso a paso",
       "level": "A2–B1",
       "rule": "El check-in sigue una secuencia fija que conviene dominar: 1) confirmar la reserva, 2) pedir <b class=\"hl\">documento de identidad/pasaporte</b>, 3) tomar los datos de la <b class=\"hl\">tarjeta de crédito</b> (depósito/garantía), 4) explicar los <b class=\"hl\">detalles de la habitación</b> (planta, desayuno, wifi), 5) entregar la <b class=\"hl\">tarjeta llave</b> y 6) dar indicaciones. Frases pivote: <b class=\"hl\">May I see your ID/passport, please?</b>, <b class=\"hl\">Could I take a card for the deposit?</b>, <b class=\"hl\">Here's your key card.</b>",
+      "lesson": [
+        {
+          "def": "El check-in sigue una <b>secuencia fija</b>. Dominarla te permite centrarte en el huésped y no en las palabras."
+        },
+        {
+          "model": {
+            "title": "Los 6 pasos",
+            "parts": [
+              {
+                "label": "1 · Reserva",
+                "text": "Could I have the name on the reservation, please?"
+              },
+              {
+                "label": "2 · Documento",
+                "text": "May I see your passport or ID, please?"
+              },
+              {
+                "label": "3 · Pago",
+                "text": "Could I take a credit card for incidentals?"
+              },
+              {
+                "label": "4 · Confirmar",
+                "text": "You're staying three nights, in a double room with breakfast. Is that correct?"
+              },
+              {
+                "label": "5 · Información",
+                "text": "Breakfast is served from 7 to 10:30 on the ground floor. The Wi-Fi password is on your key card."
+              },
+              {
+                "label": "6 · Llaves",
+                "text": "Here are your keys. You're in room 512, on the fifth floor. Enjoy your stay!"
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Para pedir algo al huésped, <i>Could I…? / May I…?</i>, nunca <i>Give me your passport</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.3",
+              "label": "Vocabulario de hostelería"
+            },
+            {
+              "idx": "18.3",
+              "label": "Peticiones y servicios"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Check-in completo",
       "dialogue": [
         {
@@ -449,6 +569,55 @@
       "title": "Peticiones, servicios y la habitación",
       "level": "B1",
       "rule": "El huésped pedirá cosas y tú ofrecerás servicios. Para <b>ofrecer</b>: <b class=\"hl\">Would you like…?</b>, <b class=\"hl\">Shall I…?</b>, <b class=\"hl\">Let me…</b>. Para <b>responder a una petición</b>: <b class=\"hl\">Certainly.</b>, <b class=\"hl\">Of course.</b>, <b class=\"hl\">I'll arrange that right away.</b>. Cuando algo no es posible, suaviza: <b class=\"hl\">I'm afraid…</b> + alternativa. Vocabulario de servicios: late check-out, wake-up call, extra bed, room service, luggage assistance.",
+      "lesson": [
+        {
+          "def": "El huésped pide y tú ofreces. Responde siempre con una <b>fórmula positiva</b> y un <b>plazo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Frases"
+            ],
+            "rows": [
+              [
+                "Ofrecer",
+                "Would you like…? · Shall I…? · Let me… for you."
+              ],
+              [
+                "Aceptar una petición",
+                "Certainly. · Of course. · No problem at all."
+              ],
+              [
+                "Dar plazo",
+                "I'll have it sent up right away. · It'll be there in ten minutes."
+              ],
+              [
+                "Si no es posible",
+                "I'm afraid that's not possible, but I can offer you…"
+              ],
+              [
+                "Informar de servicios",
+                "Room service is available 24 hours. · The gym is open from 6 a.m."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Nunca un «no» a secas: <b>«I'm afraid… but…»</b> siempre con alternativa."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.2",
+              "label": "Pedir y ofrecer"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "El huésped pide servicios",
       "dialogue": [
         {
@@ -668,6 +837,51 @@
       "title": "Incidencias y quejas en el check-in",
       "level": "B1–B2",
       "rule": "Gestionar una queja con calma fideliza al huésped. La secuencia LAST: <b class=\"hl\">Listen</b> (escuchar), <b class=\"hl\">Apologise</b> (disculparse), <b class=\"hl\">Solve</b> (resolver) y <b class=\"hl\">Thank</b> (agradecer). Frases clave: <b class=\"hl\">I'm terribly sorry about that.</b>, <b class=\"hl\">Let me sort that out for you.</b>, <b class=\"hl\">I'll send someone up right away.</b>. Nunca eches la culpa; asume la responsabilidad en nombre del hotel: <b class=\"hl\">Please accept our apologies.</b>",
+      "lesson": [
+        {
+          "def": "Una queja bien gestionada <b>fideliza</b> más que una estancia sin problemas. Usa la secuencia <b>LAST</b>."
+        },
+        {
+          "model": {
+            "title": "LAST en recepción",
+            "parts": [
+              {
+                "label": "Listen",
+                "text": "I see. So the room hasn't been cleaned. I completely understand."
+              },
+              {
+                "label": "Apologise",
+                "text": "I'm terribly sorry about that, Ms. Grant."
+              },
+              {
+                "label": "Solve",
+                "text": "I'll send housekeeping right away, and in the meantime, please enjoy a drink at the bar on us."
+              },
+              {
+                "label": "Thank",
+                "text": "Thank you for bringing this to our attention."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No culpes a otros departamentos (<i>It's housekeeping's fault</i>). Para el huésped, el hotel es uno: <i><b>We</b> should have…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.7",
+              "label": "Disculparse"
+            },
+            {
+              "idx": "26.3",
+              "label": "Gestión de quejas"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Un problema con la habitación",
       "dialogue": [
         {
@@ -887,6 +1101,55 @@
       "title": "Al teléfono y por email",
       "level": "B1",
       "rule": "Mucho contacto de recepción es por teléfono y correo. Al teléfono: <b class=\"hl\">Good morning, reception, how may I help you?</b>, <b class=\"hl\">Could you hold the line, please?</b>, <b class=\"hl\">I'll put you through.</b>, <b class=\"hl\">Can I take a message?</b>. Deletrea nombres con el alfabeto fonético o 'as in' (M as in Mike). En email, registro formal: saludo (<b class=\"hl\">Dear Mr. Parker,</b>), cuerpo claro y cierre (<b class=\"hl\">Kind regards,</b>). Confirma siempre fechas y datos por escrito.",
+      "lesson": [
+        {
+          "def": "Al teléfono y por email no hay lenguaje corporal: la <b>claridad</b> y las <b>fórmulas fijas</b> lo son todo."
+        },
+        {
+          "table": {
+            "head": [
+              "Teléfono",
+              "Email"
+            ],
+            "rows": [
+              [
+                "Good morning, reception, Ana speaking. How may I help you?",
+                "Dear Mr. Lee, / Thank you for your email."
+              ],
+              [
+                "Could you hold the line, please?",
+                "Please find attached your booking confirmation."
+              ],
+              [
+                "I'll put you through to…",
+                "Should you have any questions, do not hesitate to contact us."
+              ],
+              [
+                "Could you spell that for me, please?",
+                "We look forward to welcoming you."
+              ],
+              [
+                "Thank you for calling. Have a nice day.",
+                "Kind regards, / Best regards,"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Para deletrear, usa el alfabeto de la OTAN: <i>A for Alpha, B for Bravo…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "26.2",
+              "label": "Teléfono y reservas"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Reserva por teléfono",
       "dialogue": [
         {

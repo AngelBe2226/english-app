@@ -19,6 +19,72 @@
       "title": "Small talk y sensibilidad cultural",
       "level": "A2–B1",
       "rule": "El <b class=\"hl\">small talk</b> rompe el hielo y genera confianza. Temas seguros: el tiempo, el viaje, los planes, la ciudad. Temas a evitar con desconocidos (cultura anglosajona): dinero, edad, religión, política. Fórmulas: <b class=\"hl\">How was your trip?</b>, <b class=\"hl\">Is this your first time in…?</b>, <b class=\"hl\">Have you got any plans while you're here?</b>. Responde y <b class=\"hl\">devuelve la pregunta</b>: <b class=\"hl\">How about you?</b>",
+      "lesson": [
+        {
+          "def": "El <b>small talk</b> rompe el hielo y genera confianza. Elige temas seguros y haz preguntas abiertas."
+        },
+        {
+          "table": {
+            "head": [
+              "Temas seguros ✓",
+              "Temas a evitar ✗"
+            ],
+            "rows": [
+              [
+                "el tiempo",
+                "política"
+              ],
+              [
+                "el viaje",
+                "religión"
+              ],
+              [
+                "los planes en la ciudad",
+                "dinero y sueldos"
+              ],
+              [
+                "comida y restaurantes",
+                "edad, peso, estado civil"
+              ]
+            ]
+          }
+        },
+        {
+          "phrases": {
+            "title": "Para empezar",
+            "items": [
+              [
+                "How was your flight?",
+                "¿Qué tal el vuelo?"
+              ],
+              [
+                "Is this your first time in Spain?",
+                "¿Es su primera vez en España?"
+              ],
+              [
+                "Lovely weather today, isn't it?",
+                "Hace un día precioso, ¿verdad?"
+              ],
+              [
+                "Have you had a chance to see the old town?",
+                "¿Ha podido ver el casco antiguo?"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.1",
+              "label": "Saludar"
+            },
+            {
+              "idx": "14.13",
+              "label": "Entonación"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Charla breve en el mostrador",
       "dialogue": [
         {
@@ -227,6 +293,53 @@
       "title": "El teléfono y las reservas",
       "level": "A2–B1",
       "rule": "Al teléfono no hay lenguaje corporal, así que la claridad es clave. Abrir: <b class=\"hl\">Good morning, [hotel], how can I help you?</b>. Pedir datos: <b class=\"hl\">Could I take your name, please?</b>, <b class=\"hl\">How do you spell that?</b>. Confirmar deletreando y repitiendo: <b class=\"hl\">Let me read that back to you…</b>. Ganar tiempo: <b class=\"hl\">Bear with me a moment.</b>, <b class=\"hl\">I'll just put you through.</b>",
+      "lesson": [
+        {
+          "def": "Al teléfono la <b>claridad</b> es clave: abre, pide datos, confirma y cierra."
+        },
+        {
+          "table": {
+            "head": [
+              "Paso",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Abrir",
+                "Good morning, Hotel Mar Azul, how can I help you?"
+              ],
+              [
+                "Pedir datos",
+                "Could I take your name, please? · And a contact number?"
+              ],
+              [
+                "Deletrear",
+                "Could you spell your surname for me?"
+              ],
+              [
+                "Esperar",
+                "Could you hold for a moment, please?"
+              ],
+              [
+                "Confirmar",
+                "Let me read that back to you: two nights from the 5th…"
+              ],
+              [
+                "Cerrar",
+                "Is there anything else I can help you with?"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "18.5",
+              "label": "Teléfono y email"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Tomar una reserva por teléfono",
       "dialogue": [
         {
@@ -448,6 +561,51 @@
       "title": "Gestión de quejas y disculpas",
       "level": "B1–B2",
       "rule": "Protocolo de recuperación del servicio (service recovery): <b class=\"hl\">Listen → Apologise → Act → Follow up</b>. Escuchar sin interrumpir, disculparse con sinceridad (<b class=\"hl\">I'm so sorry about that.</b>), asumir sin culpar (<b class=\"hl\">Let me sort this out for you right away.</b>) y hacer seguimiento. Evita el pasivo-defensivo ('that's not my fault'); usa el <b class=\"hl\">lenguaje de la acción</b>.",
+      "lesson": [
+        {
+          "def": "<b>Service recovery</b>: un protocolo para convertir una queja en una oportunidad."
+        },
+        {
+          "model": {
+            "title": "Listen → Apologise → Act → Follow up",
+            "parts": [
+              {
+                "label": "Listen",
+                "text": "Escucha sin interrumpir. I understand. Please, go on."
+              },
+              {
+                "label": "Apologise",
+                "text": "Disculpa sincera, sin excusas. I'm very sorry this happened."
+              },
+              {
+                "label": "Act",
+                "text": "Solución concreta y plazo. I'll move you to another room within the hour."
+              },
+              {
+                "label": "Follow up",
+                "text": "Comprueba después. I just wanted to check everything's OK with the new room."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Evita <i>Calm down</i>: enfada más. Mejor <i>I completely understand why you're upset.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.7",
+              "label": "Disculparse"
+            },
+            {
+              "idx": "18.4",
+              "label": "Quejas en recepción"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Un huésped se queja del ruido",
       "dialogue": [
         {
@@ -676,6 +834,68 @@
       "title": "Spa y wellness",
       "level": "B1",
       "rule": "El inglés del spa busca transmitir <b class=\"hl\">calma y cuidado</b>. Tratamientos: <b class=\"hl\">massage, facial, body scrub, manicure/pedicure</b>. Reservar: <b class=\"hl\">Would you like to book a treatment?</b>. Guiar: <b class=\"hl\">Please make yourself comfortable.</b>, <b class=\"hl\">Let me know if the pressure is okay.</b>. Vocabulario de bienestar: <b class=\"hl\">relax, unwind, soothing, rejuvenating</b>. Tono suave y pausado.",
+      "lesson": [
+        {
+          "def": "El inglés del spa transmite <b>calma y cuidado</b>: voz suave y frases cortas."
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Reservar",
+                "Would you like to book a treatment?"
+              ],
+              [
+                "Preguntar",
+                "Do you have any injuries or health conditions we should know about?"
+              ],
+              [
+                "Durante",
+                "Is the pressure all right for you?"
+              ],
+              [
+                "Indicaciones",
+                "Please lie face down. · Just relax and breathe deeply."
+              ],
+              [
+                "Al terminar",
+                "Take your time. There's some herbal tea in the relaxation area."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Tratamientos",
+            "head": [
+              "Inglés",
+              "Español"
+            ],
+            "rows": [
+              [
+                "massage",
+                "masaje"
+              ],
+              [
+                "facial",
+                "tratamiento facial"
+              ],
+              [
+                "body scrub",
+                "exfoliación corporal"
+              ],
+              [
+                "manicure / pedicure",
+                "manicura / pedicura"
+              ]
+            ]
+          }
+        }
+      ],
       "dialogueTitle": "Recibir a un cliente en el spa",
       "dialogue": [
         {
@@ -900,6 +1120,58 @@
       "title": "Eventos y MICE",
       "level": "B2",
       "rule": "MICE = <b class=\"hl\">Meetings, Incentives, Conferences, Exhibitions</b> (reuniones, incentivos, congresos, ferias). Vocabulario: <b class=\"hl\">venue</b> (sede/espacio), <b class=\"hl\">delegates/attendees</b> (asistentes), <b class=\"hl\">breakout room</b> (sala de trabajo), <b class=\"hl\">AV equipment</b> (equipo audiovisual), <b class=\"hl\">catering, coffee break, seating layout</b>. Gestionar una petición: capacidad, formato de sala, restauración y plan B.",
+      "lesson": [
+        {
+          "def": "<b>MICE</b> = Meetings, Incentives, Conferences, Exhibitions. Clientes corporativos con mucho volumen y exigencia."
+        },
+        {
+          "table": {
+            "head": [
+              "Término",
+              "Significado"
+            ],
+            "rows": [
+              [
+                "venue",
+                "sede, espacio"
+              ],
+              [
+                "delegates / attendees",
+                "asistentes"
+              ],
+              [
+                "breakout rooms",
+                "salas para grupos pequeños"
+              ],
+              [
+                "AV equipment",
+                "equipo audiovisual"
+              ],
+              [
+                "coffee break / catering",
+                "pausa café / catering"
+              ],
+              [
+                "theatre / classroom / U-shape",
+                "montaje en teatro / escuela / en U"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Pregunta siempre: <i>How many delegates are you expecting, and what layout would you prefer?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.7",
+              "label": "Negocios y finanzas"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Organizar una reunión de empresa",
       "dialogue": [
         {
@@ -1124,6 +1396,53 @@
       "title": "Despedidas y fidelización",
       "level": "B1",
       "rule": "La despedida es la última impresión: déjala memorable. Agradece: <b class=\"hl\">Thank you for staying with us.</b>. Pide feedback con naturalidad: <b class=\"hl\">How was everything?</b>. Invita a volver: <b class=\"hl\">We'd love to welcome you back.</b>. Siembra la próxima visita y el canal directo: <b class=\"hl\">Next time, book direct for the best rate.</b>. Cierra con calidez: <b class=\"hl\">Have a safe trip home.</b>",
+      "lesson": [
+        {
+          "def": "La despedida es la <b>última impresión</b>: agradece, pide opinión e invita a volver."
+        },
+        {
+          "table": {
+            "head": [
+              "Paso",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Agradecer",
+                "Thank you for staying with us."
+              ],
+              [
+                "Opinión",
+                "How was everything? · Was there anything we could have done better?"
+              ],
+              [
+                "Reseña",
+                "If you enjoyed your stay, we'd really appreciate a review."
+              ],
+              [
+                "Fidelizar",
+                "Here's a code for 10% off your next stay."
+              ],
+              [
+                "Despedir",
+                "Have a safe journey home! We hope to see you again soon."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.6",
+              "label": "Seguimiento y postventa"
+            },
+            {
+              "idx": "22.1",
+              "label": "Despedirse"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Check-out y despedida",
       "dialogue": [
         {

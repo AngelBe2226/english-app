@@ -19,6 +19,57 @@
       "title": "Recibir y cualificar al comprador",
       "level": "B1",
       "rule": "Antes de enseñar nada, descubre qué busca. Preguntas de cualificación: <b class=\"hl\">What are you looking for in a property?</b>, <b class=\"hl\">What's your budget range?</b>, <b class=\"hl\">How many bedrooms do you need?</b>, <b class=\"hl\">Is it to live in or to let?</b> (vivir o alquilar). Distingue imprescindibles de deseables: <b class=\"hl\">a must-have</b> vs <b class=\"hl\">a nice-to-have</b>. Y el plazo: <b class=\"hl\">How soon are you looking to move?</b>",
+      "lesson": [
+        {
+          "def": "Antes de enseñar nada, <b>cualifica</b>: descubre qué busca, con qué presupuesto y para cuándo."
+        },
+        {
+          "table": {
+            "head": [
+              "Tema",
+              "Pregunta"
+            ],
+            "rows": [
+              [
+                "Necesidad",
+                "What are you looking for in a property?"
+              ],
+              [
+                "Presupuesto",
+                "What's your budget range?"
+              ],
+              [
+                "Tamaño",
+                "How many bedrooms do you need?"
+              ],
+              [
+                "Zona",
+                "Which areas are you interested in?"
+              ],
+              [
+                "Plazo",
+                "When are you hoping to move?"
+              ],
+              [
+                "Financiación",
+                "Will you need a mortgage, or is it a cash purchase?"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.1",
+              "label": "Descubrir necesidades"
+            },
+            {
+              "idx": "13.4",
+              "label": "Vocabulario inmobiliario"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Primera reunión con un comprador",
       "dialogue": [
         {
@@ -240,6 +291,47 @@
       "title": "La visita: enseñar la propiedad",
       "level": "B1",
       "rule": "En la visita guías y destacas lo mejor. Frases: <b class=\"hl\">Let me show you around.</b>, <b class=\"hl\">This way, please.</b>, <b class=\"hl\">As you can see…</b>, <b class=\"hl\">Notice the…</b>. Vende el estilo de vida, no solo las paredes: <b class=\"hl\">Imagine…</b>, <b class=\"hl\">This room gets plenty of natural light.</b>. Invita a imaginarse viviendo: <b class=\"hl\">Can you picture yourself here?</b>. Anticipa objeciones con honestidad.",
+      "lesson": [
+        {
+          "def": "En la visita guías al cliente y vendes un <b>estilo de vida</b>, no solo metros."
+        },
+        {
+          "scene": {
+            "title": "Enseñando el piso",
+            "lines": [
+              {
+                "en": "Let me show you around. This way, please.",
+                "es": "Le enseño la casa. Por aquí, por favor."
+              },
+              {
+                "en": "As you can see, the living room gets a lot of natural light.",
+                "es": "Como ve, el salón tiene mucha luz natural."
+              },
+              {
+                "en": "Imagine having breakfast on this terrace every morning.",
+                "es": "Imagínese desayunando en esta terraza cada mañana."
+              },
+              {
+                "en": "Notice the high ceilings — they make the space feel bigger.",
+                "es": "Fíjese en los techos altos: hacen el espacio más amplio."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Haz preguntas durante la visita: <i>Can you see yourself living here?</i> Te dirá cuánto le interesa."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "25.3",
+              "label": "Describir la propiedad"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Enseñando un piso",
       "dialogue": [
         {
@@ -461,6 +553,87 @@
       "title": "Describir la propiedad y sus detalles",
       "level": "B1–B2",
       "rule": "Dominar el vocabulario técnico da credibilidad. Tipos: <b class=\"hl\">flat/apartment, detached/semi-detached house, studio, penthouse, terraced house</b>. Características: <b class=\"hl\">en-suite, open-plan, fitted kitchen, built-in wardrobes, hardwood floors</b>. Medidas: <b class=\"hl\">square metres, floor area</b>. Estado: <b class=\"hl\">move-in ready, needs updating, a fixer-upper</b>. Describe en orden lógico (tipo → tamaño → distribución → estado → extras).",
+      "lesson": [
+        {
+          "def": "El vocabulario técnico da <b>credibilidad</b>. Conoce tipos de vivienda y características."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Español"
+            ],
+            "rows": [
+              [
+                "flat / apartment",
+                "piso"
+              ],
+              [
+                "studio",
+                "estudio"
+              ],
+              [
+                "penthouse",
+                "ático"
+              ],
+              [
+                "detached house",
+                "casa independiente"
+              ],
+              [
+                "semi-detached house",
+                "casa pareada"
+              ],
+              [
+                "terraced house",
+                "adosado"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Característica",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "size",
+                "It's 120 square metres."
+              ],
+              [
+                "layout",
+                "open-plan kitchen, en-suite bathroom"
+              ],
+              [
+                "extras",
+                "built-in wardrobes, parking space, storage room, lift"
+              ],
+              [
+                "condition",
+                "newly refurbished, move-in ready, needs some work"
+              ],
+              [
+                "orientation",
+                "south-facing, sea views"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "4.10",
+              "label": "Adjetivos compuestos"
+            },
+            {
+              "idx": "23.7",
+              "label": "Connotación"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Detalles de la propiedad",
       "dialogue": [
         {
@@ -682,6 +855,62 @@
       "title": "Tasación, precio y mercado",
       "level": "B2",
       "rule": "Hablar de precio con criterio transmite autoridad. Términos: <b class=\"hl\">valuation</b> (tasación), <b class=\"hl\">asking price</b> (precio de salida), <b class=\"hl\">market value</b> (valor de mercado), <b class=\"hl\">comparables / comps</b> (ventas similares), <b class=\"hl\">price per square metre</b>. Justifica el precio con datos: <b class=\"hl\">Based on recent sales in the area…</b>. Gestiona expectativas del vendedor: <b class=\"hl\">overpriced</b> vs <b class=\"hl\">priced to sell</b>.",
+      "lesson": [
+        {
+          "def": "Hablar de precio con <b>datos</b> transmite autoridad."
+        },
+        {
+          "table": {
+            "head": [
+              "Término",
+              "Significado"
+            ],
+            "rows": [
+              [
+                "valuation",
+                "tasación"
+              ],
+              [
+                "asking price",
+                "precio de salida"
+              ],
+              [
+                "market value",
+                "valor de mercado"
+              ],
+              [
+                "price per square metre",
+                "precio por metro cuadrado"
+              ],
+              [
+                "comparables",
+                "inmuebles similares vendidos"
+              ],
+              [
+                "a buyer's / seller's market",
+                "mercado favorable al comprador / vendedor"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Justifica el precio con comparables: <i>Similar flats in this street have sold for around €4,000 per square metre.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.7",
+              "label": "Negocios y finanzas"
+            },
+            {
+              "idx": "22.8",
+              "label": "Hedging"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Fijando el precio con el vendedor",
       "dialogue": [
         {
@@ -906,6 +1135,53 @@
       "title": "La oferta y la negociación",
       "level": "B2",
       "rule": "Gestionar ofertas entre comprador y vendedor. Hacer una oferta: <b class=\"hl\">to put in / make an offer</b>, <b class=\"hl\">a cheeky offer</b> (oferta baja), <b class=\"hl\">the full asking price</b>. Respuestas: <b class=\"hl\">accept / reject / counter(-offer)</b>. Transmite ofertas con tacto y crea urgencia honesta: <b class=\"hl\">There's been a lot of interest.</b>. Toda concesión, condicionada: <b class=\"hl\">If they accept X, we could…</b>",
+      "lesson": [
+        {
+          "def": "Gestionar ofertas entre comprador y vendedor con <b>tacto y firmeza</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Hacer una oferta",
+                "My clients would like to put in an offer of €280,000."
+              ],
+              [
+                "Oferta baja",
+                "That's a bit of a cheeky offer, but I'll present it."
+              ],
+              [
+                "Contraoferta",
+                "The seller has come back with €295,000."
+              ],
+              [
+                "Aceptar",
+                "I'm pleased to say your offer has been accepted."
+              ],
+              [
+                "Rechazar",
+                "I'm afraid the seller isn't willing to go below €290,000."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.5",
+              "label": "Negociar y cerrar"
+            },
+            {
+              "idx": "8.2",
+              "label": "Estilo indirecto"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Transmitiendo una oferta",
       "dialogue": [
         {
@@ -1130,6 +1406,54 @@
       "title": "Papeleo y cierre",
       "level": "B2",
       "rule": "Tras aceptar la oferta llega la parte legal. Hitos: <b class=\"hl\">offer accepted</b> → <b class=\"hl\">conveyancing</b> (gestión jurídica) → <b class=\"hl\">survey</b> (inspección técnica) → <b class=\"hl\">mortgage approval</b> → <b class=\"hl\">exchange of contracts</b> (firma vinculante) → <b class=\"hl\">completion</b> (cierre) → <b class=\"hl\">handover of keys</b>. Vocabulario: <b class=\"hl\">deposit, deeds, solicitor, land registry, completion date</b>. Mantén informado al cliente en cada paso.",
+      "lesson": [
+        {
+          "def": "Tras aceptar la oferta llega la parte legal. Explica los <b>pasos</b> con claridad."
+        },
+        {
+          "model": {
+            "title": "Del sí a las llaves",
+            "parts": [
+              {
+                "label": "1 · Oferta aceptada",
+                "text": "offer accepted, deposit paid"
+              },
+              {
+                "label": "2 · Gestión jurídica",
+                "text": "conveyancing: the solicitors check the title and the contract"
+              },
+              {
+                "label": "3 · Inspección",
+                "text": "survey: a technical inspection of the property"
+              },
+              {
+                "label": "4 · Hipoteca",
+                "text": "mortgage approval from the bank"
+              },
+              {
+                "label": "5 · Firma",
+                "text": "signing the deeds at the notary"
+              },
+              {
+                "label": "6 · Entrega",
+                "text": "completion: you get the keys!"
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.1",
+              "label": "Pasiva"
+            },
+            {
+              "idx": "3.7",
+              "label": "Conectores de secuencia"
+            }
+          ]
+        }
+      ],
       "dialogueTitle": "Explicando los próximos pasos",
       "dialogue": [
         {
