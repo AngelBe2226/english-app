@@ -9,6 +9,7 @@ import Reading from "./Reading";
 import Analysis from "./Analysis";
 import SpeakButton from "./SpeakButton";
 import HighlightButton from "./HighlightButton";
+import Lesson from "./Lesson";
 import { useProgress } from "../progress";
 
 // Etiqueta que se muestra en cada tipo de nota (excepción / énfasis / truco).
@@ -26,30 +27,6 @@ function Note({ note, hlId }) {
       <span className="note-tag">{note.title || NOTE_LABEL[type] || type}</span>
       <HighlightButton id={hlId} label="destacado" />
       <RichText as="div" className="note-body" html={note.text} />
-    </div>
-  );
-}
-
-// Apuntes: la explicación a fondo del epígrafe (subtítulos, párrafos y listas),
-// en papel de cuaderno. `lesson` = [{h}|{p}|{list:[...]}], todo HTML propio.
-function Lesson({ lesson, hlId }) {
-  return (
-    <div className="lesson">
-      <span className="lesson-tag">apuntes</span>
-      <HighlightButton id={hlId} label="apuntes destacados" />
-      {lesson.map((it, i) =>
-        it.h ? (
-          <h4 key={i} className="lesson-h">{it.h}</h4>
-        ) : it.list ? (
-          <ul key={i} className="lesson-list">
-            {it.list.map((li, j) => (
-              <RichText as="li" key={j} html={li} />
-            ))}
-          </ul>
-        ) : (
-          <RichText as="p" key={i} className="lesson-p" html={it.p} />
-        )
-      )}
     </div>
   );
 }

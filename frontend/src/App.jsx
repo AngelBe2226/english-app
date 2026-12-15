@@ -155,6 +155,17 @@ export default function App() {
     return () => window.removeEventListener("open-verb", onOpen);
   }, []);
 
+  // Los apuntes piden ir a otro epígrafe («Compara con…»): "9.3" → bloque 09.
+  const goRef = useRef(null);
+  useEffect(() => {
+    const on = (e) => {
+      const idx = String(e.detail);
+      goRef.current?.(String(parseInt(idx, 10)).padStart(2, "0"), idx);
+    };
+    window.addEventListener("go-to-section", on);
+    return () => window.removeEventListener("go-to-section", on);
+  }, []);
+
   function goToSection(targetBlock, idx) {
     setMenuOpen(false);
     if (targetBlock === current) {
@@ -164,6 +175,7 @@ export default function App() {
       setCurrent(targetBlock);
     }
   }
+  goRef.current = goToSection;
 
   async function handleReset() {
     if (!window.confirm("¿Borrar tu progreso y respuestas de este bloque?")) return;
