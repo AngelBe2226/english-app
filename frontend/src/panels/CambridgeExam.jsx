@@ -1,5 +1,6 @@
 import { Fragment, useMemo, useState } from "react";
-import { CAMBRIDGE, partMeta, matchesAny } from "../data/cambridge";
+import { CAMBRIDGE, partMeta, matchesAny, READING_TYPES } from "../data/cambridge";
+import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
 import { Explanations } from "../components/Quiz";
 
@@ -22,6 +23,7 @@ export default function CambridgeExam() {
 
   const task = CAMBRIDGE[level].parts[partIndex];
   const meta = partMeta(task.type);
+  const isReading = READING_TYPES.has(task.type);
 
   function switchTo(nextLevel, nextPart) {
     setLevel(nextLevel);
@@ -38,6 +40,10 @@ export default function CambridgeExam() {
 
   // Cuenta de huecos y aciertos para el marcador.
   const { total, correct } = useMemo(() => {
+    if (READING_TYPES.has(task.type)) {
+      const items = readingItems(task);
+      return { total: items.length, correct: items.filter((_, i) => readingCorrect(task, i, resp[i])).length };
+    }
     const gaps = task.type === "transformations" ? task.items : task.gaps;
     let c = 0;
     gaps.forEach((g, i) => {
@@ -116,10 +122,11 @@ export default function CambridgeExam() {
     <div className="cambridge">
       <header className="cambridge-head panel-hero">
         <span className="panel-kicker">Examen · B2 First / C1 Advanced</span>
-        <h2>Simulacro Cambridge — Use of English</h2>
+        <h2>Simulacro Cambridge — Reading and Use of English</h2>
         <p className="cambridge-sub">
-          Practica las cuatro partes de <i>Use of English</i> de los exámenes de Cambridge.
-          Elige nivel y parte, responde y corrige al instante.
+          El papel completo de <i>Reading and Use of English</i>: partes 1–4 de gramática y
+          vocabulario, y las de comprensión lectora (5–7 en B2, 5–8 en C1). Elige nivel y parte,
+          responde y corrige al instante.
         </p>
       </header>
 
@@ -137,25 +144,31 @@ export default function CambridgeExam() {
         </div>
         <div className="ct-parts">
           {CAMBRIDGE[level].parts.map((p, i) => (
-            <button
-              key={i}
-              className={"ct-part" + (i === partIndex ? " active" : "")}
-              onClick={() => switchTo(level, i)}
-            >
-              Parte {i + 1}
-            </button>
+            <Fragment key={i}>
+              {(i === 0 || READING_TYPES.has(p.type) !== READING_TYPES.has(CAMBRIDGE[level].parts[i - 1].type)) && (
+                <span className="ct-group">{READING_TYPES.has(p.type) ? "Reading" : "Use of English"}</span>
+              )}
+              <button
+                className={"ct-part" + (i === partIndex ? " active" : "")}
+                onClick={() => switchTo(level, i)}
+              >
+                Parte {p.part}
+              </button>
+            </Fragment>
           ))}
         </div>
       </div>
 
       <div className="exam-task">
         <div className="exam-task-head">
-          <span className="exam-part-name">{meta.name}</span>
+          <span className="exam-part-name">Parte {task.part} · {meta.name}</span>
           <span className="exam-task-title">{task.title}</span>
         </div>
         <p className="exam-instr">{meta.instr}</p>
 
-        {task.type === "transformations" ? (
+        {isReading ? (
+          <ReadingTask task={task} resp={resp} setAnswer={setAnswer} checked={checked} seed={gapSeed} />
+        ) : task.type === "transformations" ? (
           <ol className="kwt-list">
             {task.items.map((it, i) => {
               const ok = checked && isGapCorrect(i, it);
@@ -217,7 +230,7 @@ export default function CambridgeExam() {
         {score}
       </div>
 
-      {checked && <ExamExplanations task={task} resp={resp} gapSeed={gapSeed} isGapCorrect={isGapCorrect} />}
+      {checked && !isReading && <ExamExplanations task={task} resp={resp} gapSeed={gapSeed} isGapCorrect={isGapCorrect} />}
 
       {checked && task.type === "transformations" && (
         <p className="exam-note">

@@ -2621,3 +2621,84 @@ b.hl,
   55% { transform: scale(1.08); opacity: 1; }
   100% { transform: scale(1); }
 }
+
+/* ---- Simulacro Cambridge · Reading (partes 5–8) ---- */
+.ct-group {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  align-self: center;
+  margin: 0 0.1rem 0 0.4rem;
+}
+.ct-group:first-child { margin-left: 0; }
+.rd-text { font-size: 1.02rem; line-height: 1.75; }
+.rd-text p { margin: 0 0 0.85rem; }
+.rd-gap-para { text-align: center; margin: 0.2rem 0 1rem !important; }
+.rd-gap { display: inline-flex; align-items: center; gap: 0.2rem; white-space: nowrap; margin: 0 0.15rem; }
+.rd-gap-block .gap-select { min-width: 6rem; font-weight: 600; }
+.rd-sub {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--iris);
+  margin: 1.3rem 0 0.6rem;
+}
+.rd-letter {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--surface);
+}
+.rd-questions { list-style: none; margin: 1.2rem 0 0; padding: 0; counter-reset: rdq; display: flex; flex-direction: column; gap: 1.1rem; }
+.rd-q { counter-increment: rdq; border-top: 1px solid var(--line); padding-top: 0.9rem; }
+.rd-q-text { margin: 0 0 0.55rem; font-weight: 600; }
+.rd-q-text::before { content: counter(rdq) ". "; font-family: var(--mono); color: var(--ink-faint); }
+.rd-opts { display: flex; flex-direction: column; gap: 0.35rem; }
+.rd-opt, .rd-pick-btn {
+  font: inherit;
+  cursor: pointer;
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  border-radius: 8px;
+  transition: border-color 0.12s, background 0.12s;
+}
+.rd-opt { display: flex; align-items: flex-start; gap: 0.6rem; text-align: left; padding: 0.45rem 0.6rem; line-height: 1.45; }
+.rd-opt:hover, .rd-pick-btn:hover { border-color: var(--iris); }
+.rd-opt.chosen, .rd-pick-btn.chosen { border-color: var(--iris); background: color-mix(in srgb, var(--iris) 12%, var(--surface)); }
+.rd-opt.right, .rd-pick-btn.right { border-color: #2e9e6b; background: color-mix(in srgb, #2e9e6b 14%, var(--surface)); }
+.rd-opt.wrong, .rd-pick-btn.wrong { border-color: #C0392B; background: color-mix(in srgb, #C0392B 12%, var(--surface)); }
+.rd-why { margin: 0.5rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--ink-soft); }
+.rd-why-ok > span:first-child { color: #2e9e6b; font-weight: 700; }
+.rd-why-bad > span:first-child { color: #C0392B; font-weight: 700; }
+.rd-options { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.rd-option { display: flex; gap: 0.6rem; align-items: flex-start; line-height: 1.5; padding: 0.5rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.rd-option.used { opacity: 0.55; }
+.rd-option.extra { border-style: dashed; opacity: 0.7; }
+.rd-why-list { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.2rem; }
+.rd-extra-why { font-size: 0.86rem; color: var(--ink-faint); margin-top: 0.4rem; }
+.rd-texts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.75rem; }
+.rd-card { border: 1.5px solid var(--ink); border-radius: 10px; background: var(--surface); padding: 0.75rem 0.85rem; box-shadow: 3px 3px 0 var(--ink); }
+.rd-card header { display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.45rem; }
+.rd-card p { margin: 0; font-size: 0.94rem; line-height: 1.6; }
+.rd-items { list-style: none; margin: 0; padding: 0; counter-reset: rdi; display: flex; flex-direction: column; gap: 0.5rem; }
+.rd-item { counter-increment: rdi; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.3rem 0.8rem; padding: 0.5rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.rd-item-q::before { content: counter(rdi) ". "; font-family: var(--mono); color: var(--ink-faint); }
+.rd-item .rd-why { grid-column: 1 / -1; margin-top: 0.1rem; }
+.rd-item.rd-ok { border-color: color-mix(in srgb, #2e9e6b 60%, var(--line)); }
+.rd-item.rd-bad { border-color: color-mix(in srgb, #C0392B 60%, var(--line)); }
+.rd-pick { display: inline-flex; gap: 0.25rem; }
+.rd-pick-btn { width: 2rem; height: 2rem; font-family: var(--mono); font-weight: 700; padding: 0; }
+@media (max-width: 560px) {
+  .rd-item { grid-template-columns: 1fr; }
+}
