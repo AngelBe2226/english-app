@@ -15,11 +15,13 @@ import HomePage from "./panels/HomePage";
 import SyncPanel from "./panels/SyncPanel";
 import VerbsPanel from "./panels/VerbsPanel";
 import RoutePanel from "./panels/RoutePanel";
+import ShadowingPanel from "./panels/ShadowingPanel";
+import LiteraturePanel from "./panels/LiteraturePanel";
 import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState } from "./components/StateViews";
 
 // Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route"]);
+const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature"]);
 const PANEL_TITLES = {
   home: "Inicio",
   highlights: "Destacados",
@@ -29,6 +31,8 @@ const PANEL_TITLES = {
   sync: "Sincronizar",
   verbs: "Verbos",
   route: "Recorrido",
+  shadowing: "Shadowing",
+  literature: "Literatura",
 };
 
 // Los capítulos muestran un epígrafe cada vez: se pide a la página del
@@ -232,6 +236,10 @@ export default function App() {
           <SrsReview />
         ) : current === "sync" ? (
           <SyncPanel />
+        ) : current === "shadowing" ? (
+          <ShadowingPanel />
+        ) : current === "literature" ? (
+          <LiteraturePanel />
         ) : current === "route" ? (
           <RoutePanel onSelectBlock={go} onGoToSection={goToSection} />
         ) : current === "verbs" ? (

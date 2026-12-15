@@ -20,12 +20,15 @@ const C = await import(path.join(LEX, "conjugate.js"));
 const { VOCAB } = await import(path.join(SRC, "data/vocab.js"));
 const { IDIOMS } = await import(path.join(SRC, "data/idioms.js"));
 const { MODALS } = await import(path.join(SRC, "data/modals.js"));
+const { SHADOWING } = await import(path.join(SRC, "data/shadowing.js"));
+const { LITERATURE } = await import(path.join(SRC, "data/literature.js"));
+const { filledQuestion } = await import(path.join(SRC, "quizText.js"));
 
 // Archivos de los que sale el audio: si no cambian, no hay nada nuevo.
 export function inputFiles() {
   const list = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".json")).map((f) => path.join(CONTENT, f));
   for (const f of fs.readdirSync(LEX)) list.push(path.join(LEX, f));
-  for (const f of ["data/vocab.js", "data/idioms.js", "data/modals.js", "audio/key.js"]) list.push(path.join(SRC, f));
+  for (const f of ["data/vocab.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
   return list.sort();
 }
 
@@ -57,9 +60,17 @@ export function collect() {
       for (const t of s.translate || []) add(t.en, 1, "sentence"), wordSources.push(t.en);
       for (const it of s.analysis?.items || []) wordSources.push((it.parts || []).map((p) => p.t).join(" "));
       if (s.produce?.model) wordSources.push(s.produce.model);
+      // Ejercicio respondido: la frase completa con la respuesta en su hueco.
+      for (const q of s.quiz || []) {
+        const sp = filledQuestion(q).speech;
+        if (sp) add(sp, 1, "sentence");
+      }
     }
   }
   for (const v of VOCAB) add(v.en, 1, "sentence");
+  for (const p of SHADOWING) for (const l of p.lines) add(l, 1, "sentence"), wordSources.push(l);
+  for (const w of LITERATURE)
+    for (const t of w.text) if (t !== "…") add(t.replace(/^[A-Z]+:\s*/, ""), 1, "sentence"), wordSources.push(t);
   for (const [, idiom] of IDIOMS) add(idiom, 1, "sentence");
 
   // ---- 2 · palabras ----
