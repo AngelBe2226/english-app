@@ -2,6 +2,9 @@
 // Las 4 partes clásicas: multiple-choice cloze, open cloze, word formation y
 // key word transformations. Todo offline (módulo embebido). Los textos usan
 // marcadores {{n}} para los huecos, que el componente sustituye por campos.
+// El Reading (partes 5–8) vive en cambridgeReading.js y se añade al final.
+
+import { READING } from "./cambridgeReading";
 
 // Normaliza una respuesta para compararla sin importar may/min, espacios o
 // signos de puntuación finales.
@@ -21,20 +24,36 @@ export function matchesAny(value, answers) {
 
 const PART_META = {
   "mcq-cloze": {
-    name: "Parte 1 · Multiple-choice cloze",
+    name: "Multiple-choice cloze",
     instr: "Lee el texto y elige para cada hueco la opción correcta (A–D). Se evalúa vocabulario y colocaciones.",
   },
   "open-cloze": {
-    name: "Parte 2 · Open cloze",
+    name: "Open cloze",
     instr: "Escribe UNA sola palabra en cada hueco. Se evalúa la gramática (preposiciones, auxiliares, relativos…).",
   },
   "word-formation": {
-    name: "Parte 3 · Word formation",
+    name: "Word formation",
     instr: "Usa la palabra EN MAYÚSCULAS del final para formar una palabra que encaje en el hueco.",
   },
   transformations: {
-    name: "Parte 4 · Key word transformations",
+    name: "Key word transformations",
     instr: "Completa la segunda frase para que signifique lo mismo que la primera, usando la palabra clave. No cambies la palabra clave.",
+  },
+  "reading-mc": {
+    name: "Multiple choice",
+    instr: "Lee el texto y elige la respuesta correcta (A–D) a cada pregunta. Se evalúa la comprensión detallada, la opinión del autor y el significado en contexto.",
+  },
+  "gapped-text": {
+    name: "Gapped text",
+    instr: "Se han quitado varias partes del texto. Elige cuál (A–G) va en cada hueco. Sobra una. Fíjate en las referencias (this, those, however…) antes y después del hueco.",
+  },
+  "multiple-matching": {
+    name: "Multiple matching",
+    instr: "Lee los textos y decide a cuál (A–D) corresponde cada afirmación. Un texto puede elegirse varias veces.",
+  },
+  "cross-text": {
+    name: "Cross-text multiple matching",
+    instr: "Lee las opiniones de cuatro expertos y elige el experto (A–D) que responde a cada pregunta. Hay que comparar las posturas entre textos.",
   },
 };
 
@@ -169,6 +188,14 @@ export const CAMBRIDGE = {
     ],
   },
 };
+
+// Numera las partes de Use of English (1–4) y añade las de Reading.
+for (const lv of Object.keys(CAMBRIDGE)) {
+  CAMBRIDGE[lv].parts.forEach((p, i) => { if (p.part == null) p.part = i + 1; });
+  CAMBRIDGE[lv].parts.push(...(READING[lv] || []));
+}
+
+export const READING_TYPES = new Set(["reading-mc", "gapped-text", "multiple-matching", "cross-text"]);
 
 export function partMeta(type) {
   return PART_META[type] || { name: type, instr: "" };
