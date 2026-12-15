@@ -277,7 +277,8 @@
           "type": "tip",
           "text": "Anticípate: ofrece <b>agua (still/sparkling)</b> y algo de beber nada más sentar, mientras el cliente lee la carta. Y usa el <b>apellido</b> en cuanto lo sepas — personaliza sin ser invasivo."
         }
-      ]
+      ],
+      "reasoning": "Recibir al cliente sin hacerlo esperar en silencio marca el tono de la comida. Reconocerlo al instante (<i>I'll be right with you</i>) calma aunque aún no haya mesa."
     },
     {
       "idx": "20.2",
@@ -556,7 +557,8 @@
           "type": "tip",
           "text": "Cierra siempre <b>repitiendo la comanda</b> ('So that's…'): evita errores en cocina y transmite profesionalidad. Y ofrece guarnición y bebida <b>antes</b> de irte, para no volver dos veces."
         }
-      ]
+      ],
+      "reasoning": "Tomar la comanda bien exige confirmar: repetir el pedido y preguntar por los puntos de cocción o los extras evita errores que luego son quejas."
     },
     {
       "idx": "20.3",
@@ -829,7 +831,8 @@
           "type": "tip",
           "text": "Un plato descrito con <b>método de cocción + adjetivo sensorial + maridaje</b> se vende solo. Evita 'it's good/nice'; usa palabras concretas: <b>tender, crispy, delicate, rich</b>."
         }
-      ]
+      ],
+      "reasoning": "Describir un plato con verbos de cocina y adjetivos sensoriales (<i>slow-roasted, crispy</i>) lo hace apetecible y ayuda a vender. El maridaje se presenta como recomendación, no como regla."
     },
     {
       "idx": "20.4",
@@ -1119,7 +1122,8 @@
           "type": "exception",
           "text": "Con alergias, <b>nunca improvises ni adivines</b> ('I think it's fine'). Confirma siempre con cocina y avisa del alérgeno. Un error aquí puede ser grave: la frase clave es <b>'Let me check with the kitchen.'</b>"
         }
-      ]
+      ],
+      "reasoning": "Una alergia es un asunto de seguridad, no de preferencia. Por eso el lenguaje debe ser preciso y confirmar con cocina (<i>Let me check with the chef</i>), nunca suponer."
     },
     {
       "idx": "20.5",
@@ -1374,7 +1378,8 @@
           "type": "exception",
           "text": "Nunca digas 'pero usted pidió…' ni culpes a cocina delante del cliente. Asume el problema, <b>resuélvelo rápido</b> y compensa con proporción: un plato fallado = fuera de la cuenta o un detalle, no un discurso."
         }
-      ]
+      ],
+      "reasoning": "En la mesa el cliente quiere ver la solución enseguida. Disculparse sin excusas y ofrecer una alternativa concreta recupera la experiencia mejor que dar explicaciones."
     },
     {
       "idx": "20.6",
@@ -1635,7 +1640,8 @@
           "type": "tip",
           "text": "El cierre es tu última oportunidad de fidelizar: ofrece postre/café (más ticket) sin presionar, agiliza el pago y despide por su nombre. Un <b>'Thank you, do come again'</b> sincero vale más que cualquier descuento."
         }
-      ]
+      ],
+      "reasoning": "La cuenta es el último recuerdo del servicio. Preguntar cómo quiere pagar y despedirse personalmente cierra la experiencia en positivo y anima a volver."
     }
   ]
 }

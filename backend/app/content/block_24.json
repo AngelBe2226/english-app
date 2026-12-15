@@ -300,7 +300,8 @@
           "type": "exception",
           "text": "El más traicionero: <b>actually ≠ actualmente</b>. Actually = 'en realidad' (corrige o matiza); 'actualmente' = <b>currently / at present</b>. Y 'embarrassed' (avergonzado) ≠ 'pregnant' (embarazada): este error da lugar a situaciones cómicas."
         }
-      ]
+      ],
+      "reasoning": "Estos falsos amigos (<i>assist, carpet, sensible</i>) cambian el sentido de la frase sin que lo notes, porque parecen correctos. Por eso conviene revisarlos antes de cualquier texto profesional."
     },
     {
       "idx": "24.2",
@@ -558,7 +559,8 @@
           "type": "exception",
           "text": "Dos calcos fatales: <b>'I have X years'</b> (edad) → 'I'm X'; y omitir el <b>sujeto</b> ('Is raining') → el inglés casi nunca lo omite: 'It's raining', 'There is…', 'It's difficult'."
         }
-      ]
+      ],
+      "reasoning": "El español mueve las palabras con libertad gracias a sus terminaciones; el inglés no, porque es el orden el que indica la función. Calcar el orden del español es el error más visible."
     },
     {
       "idx": "24.3",
@@ -795,7 +797,8 @@
           "type": "exception",
           "text": "Regla de oro: <b>un solo negativo por oración</b>. O niegas el verbo y usas 'any-' (don't know anything), o usas la palabra negativa con verbo afirmativo (know nothing). Nunca los dos ('don't know nothing')."
         }
-      ]
+      ],
+      "reasoning": "En inglés estándar una sola negación basta: <i>I don't need anything</i>, no <i>nothing</i>. Dos negaciones se anulan, cuando en español refuerzan."
     },
     {
       "idx": "24.4",
@@ -1071,7 +1074,8 @@
           "type": "exception",
           "text": "Truco: <b>tell</b> casi siempre lleva a quién (tell <b>me/him</b>); <b>say</b> no ('say that…', o 'say <b>to</b> me' con preposición). Y memoriza los bloques fijos de make/do: no hay lógica, es de memoria."
         }
-      ]
+      ],
+      "reasoning": "El español «hacer» se reparte entre <i>make</i> (crear) y <i>do</i> (realizar), y «decir» entre <i>say</i> (lo dicho) y <i>tell</i> (a alguien). <i>tell</i> siempre necesita a quién."
     },
     {
       "idx": "24.5",
@@ -1330,7 +1334,8 @@
           "type": "exception",
           "text": "Los tres fallos estrella: <b>'since two hours'</b> (→ for), <b>'during two hours'</b> (→ for), y <b>'before two years'</b> para 'hace' (→ two years ago). 'during' nunca expresa cuánto, solo cuándo."
         }
-      ]
+      ],
+      "reasoning": "El español usa «desde hace» o «durante» donde el inglés distingue <i>for</i> (cuánto tiempo), <i>since</i> (desde cuándo) y <i>ago</i> (cuánto hace, con pasado simple)."
     },
     {
       "idx": "24.6",
@@ -1617,7 +1622,8 @@
           "type": "exception",
           "text": "No traduzcas la preposición: memoriza el bloque verbo/adjetivo + preposición. Los más repetidos: <b>depend on</b> (no 'of'), <b>married to</b> (no 'with'), <b>arrive at/in</b> (no 'to'), <b>listen to</b> y <b>wait for</b> (que en español no llevan nada)."
         }
-      ]
+      ],
+      "reasoning": "Las preposiciones no se traducen una a una porque cada lengua organiza el espacio y las relaciones a su manera. Lo seguro es aprender la preposición con su verbo o adjetivo."
     },
     {
       "idx": "24.7",
@@ -1910,7 +1916,8 @@
           "type": "exception",
           "text": "Incontables singulares clave: <b>news, information, advice, furniture, money, homework, progress</b> → 'is', sin plural. Pero <b>people</b> es plural → 'are'. Y no olvides la -s de he/she/it en presente: es el error más frecuente al hablar rápido."
         }
-      ]
+      ],
+      "reasoning": "La <i>-s</i> de tercera persona y la del plural son casi la única morfología que le queda al inglés, por eso se nota mucho cuando falta. Los incontables (<i>information, advice</i>) nunca la llevan."
     },
     {
       "idx": "24.8",
@@ -2150,7 +2157,8 @@
           "type": "exception",
           "text": "El error más común es <b>poner 'the' de más</b> por calcar 'el/la': 'I love THE music' → 'I love music'. Regla rápida: sentido general = sin 'the'; algo concreto que ambos ya identificamos = con 'the'."
         }
-      ]
+      ],
+      "reasoning": "El español pone «el/la» para hablar en general; el inglés no: <i>Life is short</i>. <i>the</i> solo aparece cuando se trata de algo concreto e identificado."
     }
   ]
 }

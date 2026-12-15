@@ -157,7 +157,8 @@
           "¿Incluyes al menos un dato práctico (horario/servicio)?",
           "¿Cierras ofreciendo ayuda?"
         ]
-      }
+      },
+      "reasoning": "Un texto breve y práctico permite practicar la lectura en busca de datos concretos (horarios, servicios), que es la habilidad más útil en el día a día."
     },
     {
       "idx": "27.2",
@@ -323,7 +324,8 @@
           "¿Reconoces el punto negativo sin ponerte a la defensiva?",
           "¿Invitas a volver?"
         ]
-      }
+      },
+      "reasoning": "Una reseña mezcla hechos y opinión. Leerla obliga a distinguir qué es valoración (adjetivos, matices) y qué es información, como hace un gerente al analizar comentarios."
     },
     {
       "idx": "27.3",
@@ -489,7 +491,8 @@
           "¿Usas vocabulario del sector (refurbished, move-in ready…)?",
           "¿Terminas con una llamada a la acción?"
         ]
-      }
+      },
+      "reasoning": "Los anuncios inmobiliarios condensan mucha información con abreviaturas y adjetivos de venta. Leerlos entrena a detectar los datos reales tras el tono comercial."
     },
     {
       "idx": "27.4",
@@ -659,7 +662,8 @@
           "type": "tip",
           "text": "Fíjate en el cierre: <b>Yours faithfully</b> se usa cuando empiezas con 'Dear Sir or Madam' (sin nombre); <b>Yours sincerely</b> cuando conoces el nombre (Dear Mr Morgan). Es un detalle que marca nivel en cartas formales."
         }
-      ]
+      ],
+      "reasoning": "Un email de reclamación tiene estructura clara: problema, pruebas y petición. Identificarla ayuda a responder punto por punto y no dejar nada sin contestar."
     },
     {
       "idx": "27.5",
@@ -802,7 +806,8 @@
           "¿Añades una opinión o propuesta concreta?",
           "¿Usas 1–2 términos del texto correctamente?"
         ]
-      }
+      },
+      "reasoning": "Un texto expositivo B2 organiza ideas con conectores y datos. Leerlo entrena a seguir un argumento y a separar lo principal de los ejemplos."
     },
     {
       "idx": "27.6",
@@ -964,7 +969,8 @@
           "¿Apoyas tu opinión con un ejemplo concreto?",
           "¿Usas conectores de nivel (by contrast, crucially, in short) y 2–3 términos del texto?"
         ]
-      }
+      },
+      "reasoning": "Un texto de reflexión C1 trabaja con matices, ideas abstractas e ironía. Leerlo entrena a inferir la postura del autor, que no siempre se dice de forma directa."
     }
   ]
 }

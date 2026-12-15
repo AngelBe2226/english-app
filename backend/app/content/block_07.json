@@ -297,7 +297,8 @@
           "type": "emphasis",
           "text": "Se omite <b>if</b> y el auxiliar va al frente: 'Should you need…', 'Were I you…', 'Had we known…'. Registro muy formal (contratos, discursos)."
         }
-      ]
+      ],
+      "reasoning": "Quitar <i>if</i> e invertir (<i>Had I known…</i>) es una forma antigua que se conserva en el registro formal. La inversión sustituye a la conjunción y da un tono escrito y más cuidado."
     },
     {
       "idx": "7.2",
@@ -590,7 +591,8 @@
           "type": "exception",
           "text": "Tras un negativo/restrictivo al inicio, <b>inversión</b> sujeto-auxiliar: 'Never <b>have I</b> seen', 'Rarely <b>do we</b> offer'. Sin él, orden normal."
         }
-      ]
+      ],
+      "reasoning": "Cuando un adverbio negativo o restrictivo va al principio (<i>Never, Rarely, Not only</i>), la frase toma el orden de pregunta. Es una forma de énfasis: rompe el orden normal para llamar la atención."
     },
     {
       "idx": "7.3",
@@ -875,7 +877,8 @@
           "type": "tip",
           "text": "Para enfatizar: 'It was <b>X</b> that/who…' (destaca X) o '<b>What</b>… is…' (destaca el resto). Muy útil en speaking para resaltar la idea clave."
         }
-      ]
+      ],
+      "reasoning": "La <i>cleft</i> parte la frase en dos para poner el foco en un elemento: <i>It was María who called</i>. El español lo hace con «Fue María quien…»; el inglés depende de esta estructura porque su orden de palabras es fijo."
     },
     {
       "idx": "7.4",
@@ -1153,7 +1156,8 @@
           "type": "emphasis",
           "text": "Nivel C2: 'So + adj + were they that…', 'Only then did…'. Reserva para writing formal; en oral, con moderación."
         }
-      ]
+      ],
+      "reasoning": "Adelantar un lugar o un movimiento e invertir (<i>Here comes the bus</i>) crea un efecto narrativo o de escena. Con pronombres no hay inversión: <i>Here it comes</i>."
     },
     {
       "idx": "7.5",
@@ -1390,7 +1394,8 @@
           "type": "exception",
           "text": "Tras do/does/did enfático, el verbo va en <b>base</b>: 'She <b>does care</b>' (no 'does cares'), 'We <b>did send</b>' (no 'did sent'). El do/does/did lleva la marca de tiempo y persona."
         }
-      ]
+      ],
+      "reasoning": "En afirmativa el auxiliar <i>do</i> normalmente no aparece; si lo pones y lo acentúas, contradice una duda: <i>I <b>did</b> call you!</i>. El énfasis recae en la verdad de la frase."
     },
     {
       "idx": "7.6",
@@ -1628,7 +1633,8 @@
           "type": "exception",
           "text": "Con adverbio de lugar al frente y sujeto <b>no pronominal</b>, se invierte el verbo pleno (Here <b>comes the bus</b>). Pero con <b>pronombre</b> NO se invierte: 'Here <b>she comes</b>', 'There <b>it goes</b>'."
         }
-      ]
+      ],
+      "reasoning": "Poner al principio algo que normalmente va al final (<i>That I can't accept</i>) lo convierte en tema o contraste. Como el orden inglés es rígido, cualquier cambio de orden se nota mucho."
     },
     {
       "idx": "7.7",
@@ -1879,7 +1885,8 @@
           "type": "exception",
           "text": "El auxiliar de la respuesta debe coincidir con el de la frase: be→be (So <b>is</b> he), modal→modal (So <b>can</b> we), presente→do/does, pasado→did. 'Neither' y 'Nor' son intercambiables; van con verbo afirmativo."
         }
-      ]
+      ],
+      "reasoning": "<i>So</i> y <i>Neither</i> sustituyen la frase entera y repiten solo el auxiliar invertido. Es la forma más económica de decir «yo también» o «yo tampoco» sin repetir el verbo."
     },
     {
       "idx": "7.8",
@@ -2144,7 +2151,8 @@
           "type": "exception",
           "text": "La posición de <b>only</b> cambia el sentido: colócalo justo delante de lo que enfatizas. 'Only she saw it' (solo ella), 'She only saw it' (solo lo vio, no lo tocó), 'She saw only it' (solo eso vio)."
         }
-      ]
+      ],
+      "reasoning": "<i>only, even, just</i> afectan a la palabra que tienen al lado, así que su posición cambia el significado: <i>Only I saw her</i> ≠ <i>I only saw her</i>."
     }
   ]
 }

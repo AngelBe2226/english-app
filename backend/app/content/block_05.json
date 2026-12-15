@@ -312,7 +312,8 @@
           "type": "exception",
           "text": "El sujeto casi nunca se omite: 'It's raining' (no 'Is raining'). Para 'hay' se usa <b>there is / there are</b>."
         }
-      ]
+      ],
+      "reasoning": "El inglés tiene un orden fijo, <b>S-V-O</b>, porque apenas tiene terminaciones. Es la posición la que dice quién hace qué: <i>The dog bit the man</i> ≠ <i>The man bit the dog</i>."
     },
     {
       "idx": "5.2",
@@ -586,7 +587,8 @@
           "type": "tip",
           "text": "El CD responde a ¿qué? / ¿a quién? y se sustituye por it/them/him/her: 'She booked <b>it</b>'."
         }
-      ]
+      ],
+      "reasoning": "El CD va inmediatamente después del verbo, sin preposición, y nada se interpone entre ellos. Por eso <i>I speak English well</i>, nunca <i>I speak well English</i>."
     },
     {
       "idx": "5.3",
@@ -865,7 +867,8 @@
           "type": "emphasis",
           "text": "Dos órdenes: 'I gave <b>the client</b> a discount' o 'I gave a discount <b>to the client</b>'. Sin preposición cuando va justo tras el verbo."
         }
-      ]
+      ],
+      "reasoning": "Si el CI va primero, va sin preposición (<i>give him the key</i>); si va después, lleva <i>to/for</i> (<i>give the key to him</i>). La información nueva o más larga suele ir al final."
     },
     {
       "idx": "5.4",
@@ -1140,7 +1143,8 @@
           "type": "tip",
           "text": "Orden habitual del CC: <b>modo → lugar → tiempo</b> ('She worked hard at the office yesterday'). El tiempo también puede ir al principio."
         }
-      ]
+      ],
+      "reasoning": "Los complementos circunstanciales son opcionales y van al final, o al principio si quieres destacarlos. Nunca entre el verbo y su objeto."
     },
     {
       "idx": "5.5",
@@ -1405,7 +1409,8 @@
           "type": "exception",
           "text": "Tras verbos copulativos (be, seem, look, feel) va <b>adjetivo</b>, no adverbio: 'It looks <b>good</b>', no 'looks well' (well = de salud)."
         }
-      ]
+      ],
+      "reasoning": "El predicativo describe al sujeto o al objeto a través de verbos como <i>be, become, seem</i>, o <i>make, call, find</i>. No recibe la acción: dice cómo es o cómo queda algo."
     },
     {
       "idx": "5.6",
@@ -1657,7 +1662,8 @@
           "type": "exception",
           "text": "Cuando el pronombre interrogativo es el <b>sujeto</b> (who, what, which), NO se usa 'do/did' ni hay inversión: 'Who <b>called</b>?' (no 'Who did call?'), 'What <b>happened</b>?'."
         }
-      ]
+      ],
+      "reasoning": "Para preguntar se invierte el auxiliar y el sujeto. Si no hay auxiliar se añade <i>do</i>, porque el inglés moderno ya no invierte el verbo principal (<i>Do you work?</i>, no <i>Work you?</i>)."
     },
     {
       "idx": "5.7",
@@ -1911,7 +1917,8 @@
           "type": "exception",
           "text": "Tras do/does/did + not, el verbo va en <b>base</b> (didn't <b>know</b>, no 'didn't knew'). Y en inglés NO hay doble negación: 'I don't want <b>anything</b>', nunca 'I don't want nothing'."
         }
-      ]
+      ],
+      "reasoning": "La negación necesita un auxiliar al que pegarse (<i>don't, isn't, can't</i>). Si no lo hay, se usa <i>do</i>: el verbo principal no se niega solo."
     },
     {
       "idx": "5.8",
@@ -2160,7 +2167,8 @@
           "type": "exception",
           "text": "Afirmativa → coletilla negativa, y al revés. Excepciones: 'I am… , <b>aren't I</b>?' y 'Let's… , <b>shall we</b>?'. Con 'there is', la coletilla repite 'there' (there isn't, is there?)."
         }
-      ]
+      ],
+      "reasoning": "La coletilla repite el auxiliar con la polaridad contraria para pedir confirmación (<i>It's nice, isn't it?</i>). Es como el «¿verdad?» o «¿no?» del español, pero tiene que concordar con el verbo."
     },
     {
       "idx": "5.9",
@@ -2407,7 +2415,8 @@
           "type": "exception",
           "text": "Tras 'Why don't we/you' y 'Let's' va el verbo en <b>base</b> (Let's <b>go</b>); tras 'How about' va <b>-ing</b> (How about <b>going</b>?). 'Let me' se usa para ofrecerte tú a hacer algo."
         }
-      ]
+      ],
+      "reasoning": "El imperativo no lleva sujeto porque siempre es «tú/vosotros». <i>Let's</i>, <i>Why don't we…?</i> y <i>How about…?</i> suavizan la orden y la convierten en propuesta."
     },
     {
       "idx": "5.10",
@@ -2659,7 +2668,8 @@
           "type": "exception",
           "text": "Con phrasal verbs <b>separables</b>, el pronombre va SIEMPRE en medio: 'turn <b>it</b> off', nunca 'turn off it'. Los <b>inseparables</b> (look after, deal with, look into) no admiten separación: 'look after <b>it</b>'."
         }
-      ]
+      ],
+      "reasoning": "Si el objeto es un pronombre, <b>tiene que ir en medio</b> (<i>turn it off</i>), porque los pronombres son átonos y se apoyan en el verbo. Un nombre completo puede ir antes o después de la partícula."
     }
   ]
 }

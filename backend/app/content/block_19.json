@@ -271,7 +271,8 @@
           "type": "tip",
           "text": "Regla 80/20: en la fase de descubrimiento, el cliente habla el 80 % del tiempo. Cada pregunta abierta te da munición para presentar <b>justo lo que necesita</b>, no lo que tú quieres vender."
         }
-      ]
+      ],
+      "reasoning": "Se vende mejor cuando se pregunta antes de ofrecer. Las preguntas abiertas (<i>What are you looking for…?</i>) hacen hablar al cliente y te dicen qué beneficios destacar."
     },
     {
       "idx": "19.2",
@@ -530,7 +531,8 @@
           "type": "tip",
           "text": "Truco de oro: tras cada característica, di mentalmente <b>'…which means…'</b> y completa con lo que gana el cliente. Si no encuentras el beneficio, esa característica no vende."
         }
-      ]
+      ],
+      "reasoning": "El cliente no compra características sino lo que le aportan. Por eso el patrón «característica → <i>which means…</i> → beneficio» convence más que una lista de datos."
     },
     {
       "idx": "19.3",
@@ -785,7 +787,8 @@
           "type": "tip",
           "text": "El mejor momento para el upsell es <b>después</b> de que el cliente ya se ha ilusionado (fase de presentación) y <b>antes</b> del cierre. Ofrece una sola mejora clara: demasiadas opciones paralizan la decisión."
         }
-      ]
+      ],
+      "reasoning": "El upselling funciona cuando se presenta como una mejora para el cliente, no como más gasto. Por eso se habla de experiencia y valor (<i>for just… more, you'd get…</i>)."
     },
     {
       "idx": "19.4",
@@ -1054,7 +1057,8 @@
           "type": "exception",
           "text": "Evita 'yes, but…': el 'but' borra todo lo anterior y suena a discusión. Usa <b>'I understand, and…'</b>. Y nunca critiques a la competencia; habla de <b>tu</b> valor."
         }
-      ]
+      ],
+      "reasoning": "Una objeción suele esconder una duda. Reconocerla (<i>I understand</i>) y preguntar antes de responder permite resolver la causa real y no solo el síntoma."
     },
     {
       "idx": "19.5",
@@ -1322,7 +1326,8 @@
           "type": "exception",
           "text": "Regla de negociación: <b>nunca regales una concesión sin pedir algo a cambio</b> ('If you book today…'). Y tras un 'sí', deja de vender: confirma, agradece y cierra. Seguir hablando puede reabrir dudas."
         }
-      ]
+      ],
+      "reasoning": "La negociación en inglés usa condicionales (<i>If you…, we could…</i>): cada concesión se cambia por otra. Así nunca se cede gratis y el tono sigue siendo colaborativo."
     },
     {
       "idx": "19.6",
@@ -1584,7 +1589,8 @@
           "type": "tip",
           "text": "El seguimiento convierte una venta en muchas: un cliente satisfecho que se siente cuidado <b>repite y recomienda</b>. Un email de agradecimiento en 24 h y una petición de feedback bien planteada valen oro."
         }
-      ]
+      ],
+      "reasoning": "La venta no acaba al cobrar: el seguimiento convierte una compra en una relación y genera recomendaciones. Un mensaje breve y personal vale más que uno genérico."
     }
   ]
 }

@@ -357,7 +357,8 @@
           "type": "emphasis",
           "text": "<b>in</b> = dentro · <b>on</b> = superficie · <b>at</b> = punto. Ojo: 'in the car' pero 'on the bus / train / plane' (transporte grande)."
         }
-      ]
+      ],
+      "reasoning": "<i>at</i> ve el lugar como un punto, <i>on</i> como una superficie e <i>in</i> como un espacio con límites. No depende del lugar sino de cómo lo imaginas: <i>at the hotel</i> (punto de encuentro) frente a <i>in the hotel</i> (dentro)."
     },
     {
       "idx": "2.2",
@@ -674,7 +675,8 @@
           "type": "exception",
           "text": "at night, in the morning/afternoon/evening. 'at the weekend' (UK) vs 'on the weekend' (US). <b>Sin preposición</b> con next/last/this/every."
         }
-      ]
+      ],
+      "reasoning": "Es la misma geometría aplicada al tiempo: <i>at</i> para un momento exacto (hora), <i>on</i> para un día y <i>in</i> para un período más amplio (mes, año). De lo pequeño a lo grande: <b>at → on → in</b>."
     },
     {
       "idx": "2.3",
@@ -994,7 +996,8 @@
           "type": "exception",
           "text": "<b>arrive in</b> (ciudad/país), <b>arrive at</b> (lugar concreto): nunca 'arrive to'. 'to' marca destino; 'at/in' marca posición."
         }
-      ]
+      ],
+      "reasoning": "Las preposiciones de movimiento indican trayectoria (<i>to, into, through</i>), no posición. Por eso <i>go to</i> pero <i>be at</i>: el inglés separa el viaje del destino."
     },
     {
       "idx": "2.4",
@@ -1298,7 +1301,8 @@
           "type": "exception",
           "text": "<b>because</b> + oración; <b>because of / due to</b> + sustantivo. <b>despite / in spite of</b> + sustantivo o -ing, nunca + oración completa."
         }
-      ]
+      ],
+      "reasoning": "<i>for</i> mira hacia la meta (finalidad, beneficiario), <i>by</i> indica el medio o el agente y <i>with</i> el instrumento que acompaña. El español usa «por» y «para» de otra manera, y por eso no se traducen una a una."
     },
     {
       "idx": "2.5",
@@ -1650,7 +1654,8 @@
           "type": "tip",
           "text": "Si tras la preposición va otro verbo, va en <b>-ing</b>: 'insist on <b>paying</b>', 'succeed in <b>closing</b>', 'look forward to <b>hearing</b>'."
         }
-      ]
+      ],
+      "reasoning": "La preposición va ligada al verbo por costumbre histórica, no por lógica: <i>depend on</i>, <i>listen to</i>. Hay que aprenderla como parte del verbo, igual que en español «pensar en»."
     },
     {
       "idx": "2.6",
@@ -1985,7 +1990,8 @@
           "type": "exception",
           "text": "No coinciden con el español: good <b>at</b> (no 'in'), married <b>to</b> (no 'with'), interested <b>in</b> (no 'on'), afraid <b>of</b>."
         }
-      ]
+      ],
+      "reasoning": "El adjetivo también «pide» su preposición, y muchas veces no coincide con el español: <i>good at</i> (bueno en), <i>interested in</i>. Apréndelo en bloque."
     },
     {
       "idx": "2.7",
@@ -2239,7 +2245,8 @@
           "type": "exception",
           "text": "Momentos del día: <b>in</b> the morning/afternoon/evening, pero <b>at</b> night y <b>at</b> noon/midnight. Y 'at the weekend' (británico) vs 'on the weekend' (americano)."
         }
-      ]
+      ],
+      "reasoning": "Son las tres preposiciones más usadas porque cubren punto, superficie y contenedor tanto en lugar como en tiempo. Dominar esa imagen resuelve la mayoría de los casos."
     },
     {
       "idx": "2.8",
@@ -2513,7 +2520,8 @@
           "type": "exception",
           "text": "<b>during</b> va con sustantivo (during the film); <b>while</b> con verbo (while I watched the film). Y ojo: <b>by</b> = fecha límite única (by 5pm); <b>until</b> = la acción continúa hasta ese momento (until 5pm)."
         }
-      ]
+      ],
+      "reasoning": "<i>for</i> mide la duración, <i>since</i> marca el punto de inicio y <i>during</i> responde a «cuándo dentro de qué período». <i>while</i> es conjunción y va con verbo; <i>during</i> va con nombre."
     },
     {
       "idx": "2.9",
@@ -2815,7 +2823,8 @@
           "type": "exception",
           "text": "Casi nunca coincide con el español: 'razón <i>de</i>' → reason <b>for</b>, 'solución <i>a</i>' → solution <b>to</b>, 'aumento <i>de</i>' → increase <b>in</b>. Memorízalos como bloque, no traduzcas la preposición."
         }
-      ]
+      ],
+      "reasoning": "El sustantivo suele conservar la preposición de su verbo o adjetivo (<i>interested in → interest in</i>), pero no siempre. Por eso conviene aprender la pareja nombre + preposición."
     },
     {
       "idx": "2.10",
@@ -3054,7 +3063,8 @@
           "type": "exception",
           "text": "Transporte: <b>by</b> car/bus/train/plane (sin artículo), pero <b>on</b> foot y <b>on</b> the bus/train cuando piensas en estar dentro. Pago: <b>in</b> cash pero <b>by</b> card/cheque."
         }
-      ]
+      ],
+      "reasoning": "Son combinaciones fijadas por el uso (<i>on time, by mistake, in charge</i>). No se analizan: se aprenden como una palabra."
     },
     {
       "idx": "2.11",
@@ -3320,7 +3330,8 @@
           "type": "exception",
           "text": "<b>because of</b> / <b>despite</b> / <b>due to</b> van con <b>sustantivo</b> o <b>-ing</b>; sus equivalentes con oración son <b>because</b> / <b>although</b>. 'Despite <b>the delay</b>' vs 'Although <b>it was delayed</b>'."
         }
-      ]
+      ],
+      "reasoning": "Las locuciones (<i>because of, in spite of</i>) funcionan como una sola preposición y van seguidas de nombre o de <i>-ing</i>, nunca de una oración completa. Para una oración se usa la conjunción: <i>because</i>."
     },
     {
       "idx": "2.12",
@@ -3561,7 +3572,8 @@
           "type": "exception",
           "text": "En inglés estándar la preposición va al <b>final</b> (Who are you waiting for?). Adelantarla ('For whom are you waiting?') solo se usa en registro muy formal. Con phrasal verbs la partícula va siempre al final."
         }
-      ]
+      ],
+      "reasoning": "En inglés la preposición se queda «pegada» a su verbo aunque el objeto se adelante (<i>Who are you waiting for?</i>). En la lengua hablada es lo normal; adelantarla (<i>For whom…</i>) suena muy formal."
     },
     {
       "idx": "2.13",
@@ -3827,7 +3839,8 @@
           "type": "exception",
           "text": "Las tres palabras van juntas y en orden fijo. En 'look forward <b>to</b>', ese 'to' es preposición, así que le sigue <b>-ing</b> (look forward to <b>seeing</b> you), no infinitivo."
         }
-      ]
+      ],
+      "reasoning": "Verbo + partícula + preposición forman una unidad con significado propio (<i>look forward to</i>), por eso no se pueden separar ni traducir palabra por palabra."
     }
   ]
 }

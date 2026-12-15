@@ -364,7 +364,8 @@
           "type": "emphasis",
           "text": "Aprende las colocaciones como <b>bloques</b>, no palabra por palabra: se dice <b>make</b> a decision, no <i>do</i> a decision."
         }
-      ]
+      ],
+      "reasoning": "Las colocaciones son combinaciones que el uso ha fijado: <i>heavy rain</i>, no <i>strong rain</i>. No hay lógica que las explique; usarlas bien es lo que hace sonar natural."
     },
     {
       "idx": "13.2",
@@ -773,7 +774,8 @@
           "type": "exception",
           "text": "Clásicos: <b>actually</b> = de hecho (no \"actualmente\"=currently); <b>assist</b> = ayudar (no \"asistir a\"=attend); <b>sensible</b> = sensato (no \"sensible\"=sensitive)."
         }
-      ]
+      ],
+      "reasoning": "Comparten origen latino con el español, pero el significado se ha alejado con los siglos (<i>actually</i> = en realidad, <i>embarrassed</i> = avergonzado). Parecen fáciles y por eso son peligrosos."
     },
     {
       "idx": "13.3",
@@ -1136,7 +1138,8 @@
           "type": "tip",
           "text": "Son las palabras que más repetirás en tu examen de Meliá: domínalas hasta que salgan solas."
         }
-      ]
+      ],
+      "reasoning": "El vocabulario de hostelería mezcla términos franceses (<i>concierge, à la carte</i>) y fórmulas fijas de cortesía. Dominarlo da seguridad en las situaciones que más se repiten."
     },
     {
       "idx": "13.4",
@@ -1495,7 +1498,8 @@
           "type": "tip",
           "text": "Vocabulario inmobiliario para D-Live: memoriza <b>lease</b>, <b>mortgage</b>, <b>valuation</b> y <b>tenant</b>."
         }
-      ]
+      ],
+      "reasoning": "El vocabulario inmobiliario cambia entre el inglés británico y el americano (<i>flat/apartment</i>). Conviene adaptarse al cliente y usar términos precisos para evitar malentendidos."
     },
     {
       "idx": "13.5",
@@ -1767,7 +1771,8 @@
           "type": "exception",
           "text": "El error clásico del hispanohablante es confundir <b>make</b> y <b>do</b> (ambos 'hacer'): 'make a decision' (no 'do a decision'), pero 'do the homework' (no 'make the homework'). Apréndelos como bloque fijo."
         }
-      ]
+      ],
+      "reasoning": "<i>make</i> se usa para crear o producir y <i>do</i> para realizar tareas o actividades. <i>take</i> y <i>have</i> forman expresiones fijas de experiencia (<i>take a break, have a look</i>)."
     },
     {
       "idx": "13.6",
@@ -2099,7 +2104,8 @@
           "type": "exception",
           "text": "La forma del prefijo de negación depende de la letra inicial: <b>im-</b> ante p/m (impossible), <b>ir-</b> ante r (irregular), <b>il-</b> ante l (illegal), <b>in-</b> en el resto (incorrect). No hay regla perfecta: verifícalo."
         }
-      ]
+      ],
+      "reasoning": "Prefijos y sufijos cambian el significado o la categoría de la palabra de forma previsible: <i>un-</i> niega y <i>-ness</i> convierte en nombre. Con unas pocas piezas multiplicas tu vocabulario."
     },
     {
       "idx": "13.7",
@@ -2393,7 +2399,8 @@
           "type": "exception",
           "text": "Cuidado con 'turnover': en finanzas = facturación, pero 'staff turnover' = rotación de personal. Y 'quote' aquí es presupuesto (nombre) o citar (verbo), no 'cuota' (que es 'fee' o 'quota')."
         }
-      ]
+      ],
+      "reasoning": "El inglés de negocios prefiere términos precisos y a menudo abstractos (<i>revenue, margin, forecast</i>), porque en las cifras la ambigüedad sale cara."
     },
     {
       "idx": "13.8",
@@ -2693,7 +2700,8 @@
           "type": "exception",
           "text": "Truco: <b>it's</b> siempre = 'it is/it has' (lleva apóstrofo por la contracción); <b>its</b> es posesivo, sin apóstrofo. Igual con your/you're y their/they're: el apóstrofo marca la contracción."
         }
-      ]
+      ],
+      "reasoning": "Las palabras que se confunden comparten forma o se traducen igual al español (<i>borrow/lend, rob/steal</i>). Para distinguirlas, fíjate en el punto de vista o en qué objeto llevan."
     }
   ]
 }

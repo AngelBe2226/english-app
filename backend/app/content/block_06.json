@@ -297,7 +297,8 @@
           "type": "tip",
           "text": "La conjunción <b>that</b> suele poder <b>omitirse</b>: 'I think (that) he's right', 'She said (that) she was busy'."
         }
-      ]
+      ],
+      "reasoning": "Una oración entera puede funcionar como un nombre (sujeto u objeto): <i>What he said</i> surprised me. Dentro de ella el orden es de afirmación, no de pregunta, porque ya no se pregunta nada."
     },
     {
       "idx": "6.2",
@@ -617,7 +618,8 @@
           "type": "exception",
           "text": "Restrictivas (sin comas) admiten <b>that</b>; no restrictivas (con comas) solo <b>who/which</b>, nunca 'that'."
         }
-      ]
+      ],
+      "reasoning": "La relativa funciona como un adjetivo largo: describe a un nombre con una oración completa. Va justo detrás del nombre para que quede claro a quién describe."
     },
     {
       "idx": "6.3",
@@ -922,7 +924,8 @@
           "type": "exception",
           "text": "Tras <b>when / as soon as / until / before / after</b> NO se usa 'will' para el futuro: 'When he <b>arrives</b>' (no 'will arrive')."
         }
-      ]
+      ],
+      "reasoning": "En las oraciones de tiempo, el futuro lo marca la principal; por eso la subordinada va en presente: <i>When she arrives, I'll call you</i>. Decir el futuro dos veces sería redundante."
     },
     {
       "idx": "6.4",
@@ -1213,7 +1216,8 @@
           "type": "tip",
           "text": "<b>unless</b> = 'if…not'. <b>provided that / as long as</b> introducen una condición imprescindible ('siempre que')."
         }
-      ]
+      ],
+      "reasoning": "<i>if</i> plantea una condición y la principal da el resultado. El tiempo verbal indica cuán real ves la situación: cuanto más «atrás» en el tiempo, más hipotética."
     },
     {
       "idx": "6.5",
@@ -1488,7 +1492,8 @@
           "type": "emphasis",
           "text": "<b>because</b> es la más neutra; <b>since / as</b> (más formales) suelen ir al <b>principio</b>: 'Since you're a member, …'."
         }
-      ]
+      ],
+      "reasoning": "<i>because</i> da una causa nueva para el oyente; <i>since</i> y <i>as</i> presentan una causa ya conocida y por eso suelen ir al principio. Elegir uno u otro indica qué información es nueva."
     },
     {
       "idx": "6.6",
@@ -1768,7 +1773,8 @@
           "type": "exception",
           "text": "although / even though + <b>oración</b>; despite / in spite of + <b>sustantivo o -ing</b>. No mezclar: 'despite the rain' / 'although it rained'."
         }
-      ]
+      ],
+      "reasoning": "<i>although</i> admite un hecho que choca con el resultado. Con él no se usa <i>but</i>: la oposición ya está dicha una vez (en español «aunque…, pero» también es incorrecto)."
     },
     {
       "idx": "6.7",
@@ -2052,7 +2058,8 @@
           "type": "tip",
           "text": "<b>so that</b> + oración (con can/could/would); <b>to / in order to</b> + infinitivo cuando el sujeto es el mismo."
         }
-      ]
+      ],
+      "reasoning": "La finalidad se expresa sobre todo con el infinitivo con <i>to</i>, que en inglés ya apunta a una meta. <i>so that</i> se usa cuando cambia el sujeto o hace falta un modal."
     },
     {
       "idx": "6.8",
@@ -2343,7 +2350,8 @@
           "type": "exception",
           "text": "<b>so</b> + adjetivo/adverbio (so good that…); <b>such</b> + (a/an) + sustantivo (such a good deal that…)."
         }
-      ]
+      ],
+      "reasoning": "<i>so…that</i> y <i>such…that</i> enlazan una intensidad con su consecuencia: la primera parte prepara la expectativa y <i>that</i> la resuelve."
     },
     {
       "idx": "6.9",
@@ -2586,7 +2594,8 @@
           "type": "exception",
           "text": "Con <b>as if / as though</b>, si la comparación es <b>irreal</b>, el verbo va en pasado aunque el tiempo sea presente: 'She talks as if she <b>knew</b> him' (=no lo conoce). Con 'were' para todas las personas en registro formal (as if he <b>were</b>…)."
         }
-      ]
+      ],
+      "reasoning": "<i>as if/as though</i> comparan con una situación imaginada. Por eso admiten un pasado «irreal» (<i>as if he were the boss</i>) cuando la comparación no es verdad."
     },
     {
       "idx": "6.10",
@@ -2823,7 +2832,8 @@
           "type": "exception",
           "text": "<b>where</b> señala un lugar concreto; <b>wherever</b> = 'en cualquier lugar que'. No añadas preposición extra: 'the place <b>where</b> we met', no 'where in we met'."
         }
-      ]
+      ],
+      "reasoning": "<i>where</i> sitúa la acción en un lugar concreto; <i>wherever</i> lo abre a cualquier lugar. El sufijo <i>-ever</i> siempre añade «da igual cuál»."
     },
     {
       "idx": "6.11",
@@ -3068,7 +3078,8 @@
           "type": "exception",
           "text": "Tras <b>than</b>, el registro formal usa sujeto + verbo (than <b>I do</b>); el informal, pronombre objeto (than <b>me</b>). La cláusula suele reducirse omitiendo lo repetido: 'longer than expected' (= than it was expected)."
         }
-      ]
+      ],
+      "reasoning": "En la segunda parte de una comparación se omite lo que se repite (<i>She works harder than I do</i>). El auxiliar se queda para marcar el tiempo verbal."
     },
     {
       "idx": "6.12",
@@ -3319,7 +3330,8 @@
           "type": "exception",
           "text": "El sujeto del participio debe ser el mismo que el de la principal. 'Walking to work, the rain started' es un error (dangling participle): la lluvia no camina → 'Walking to work, <b>I</b> got caught in the rain'."
         }
-      ]
+      ],
+      "reasoning": "Si las dos oraciones tienen el mismo sujeto, el inglés lo omite y usa el participio: <i>-ing</i> para la voz activa o simultánea y <i>-ed</i> para la pasiva. Así la frase queda más compacta y elegante."
     },
     {
       "idx": "6.13",
@@ -3570,7 +3582,8 @@
           "type": "exception",
           "text": "<b>what</b> ya incluye su antecedente ('lo que'), así que no se combina con 'the thing': di 'I got <b>what</b> I wanted', no 'the thing what I wanted'. Con antecedente explícito se usa that/which."
         }
-      ]
+      ],
+      "reasoning": "<i>what</i> significa «lo que» y ya incluye el antecedente, así que no se dice <i>the thing what</i>. <i>whatever</i> añade «cualquier cosa que»."
     }
   ]
 }

@@ -267,7 +267,8 @@
           "type": "tip",
           "text": "Cada recomendación gana con un <b>dato práctico</b> (distancia, precio, horario, mejor momento). Personaliza siempre con una pregunta previa: no es lo mismo un huésped con niños que una pareja o un grupo de senderistas."
         }
-      ]
+      ],
+      "reasoning": "Una buena recomendación tiene en cuenta los gustos del huésped. Preguntar primero (<i>What kind of things do you enjoy?</i>) convierte una lista genérica en un consejo personal."
     },
     {
       "idx": "21.2",
@@ -556,7 +557,8 @@
           "type": "tip",
           "text": "Da las direcciones <b>paso a paso</b> y ancla cada tramo en un <b>punto de referencia</b> visible (opposite the bank, next to the church). Y ofrece siempre marcarlo en un mapa: reduce dudas y errores."
         }
-      ]
+      ],
+      "reasoning": "Las indicaciones funcionan mejor con puntos de referencia y en orden (<i>go past…, then…</i>) que con distancias exactas. El imperativo aquí no es descortés: es claro."
     },
     {
       "idx": "21.3",
@@ -827,7 +829,8 @@
           "type": "tip",
           "text": "Da siempre <b>tiempo + precio aproximados</b> ('about half an hour, around €25'): el huésped decide con la información completa. Y ofrece hacer la gestión tú ('I'll book / I'll call'): es lo que diferencia a un buen conserje."
         }
-      ]
+      ],
+      "reasoning": "Al recomendar transporte, el huésped necesita lo práctico: cuánto tarda, cuánto cuesta y dónde se coge. Dar esas tres cosas evita más preguntas."
     },
     {
       "idx": "21.4",
@@ -1093,7 +1096,8 @@
           "type": "tip",
           "text": "Confirma siempre <b>fecha, hora y número de personas</b> antes de reservar, y cierra dando la <b>logística</b> (punto y hora de encuentro) + una confirmación por escrito. Si algo está lleno, ofrece <b>una alternativa</b>, nunca un simple 'no'."
         }
-      ]
+      ],
+      "reasoning": "Reservar por el cliente exige confirmar detalles (fecha, número de personas, nombre) y repetirlos al final, porque un error pequeño arruina el plan."
     },
     {
       "idx": "21.5",
@@ -1360,7 +1364,8 @@
           "type": "exception",
           "text": "En una emergencia, primero <b>tranquiliza y asume el control</b> ('Leave it with me'), luego actúa. Si hay riesgo para la salud o un delito, no improvises: llama a los servicios oficiales (112, médico, policía, embajada) e informa a tu responsable."
         }
-      ]
+      ],
+      "reasoning": "En una emergencia el lenguaje debe ser corto, calmado y con instrucciones claras. Hablar despacio y en imperativo da seguridad."
     },
     {
       "idx": "21.6",
@@ -1622,7 +1627,8 @@
           "type": "tip",
           "text": "Un consejo práctico a tiempo (clima, horarios, seguridad, agua) evita problemas y transmite cercanía. Cierra siempre con un deseo cálido y personalizado: es lo que el huésped recuerda y menciona en las reseñas."
         }
-      ]
+      ],
+      "reasoning": "La despedida es el momento de dejar huella: un consejo práctico o un buen deseo (<i>Have a safe trip!</i>) hace que el huésped recuerde el trato."
     }
   ]
 }

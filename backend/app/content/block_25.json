@@ -284,7 +284,8 @@
           "type": "tip",
           "text": "Cualificar bien ahorra visitas inútiles: antes de enseñar, ten claros <b>presupuesto, zona, imprescindibles y plazo</b>. Un comprador 'pre-approved' y con plazo corto es prioritario."
         }
-      ]
+      ],
+      "reasoning": "Cualificar al comprador (presupuesto, plazos, necesidades) evita enseñar casas que no encajan. Las preguntas abiertas y amables sacan información sin parecer un interrogatorio."
     },
     {
       "idx": "25.2",
@@ -546,7 +547,8 @@
           "type": "tip",
           "text": "La gente compra una <b>sensación</b>, no metros cuadrados: habla de luz, tranquilidad y de 'imaginarse viviendo aquí'. Sé honesto con los puntos débiles: anticiparlos genera confianza."
         }
-      ]
+      ],
+      "reasoning": "En la visita se venden sensaciones: se ayuda a imaginar la vida en la casa (<i>Imagine having breakfast here…</i>) más que a recitar metros."
     },
     {
       "idx": "25.3",
@@ -848,7 +850,8 @@
           "type": "tip",
           "text": "Cuidado con 'planta': <b>floor</b> (piso del edificio) vs <b>floor plan</b> (plano) vs <b>flooring</b> (suelo). Y 'm²' se dice <b>square metres</b>. El orden tipo→tamaño→distribución→estado→extras suena profesional."
         }
-      ]
+      ],
+      "reasoning": "Una descripción precisa (orientación, metros, estado) da confianza; los adjetivos exagerados la quitan. El inglés inmobiliario mezcla datos objetivos con un tono positivo."
     },
     {
       "idx": "25.4",
@@ -1128,7 +1131,8 @@
           "type": "exception",
           "text": "No confundas <b>asking price</b> (precio de salida, lo que se pide) con <b>sale price</b> (precio final de venta). Y 'valorar' = <b>to value</b> / una tasación = <b>a valuation</b> (no 'valoration')."
         }
-      ]
+      ],
+      "reasoning": "El precio se justifica con el mercado (comparables, demanda) para que no parezca arbitrario. Hablar en datos da autoridad y deja menos margen para regatear sin razones."
     },
     {
       "idx": "25.5",
@@ -1399,7 +1403,8 @@
           "type": "tip",
           "text": "'Under offer' = oferta aceptada pero sin cerrar aún (puede caerse). Una <b>cash offer</b> y la rapidez pesan tanto como el precio: véndelas. Y la urgencia honesta ('a lot of interest') solo funciona si es verdad."
         }
-      ]
+      ],
+      "reasoning": "En la negociación se presenta cada oferta de forma neutra y condicional. Así las dos partes mantienen la cara y el acuerdo sigue siendo posible."
     },
     {
       "idx": "25.6",
@@ -1671,7 +1676,8 @@
           "type": "exception",
           "text": "Dos momentos clave que se confunden: <b>exchange of contracts</b> (se vuelve vinculante, se paga la señal) y <b>completion</b> (se paga el resto y se entregan las llaves). No son lo mismo; entre ambos pueden pasar semanas."
         }
-      ]
+      ],
+      "reasoning": "El papeleo final se explica paso a paso y con lenguaje sencillo, porque el cliente extranjero teme lo que no entiende. La claridad aquí evita retrasos y desconfianza."
     }
   ]
 }

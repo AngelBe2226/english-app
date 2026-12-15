@@ -322,7 +322,8 @@
           "type": "emphasis",
           "text": "Unen elementos <b>del mismo nivel</b>. Al unir dos oraciones completas suele ir <b>coma</b> antes de la conjunción (…, but…)."
         }
-      ]
+      ],
+      "reasoning": "Las siete coordinantes (<i>for, and, nor, but, or, yet, so</i>) unen elementos del mismo nivel: palabra con palabra u oración con oración. Ninguna de las dos partes depende de la otra."
     },
     {
       "idx": "3.2",
@@ -624,7 +625,8 @@
           "type": "exception",
           "text": "Tras because/since/as va una <b>oración</b> (sujeto+verbo). Para 'causa + sustantivo' usa <b>because of / due to</b>, no 'because'."
         }
-      ]
+      ],
+      "reasoning": "La subordinante convierte una oración en parte de otra (causa, tiempo, condición). La oración que introduce no tiene sentido sola: <i>because it rained</i> necesita la principal."
     },
     {
       "idx": "3.3",
@@ -914,7 +916,8 @@
           "type": "tip",
           "text": "Van en pareja y los dos elementos deben ser <b>paralelos</b> (misma categoría): 'both <b>the spa</b> and <b>the pool</b>', no 'both the spa and swimming'."
         }
-      ]
+      ],
+      "reasoning": "Van por parejas (<i>both…and, either…or</i>) para anunciar desde el principio que vienen dos elementos. Eso obliga a que ambos tengan la misma forma gramatical (paralelismo)."
     },
     {
       "idx": "3.4",
@@ -1207,7 +1210,8 @@
           "type": "emphasis",
           "text": "Los conectores de párrafo van al inicio y con <b>coma</b>: 'However, …', 'Therefore, …'. Suben mucho la nota de writing y speaking."
         }
-      ]
+      ],
+      "reasoning": "Los conectores discursivos unen ideas entre frases, no dentro de ellas. Por eso van tras punto o punto y coma y con coma: <i>However, …</i>. Guían al lector sobre la dirección del argumento."
     },
     {
       "idx": "3.5",
@@ -1467,7 +1471,8 @@
           "type": "exception",
           "text": "<b>however</b> es un adverbio: lleva puntuación (punto o punto y coma antes, coma después), no une dos oraciones como una conjunción. <b>whereas/while</b> sí unen dos oraciones dentro de la misma frase."
         }
-      ]
+      ],
+      "reasoning": "<i>but</i> une dentro de la frase; <i>however</i> conecta frases distintas; <i>although</i> subordina; y <i>whereas</i> compara dos hechos en paralelo. Cada uno pide una puntuación distinta según el nivel en que trabaja."
     },
     {
       "idx": "3.6",
@@ -1718,7 +1723,8 @@
           "type": "exception",
           "text": "<b>therefore/thus/hence</b> no son conjunciones: entre las dos oraciones va punto o punto y coma, no una coma sola. 'It rained, therefore we left' es incorrecto → 'It rained; therefore, we left' o 'It rained, so we left'."
         }
-      ]
+      ],
+      "reasoning": "<i>because</i> va con la causa y <i>so</i> con la consecuencia. <i>therefore</i> y <i>as a result</i> hacen lo mismo entre frases y con un registro más formal. Elegir uno u otro depende de qué quieres poner en primer plano."
     },
     {
       "idx": "3.7",
@@ -1957,7 +1963,8 @@
           "type": "exception",
           "text": "<b>besides</b> (además) no es lo mismo que <b>beside</b> (al lado de). Y 'also' va normalmente <b>dentro</b> de la frase (We also offer…), mientras que 'moreover/furthermore' abren una frase nueva con coma."
         }
-      ]
+      ],
+      "reasoning": "Los conectores de adición (<i>moreover, furthermore</i>) indican que el argumento suma peso; los de secuencia (<i>first, then, finally</i>) ordenan pasos. Ayudan al oyente a seguir la estructura."
     },
     {
       "idx": "3.8",
@@ -2201,7 +2208,8 @@
           "type": "exception",
           "text": "<b>e.g.</b> = 'por ejemplo' (for example); <b>i.e.</b> = 'es decir' (that is). No son intercambiables. <b>such as</b> va con sustantivos dentro de la frase, sin punto delante."
         }
-      ]
+      ],
+      "reasoning": "<i>for example</i> y <i>such as</i> concretan una idea general; <i>that is</i> e <i>in other words</i> la reformulan. Se usan para que el argumento abstracto se entienda."
     },
     {
       "idx": "3.9",
@@ -2462,7 +2470,8 @@
           "type": "exception",
           "text": "Tras conjunciones de tiempo (when, as soon as, once, until, before, after), el futuro se expresa en <b>presente</b>: 'when I <b>arrive</b>', nunca 'when I will arrive'. 'No sooner' abre la frase con inversión: 'No sooner <b>had we</b> opened than…'."
         }
-      ]
+      ],
+      "reasoning": "Las conjunciones de tiempo van seguidas de <b>presente aunque hablen del futuro</b> (<i>as soon as I arrive</i>): el futuro ya está marcado en la oración principal y no se repite."
     }
   ]
 }

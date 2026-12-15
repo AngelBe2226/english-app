@@ -321,7 +321,8 @@
           "type": "tip",
           "text": "Orden fijo: <b>opinión → tamaño → edad → forma → color → origen → material</b>. 'a lovely small old Italian table'."
         }
-      ]
+      ],
+      "reasoning": "El orden va de lo subjetivo a lo objetivo: la opinión va lejos del nombre y las propiedades fijas (material, tipo), pegadas a él. Lo más esencial del objeto queda más cerca del sustantivo."
     },
     {
       "idx": "4.2",
@@ -630,7 +631,8 @@
           "type": "exception",
           "text": "Cortos: -er / -est; largos: more / most. Irregulares: good→<b>better</b>→best, bad→<b>worse</b>→worst (ver Glosario §17.5)."
         }
-      ]
+      ],
+      "reasoning": "Las palabras cortas toman <i>-er/-est</i>; las largas, <i>more/most</i>. Es cuestión de ritmo: añadir sílabas a una palabra ya larga la haría difícil de pronunciar."
     },
     {
       "idx": "4.3",
@@ -920,7 +922,8 @@
           "type": "exception",
           "text": "Normalmente adj + -ly (quick→quickly), pero <b>good→well</b>, <b>fast→fast</b>, <b>hard→hard</b> (≠ 'hardly' = apenas)."
         }
-      ]
+      ],
+      "reasoning": "<i>-ly</i> convierte un adjetivo en adverbio para modificar el verbo: <i>careful → carefully</i>. El adjetivo describe a la persona o cosa; el adverbio describe cómo se hace la acción."
     },
     {
       "idx": "4.4",
@@ -1287,7 +1290,8 @@
           "type": "emphasis",
           "text": "Van <b>antes</b> del verbo principal pero <b>después</b> de 'to be' y de auxiliares: 'I <b>always</b> work' / 'I am <b>always</b> busy'."
         }
-      ]
+      ],
+      "reasoning": "Los adverbios de frecuencia van <b>antes del verbo principal</b> y después de <i>be</i>, porque modifican la acción entera. Por eso <i>I always work</i> pero <i>I am always late</i>."
     },
     {
       "idx": "4.5",
@@ -1594,7 +1598,8 @@
           "type": "exception",
           "text": "<b>too</b> = exceso negativo (too expensive = demasiado caro); <b>very</b> solo intensifica (very expensive = muy caro). No son intercambiables."
         }
-      ]
+      ],
+      "reasoning": "Los adverbios de grado (<i>very, quite, extremely</i>) gradúan la intensidad de un adjetivo o adverbio y van justo delante de él, la palabra a la que afectan."
     },
     {
       "idx": "4.6",
@@ -1839,7 +1844,8 @@
           "type": "exception",
           "text": "Error clásico: 'I am boring' significa 'soy aburrido' (aburro a los demás); para 'estoy aburrido' di 'I am <b>bored</b>'. La forma -ed = tú sientes; la -ing = tú causas."
         }
-      ]
+      ],
+      "reasoning": "<i>-ing</i> describe lo que causa el sentimiento (<i>a boring film</i>); <i>-ed</i> describe a quien lo siente (<i>I'm bored</i>). Es la diferencia entre la causa y el efecto."
     },
     {
       "idx": "4.7",
@@ -2099,7 +2105,8 @@
           "type": "exception",
           "text": "<b>enough</b> va DESPUÉS del adjetivo (warm enough) pero ANTES del sustantivo (enough towels). <b>so</b> + adjetivo solo (so nice); <b>such</b> + (a) + adjetivo + sustantivo (such a nice room)."
         }
-      ]
+      ],
+      "reasoning": "<i>too</i> indica exceso (no es posible); <i>enough</i>, la cantidad suficiente; <i>so</i> y <i>such</i> intensifican. <i>so</i> va con adjetivo y <i>such</i> con nombre: <i>so nice</i> / <i>such a nice day</i>."
     },
     {
       "idx": "4.8",
@@ -2350,7 +2357,8 @@
           "type": "exception",
           "text": "Es 'as + adjetivo + <b>as</b>', nunca 'as… than'. En 'the…the' se usan comparativos en ambos lados (the more…, the better). 'twice/three times as big as' expresa múltiplos."
         }
-      ]
+      ],
+      "reasoning": "<i>as…as</i> compara en igualdad; <i>the more…, the more…</i> une dos cambios proporcionales. Son moldes fijos: se rellenan sin cambiar la estructura."
     },
     {
       "idx": "4.9",
@@ -2616,7 +2624,8 @@
           "type": "exception",
           "text": "Nunca metas un adverbio entre el verbo y su objeto directo: 'I like <b>very much</b> this hotel' es incorrecto → 'I like this hotel <b>very much</b>'. El orden por defecto al final es Modo → Lugar → Tiempo."
         }
-      ]
+      ],
+      "reasoning": "El inglés no separa el verbo de su objeto, así que los adverbios van al final, en orden modo → lugar → tiempo: <i>She worked hard here yesterday</i>."
     },
     {
       "idx": "4.10",
@@ -2857,7 +2866,8 @@
           "type": "exception",
           "text": "Cuando van delante del sustantivo, el número lleva guion y el sustantivo va en <b>singular</b>: 'a three-<b>day</b> trip', no 'a three-days trip'. Pero fuera del adjetivo se pluraliza normal: 'The trip lasts three <b>days</b>'."
         }
-      ]
+      ],
+      "reasoning": "Los adjetivos compuestos condensan una frase entera en una sola palabra (<i>a five-star hotel</i>). El número va en singular porque funciona como adjetivo, y en inglés los adjetivos no tienen plural."
     }
   ]
 }

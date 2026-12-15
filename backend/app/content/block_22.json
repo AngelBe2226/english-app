@@ -248,7 +248,8 @@
           "type": "tip",
           "text": "No mezcles registros: 'Good morning, sir. Hi, what's up?' choca. Elige un nivel y mantenlo. Con clientes internacionales, tira a formal por defecto; ellos marcan si quieren bajar el tono."
         }
-      ]
+      ],
+      "reasoning": "Los saludos varían según el registro y el momento del día. Elegir bien la fórmula marca la relación desde el principio: demasiado formal crea distancia y demasiado informal suena poco profesional."
     },
     {
       "idx": "22.2",
@@ -491,7 +492,8 @@
           "type": "tip",
           "text": "La indirección = cortesía en inglés. Para peticiones grandes o a alguien de rango, envuelve: 'I was wondering if you might possibly…'. Para algo trivial entre iguales, 'Could you…?' basta."
         }
-      ]
+      ],
+      "reasoning": "En inglés se pide de forma indirecta (<i>Could you…?, Would you mind…?</i>) porque una petición directa puede sonar a orden. Cuanto más indirecta, más cortés."
     },
     {
       "idx": "22.3",
@@ -702,7 +704,8 @@
           "type": "tip",
           "text": "'You should' es útil pero puede sonar directivo con un cliente. En atención al cliente, suaviza: 'You may want to…', 'It might be worth…', 'If I were you, I'd…' — aconsejas sin imponer."
         }
-      ]
+      ],
+      "reasoning": "Las sugerencias se presentan como opciones (<i>You might want to…, Why don't you…?</i>) para respetar la libertad de decidir del otro. Dar consejos directos puede sonar paternalista."
     },
     {
       "idx": "22.4",
@@ -917,7 +920,8 @@
           "type": "exception",
           "text": "En inglés profesional, discrepar de golpe ('No, that's wrong') suena agresivo. Reconoce siempre primero ('I see your point, and…') y usa <b>and/however</b> en vez de un 'but' seco. El desacuerdo se envuelve."
         }
-      ]
+      ],
+      "reasoning": "El desacuerdo se suaviza casi siempre con una concesión previa (<i>I see your point, but…</i>). Discrepar sin ese colchón puede sonar agresivo en inglés."
     },
     {
       "idx": "22.5",
@@ -1128,7 +1132,8 @@
           "type": "tip",
           "text": "Cuidado con 'Do you mind if I…?': un 'No' significa que <b>NO le importa</b> (adelante). Para conceder di 'No, not at all' o 'Please do', no 'Yes'."
         }
-      ]
+      ],
+      "reasoning": "Pedir permiso con <i>Can I…?/Could I…?/May I…?</i> va de menos a más formal. La obligación se expresa a menudo de forma impersonal para no señalar a nadie."
     },
     {
       "idx": "22.6",
@@ -1362,7 +1367,8 @@
           "type": "tip",
           "text": "Un argumento convincente = <b>opinión + razón + ejemplo + conclusión</b>. Y matiza (ver 22.8): reconocer una pega ('Of course, the cost is high; however…') te hace sonar equilibrado y creíble, no dogmático."
         }
-      ]
+      ],
+      "reasoning": "Una opinión en inglés suele ir introducida y matizada (<i>In my view, I'd say</i>) y apoyada en un motivo. Así parece razonada y no una imposición."
     },
     {
       "idx": "22.7",
@@ -1591,7 +1597,8 @@
           "type": "exception",
           "text": "Una disculpa sin solución no vale. LAST exige el paso <b>Solve</b>: qué harás y cuándo. Y asume la culpa en nombre de la empresa ('our apologies', 'that should never have happened'), nunca eches balones fuera."
         }
-      ]
+      ],
+      "reasoning": "Una disculpa eficaz tiene tres pasos: reconocer, asumir y ofrecer solución. Solo <i>sorry</i> suena vacío; el cliente quiere ver que se hará algo."
     },
     {
       "idx": "22.8",
@@ -1840,7 +1847,8 @@
           "type": "tip",
           "text": "El hedging es la marca del C1 en contextos profesionales: no es 'inseguridad', es <b>diplomacia</b>. 'There may have been a mix-up' asume el problema sin acusar; 'It tends to…' generaliza sin exagerar."
         }
-      ]
+      ],
+      "reasoning": "El hedging (<i>it seems, probably, I'd suggest</i>) evita afirmaciones absolutas. En inglés profesional transmite prudencia y deja margen para corregir sin perder credibilidad."
     }
   ]
 }

@@ -397,7 +397,8 @@
           "type": "emphasis",
           "text": "Los idioms no se traducen literalmente: memoriza el <b>significado</b> y una <b>frase modelo</b> de cada uno."
         }
-      ]
+      ],
+      "reasoning": "Los idioms de trabajo vienen muchas veces del deporte o la navegación (<i>touch base, on board</i>). Se usan porque resumen en una imagen una idea que llevaría una frase entera."
     },
     {
       "idx": "12.2",
@@ -776,7 +777,8 @@
         "id": "b12-s2",
         "label": "<span class=\"badge\">tu turno</span>Escribe una frase con \"strike while the iron is hot\" o \"run out of time\".",
         "placeholder": "Ej: The client seems ready to sign — let's strike while the iron is hot."
-      }
+      },
+      "reasoning": "El inglés habla del tiempo como de dinero o de un recurso que se gasta (<i>save time, run out of time</i>). Esa metáfora explica muchos idioms de urgencia."
     },
     {
       "idx": "12.3",
@@ -1160,7 +1162,8 @@
           "type": "tip",
           "text": "En una negociación un idiom bien colocado suena natural, pero <b>no abuses</b>: uno o dos por conversación."
         }
-      ]
+      ],
+      "reasoning": "Muchos idioms de problemas usan imágenes físicas (<i>in hot water, a tough nut to crack</i>). El significado nunca es literal: hay que aprenderlos como un bloque."
     },
     {
       "idx": "12.4",
@@ -1543,7 +1546,8 @@
         "id": "b12-s4",
         "label": "<span class=\"badge\">tu turno</span>Escribe una frase con \"go the extra mile\" o \"pay off\".",
         "placeholder": "Ej: All the effort we put into that presentation finally paid off."
-      }
+      },
+      "reasoning": "El éxito se imagina hacia arriba y el fracaso hacia abajo (<i>go up, fall through</i>). Esa orientación ayuda a deducir muchos idioms sin memorizarlos."
     },
     {
       "idx": "12.5",
@@ -1946,7 +1950,8 @@
           "type": "emphasis",
           "text": "Los de dinero (#34–41) son oro para <b>ventas</b>: transmiten valor y cierre sin sonar agresivo."
         }
-      ]
+      ],
+      "reasoning": "Los idioms de dinero suavizan un tema delicado con humor o con imágenes (<i>cost an arm and a leg</i>). En el trato con clientes suenan más cercanos que las cifras directas."
     },
     {
       "idx": "12.6",
@@ -2330,7 +2335,8 @@
         "id": "b12-s6",
         "label": "<span class=\"badge\">tu turno</span>Escribe una frase con \"get straight to the point\" o \"keep someone posted\".",
         "placeholder": "Ej: I'll keep you posted as soon as the client responds."
-      }
+      },
+      "reasoning": "En inglés se valora no ser demasiado directo, y estos idioms permiten criticar o matizar con suavidad (<i>beat around the bush, get to the point</i>)."
     },
     {
       "idx": "12.7",
@@ -2620,7 +2626,8 @@
           "type": "exception",
           "text": "Estos idioms no se traducen literalmente: 'over the moon' = felicísimo (no 'sobre la luna'). Fíjate en la preposición fija: 'fed up <b>with</b>', 'on cloud nine', 'on edge'."
         }
-      ]
+      ],
+      "reasoning": "Muchos idioms emocionales usan el cuerpo o el clima (<i>feel under the weather, over the moon</i>). Son metáforas que el oyente nativo reconoce al instante."
     },
     {
       "idx": "12.8",
@@ -2919,7 +2926,8 @@
           "type": "exception",
           "text": "Ojo a las variantes: 'have <b>my/your/his</b> back' cambia el posesivo; 'put <b>our/your</b> heads together' también. 'On board' aquí es figurado (a favor), no literal."
         }
-      ]
+      ],
+      "reasoning": "Los idioms de equipo vienen del deporte y de la navegación (<i>on the same page, pull your weight</i>), porque el trabajo en grupo se imagina como un juego o una tripulación."
     },
     {
       "idx": "12.9",
@@ -3219,7 +3227,8 @@
           "type": "exception",
           "text": "Cuidado con 'in two minds' (indeciso) frente a 'of one mind' (de acuerdo). Y 'play it safe' (prudente) vs 'play it by the book' (según las reglas): parecidos pero no iguales."
         }
-      ]
+      ],
+      "reasoning": "Expresan grados de seguridad (<i>on the fence, make up your mind</i>). Sirven para decir con suavidad que aún no has decidido."
     },
     {
       "idx": "12.10",
@@ -3527,7 +3536,8 @@
           "type": "exception",
           "text": "Muchos aceptan variantes del posesivo o número: 'a lot on <b>my/her</b> plate', 'up to <b>our</b> ears'. 'Keep an eye on' lleva siempre 'on' + el objeto vigilado."
         }
-      ]
+      ],
+      "reasoning": "Son los idioms más antiguos y frecuentes, de la vida diaria (<i>piece of cake, break the ice</i>). Por eso aparecen en todos los registros y conviene reconocerlos."
     }
   ]
 }

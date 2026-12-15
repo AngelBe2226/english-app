@@ -266,7 +266,8 @@
           "type": "exception",
           "text": "<b>do so</b> es formal (escrito/registro cuidado); en oral cotidiano se prefiere <b>do it / do that</b>. No sustituye a state verbs: 'I know' no se convierte en 'I do so'."
         }
-      ]
+      ],
+      "reasoning": "<i>do so/it/that</i> sustituyen una acción ya mencionada para no repetirla. <i>do so</i> es más formal; <i>do it/that</i> señalan una acción concreta."
     },
     {
       "idx": "16.2",
@@ -524,7 +525,8 @@
           "type": "exception",
           "text": "El auxiliar debe <b>copiar el tiempo y tipo</b> de la frase anterior: 'I love it' → So <b>do</b> I; 'I can go' → So <b>can</b> I; 'I'm tired' → So <b>am</b> I."
         }
-      ]
+      ],
+      "reasoning": "Repiten solo el auxiliar e invierten el orden para expresar acuerdo («yo también») o acuerdo negativo («yo tampoco»). El auxiliar debe coincidir con el de la frase original."
     },
     {
       "idx": "16.3",
@@ -786,7 +788,8 @@
           "type": "exception",
           "text": "No se dice 'I think yes' ni 'I think it': es <b>I think so</b> / <b>I don't think so</b>. Con hope y afraid, la negativa suele ser '…not' (I hope <b>not</b>, I'm afraid <b>not</b>)."
         }
-      ]
+      ],
+      "reasoning": "<i>so</i> y <i>not</i> sustituyen una oración entera tras verbos de opinión. Evitan repetir y suenan naturales: <i>I think so</i>, <i>I hope not</i>."
     },
     {
       "idx": "16.4",
@@ -1038,7 +1041,8 @@
           "type": "exception",
           "text": "<b>one/ones</b> solo sustituye a sustantivos <b>contables</b>. Con incontables (water, advice, information) se omite: 'I'd like some water' → 'I'd like <b>some</b>', no 'some one'."
         }
-      ]
+      ],
+      "reasoning": "<i>one/ones</i> sustituyen un nombre contable ya mencionado, porque el adjetivo inglés no puede quedarse solo. No se usan con incontables: <i>white wine or red</i>, no <i>red one</i>."
     },
     {
       "idx": "16.5",
@@ -1292,7 +1296,8 @@
           "type": "tip",
           "text": "En respuestas cortas conserva el <b>auxiliar</b> que aparece en la pregunta y omite el resto: 'Have you booked?' → 'Yes, I <b>have</b>'; 'Do you want to come?' → 'I'd love <b>to</b>'."
         }
-      ]
+      ],
+      "reasoning": "El inglés tiende a no repetir: cuando la información está clara por el contexto, se omite. Así la frase queda ligera y se centra en lo nuevo."
     },
     {
       "idx": "16.6",
@@ -1526,7 +1531,8 @@
           "type": "exception",
           "text": "'the same' casi siempre lleva 'the' (no 'I'll have same'). 'the former/the latter' solo funcionan con exactamente <b>dos</b> elementos mencionados antes: former = el primero, latter = el segundo."
         }
-      ]
+      ],
+      "reasoning": "<i>the same</i> sustituye algo idéntico y <i>such</i>, algo de ese tipo. Son formas cultas de no repetir y abundan en el registro formal."
     },
     {
       "idx": "16.7",
@@ -1765,7 +1771,8 @@
           "type": "exception",
           "text": "La respuesta corta repite el <b>auxiliar</b>, no el verbo principal: 'Do you like it?' → 'Yes, I <b>do</b>' (no 'Yes, I like'). Con 'be' y modales, se repiten ellos mismos: 'Are you…?' → 'Yes, I <b>am</b>'."
         }
-      ]
+      ],
+      "reasoning": "Para responder basta con el auxiliar (<i>Yes, I have</i>), porque el resto ya se entiende. Responder solo <i>Yes</i> está bien, pero con el auxiliar suena más completo y cortés."
     },
     {
       "idx": "16.8",
@@ -1997,7 +2004,8 @@
           "type": "exception",
           "text": "Solo omite lo que se pueda reconstruir: 'She works harder than he does' es claro; omitir de más puede crear ambigüedad. En comparativas, el auxiliar 'does/is' suele quedarse para mantener la claridad."
         }
-      ]
+      ],
+      "reasoning": "Tras <i>and/but</i> y en las comparaciones se omite lo que se repite, pero se conserva el auxiliar para marcar el tiempo y la polaridad: <i>She can swim but I can't</i>."
     }
   ]
 }

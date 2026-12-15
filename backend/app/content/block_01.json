@@ -380,7 +380,8 @@
           "type": "exception",
           "text": "<b>you</b> vale para tú / usted / vosotros; el contexto lo aclara. <b>it</b> es obligatorio para cosas y animales sin género (nunca se omite)."
         }
-      ]
+      ],
+      "reasoning": "El inglés casi no conjuga el verbo (<i>I work, we work, they work</i>), así que el sujeto es lo único que dice quién hace la acción. Por eso <b>nunca se omite</b>, al revés que en español, donde «trabajamos» ya lo lleva dentro."
     },
     {
       "idx": "1.2",
@@ -757,7 +758,8 @@
           "type": "exception",
           "text": "<b>its</b> (posesivo) <b>no lleva apóstrofo</b>; <b>it's</b> con apóstrofo = 'it is'. Confundirlos es el error nº1."
         }
-      ]
+      ],
+      "reasoning": "En inglés el posesivo concuerda con el <b>poseedor</b>, no con lo poseído: <i>his</i> = de él, <i>her</i> = de ella. Como el español «su» no distingue, el inglés obliga a elegir según quién posee."
     },
     {
       "idx": "1.3",
@@ -1148,7 +1150,8 @@
           "type": "tip",
           "text": "<b>who</b> para el sujeto (Who called?), <b>whom</b> para el objeto (formal). En el día a día 'who' vale para ambos."
         }
-      ]
+      ],
+      "reasoning": "La pregunta adelanta lo que no sabes (<i>what, where, who</i>) para que el oyente sepa desde la primera palabra qué dato se le pide. El resto sigue el orden de pregunta con auxiliar."
     },
     {
       "idx": "1.4",
@@ -1493,7 +1496,8 @@
           "type": "emphasis",
           "text": "this/these = <b>cerca</b>; that/those = <b>lejos</b>. Concuerdan en número: this/that (singular), these/those (plural)."
         }
-      ]
+      ],
+      "reasoning": "<i>this/that</i> marcan distancia y también cambian en plural (<i>these/those</i>), porque el inglés solo distingue dos zonas: cerca y lejos. No existe un «ese» intermedio como en español."
     },
     {
       "idx": "1.5",
@@ -1809,7 +1813,8 @@
           "type": "exception",
           "text": "<b>that</b> no puede ir tras coma: 'My boss, <b>who</b> called…' (nunca 'My boss, that…'). En cláusulas restrictivas that ≈ who/which."
         }
-      ]
+      ],
+      "reasoning": "El relativo sustituye a un nombre para unir dos frases sin repetirlo. <i>who</i> es para personas y <i>which</i> para cosas, porque el inglés distingue «persona» frente a «cosa» donde el español usa «que» para todo."
     },
     {
       "idx": "1.6",
@@ -2111,7 +2116,8 @@
           "type": "tip",
           "text": "<b>Reflexivo</b> (se lo hace a sí mismo: She hurt herself) vs <b>enfático</b> (lo hizo ella misma: She did it herself). Misma palabra, uso distinto."
         }
-      ]
+      ],
+      "reasoning": "El reflexivo indica que sujeto y objeto son la misma persona. Si no lo fueran, el pronombre normal llevaría a confusión (<i>He cut him</i> = a otro). El inglés lo usa mucho menos que el español: <i>I got up</i>, no «me levanté» con pronombre."
     },
     {
       "idx": "1.7",
@@ -2433,7 +2439,8 @@
           "type": "exception",
           "text": "<b>some-</b> en afirmativas y ofertas; <b>any-</b> en negativas y preguntas. <b>no-</b> ya es negativo → el verbo va en afirmativo (Nobody <i>came</i>, no 'didn't come')."
         }
-      ]
+      ],
+      "reasoning": "<i>some-/any-/no-</i> + <i>-body/-thing/-where</i> forman un sistema: el prefijo dice afirmación, pregunta/negación o «cero», y el sufijo dice persona, cosa o lugar. Aprendes 3 + 3 piezas y obtienes 12 palabras."
     },
     {
       "idx": "1.8",
@@ -2711,7 +2718,8 @@
           "type": "emphasis",
           "text": "here / there son adverbios: <b>no llevan preposición</b>. Se dice 'Come <b>here</b>', nunca 'come to here'."
         }
-      ]
+      ],
+      "reasoning": "<i>here/there</i> funcionan como pronombres de lugar: no llevan preposición porque ya la incluyen. Por eso <i>come here</i>, nunca <i>come to here</i>."
     },
     {
       "idx": "1.9",
@@ -3027,7 +3035,8 @@
           "type": "exception",
           "text": "La elección <b>a/an</b> depende del <b>sonido</b>, no de la letra: <b>an</b> hour (h muda), pero <b>a</b> university (suena 'yu'). Los nombres propios normalmente van sin artículo (Ø Spain), salvo excepciones con 'the' (the United States, the Alps)."
         }
-      ]
+      ],
+      "reasoning": "<i>a</i> presenta algo nuevo o uno cualquiera; <i>the</i> señala algo que ambos ya identificáis. Sin artículo se habla de la idea en general. El inglés usa el «cero» para lo general, donde el español pone «el/la»."
     },
     {
       "idx": "1.10",
@@ -3324,7 +3333,8 @@
           "type": "exception",
           "text": "<b>some</b> también aparece en preguntas cuando son <b>ofertas o peticiones</b> que esperan un 'sí' (Can I have <b>some</b> water?). Y <b>any</b> en afirmativas significa 'cualquiera' (<b>any</b> time is fine)."
         }
-      ]
+      ],
+      "reasoning": "<i>some</i> supone que la cosa existe; <i>any</i> deja abierta la posibilidad. Por eso <i>any</i> va en preguntas y negaciones, y <i>some</i> en ofrecimientos, donde esperas un sí."
     },
     {
       "idx": "1.11",
@@ -3647,7 +3657,8 @@
           "type": "exception",
           "text": "El matiz de la 'a' es clave: <b>a few / a little</b> = 'algo, lo suficiente' (positivo); <b>few / little</b> = 'casi nada' (negativo). 'I have <b>a little</b> money' (puedo pagar) vs 'I have <b>little</b> money' (no me llega)."
         }
-      ]
+      ],
+      "reasoning": "El inglés separa contables e incontables: <i>many/few</i> cuentan unidades y <i>much/little</i> miden masa. <i>a lot of</i> sirve para las dos cosas y por eso domina en la conversación."
     },
     {
       "idx": "1.12",
@@ -3933,7 +3944,8 @@
           "type": "exception",
           "text": "<b>every</b> y <b>each</b> llevan verbo en <b>singular</b> (every room <b>has</b>…, not have). <b>both</b> es solo para <b>dos</b>; para tres o más se usa <b>all</b>. Con incontables y periodos: 'all day', nunca 'every day' con el mismo sentido."
         }
-      ]
+      ],
+      "reasoning": "<i>each</i> mira los elementos uno a uno; <i>every</i> los ve como grupo completo; <i>all</i>, como un todo; y <i>both</i> solo sirve para dos. Por eso <i>each</i> y <i>every</i> van en singular."
     },
     {
       "idx": "1.13",
@@ -4229,7 +4241,8 @@
           "type": "exception",
           "text": "<b>neither</b> y <b>none</b> ya son negativos: el verbo va en <b>afirmativo</b> (Neither <b>is</b> ready, not 'isn't'). En registro cuidado, 'neither/none of + singular' lleva verbo singular; en habla informal se oye en plural (None of them <b>were</b> here)."
         }
-      ]
+      ],
+      "reasoning": "Son las versiones de «dos» y de «más de dos» de la negación: <i>either/neither</i> hablan de dos cosas y <i>none</i> de un grupo. <i>neither</i> y <i>none</i> llevan la negación dentro, así que el verbo va en afirmativa; <i>either</i> va con un verbo negado: <i>I don't like either</i>."
     },
     {
       "idx": "1.14",
@@ -4537,7 +4550,8 @@
           "type": "exception",
           "text": "Tras un plural terminado en -s solo se añade el <b>apóstrofo</b> (the guests' keys), pero los plurales <b>irregulares</b> llevan 's (the children's, the women's, the men's). Con cosas suele sonar mejor <b>of</b> (the leg of the table), aunque el genitivo se admite en muchos casos fijos."
         }
-      ]
+      ],
+      "reasoning": "<i>'s</i> es el antiguo genitivo del inglés y se mantiene con personas y animales, que es donde más se usa la posesión. Con cosas suena más natural <i>of</i>: <i>the end of the film</i>."
     },
     {
       "idx": "1.15",
@@ -4797,7 +4811,8 @@
           "type": "exception",
           "text": "<b>one/ones</b> solo sustituye <b>contables</b>: no se usa con incontables (agua, dinero, información) — ahí se omite o se usa 'some'. Tras un posesivo solo suele bastar el posesivo ('That's my <b>one</b>' suena raro → 'That's <b>mine</b>')."
         }
-      ]
+      ],
+      "reasoning": "El inglés no deja un adjetivo «solo», sin nombre (<i>the red</i>), porque los adjetivos no cambian de forma y no se sabe a qué se refieren. <i>one</i> ocupa el hueco: <i>the red one</i>."
     },
     {
       "idx": "1.16",
@@ -5092,7 +5107,8 @@
           "type": "exception",
           "text": "'Hay' es siempre <b>there is/are</b>, nunca 'it has' ni 'have' (There <b>is</b> a garden, no 'It has a garden' para 'hay un jardín'). <b>there</b> concuerda con el sustantivo que le sigue: there <b>is</b> one room, there <b>are</b> many rooms."
         }
-      ]
+      ],
+      "reasoning": "Toda frase inglesa necesita sujeto. Cuando no lo hay («llueve», «hay gente»), se pone uno «vacío»: <i>it</i> para tiempo, clima y distancias, y <i>there</i> para decir que algo existe."
     }
   ]
 }

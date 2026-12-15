@@ -286,7 +286,8 @@
           "type": "tip",
           "text": "El small talk no busca información, busca <b>conexión</b>: una respuesta corta + una pregunta de vuelta mantiene la conversación. Y con desconocidos, cuando dudes, habla del tiempo o del viaje — nunca del dinero, la edad o la política."
         }
-      ]
+      ],
+      "reasoning": "El small talk no busca información: crea confianza. Temas neutros (viaje, tiempo, ciudad) y preguntas abiertas abren la conversación sin invadir."
     },
     {
       "idx": "26.2",
@@ -554,7 +555,8 @@
           "type": "tip",
           "text": "Al teléfono, confirma SIEMPRE repitiendo ('let me read that back'): evita errores en nombres y fechas. Para deletrear, apóyate en el alfabeto fonético si hace falta (A for Alpha, B for Bravo…)."
         }
-      ]
+      ],
+      "reasoning": "Al teléfono hay que confirmarlo todo: deletrear nombres, repetir fechas y resumir al final. Lo que no queda por escrito puede entenderse mal."
     },
     {
       "idx": "26.3",
@@ -827,7 +829,8 @@
           "type": "exception",
           "text": "Una queja bien gestionada fideliza MÁS que no tener ningún problema (la 'paradoja de la recuperación'). La clave es nunca ponerte a la defensiva: sustituye 'that's not my fault' por 'let me sort this out for you'."
         }
-      ]
+      ],
+      "reasoning": "Una queja bien resuelta fideliza más que un servicio sin incidencias. Escuchar, disculparse y actuar, en ese orden, convierte el problema en una oportunidad."
     },
     {
       "idx": "26.4",
@@ -1113,7 +1116,8 @@
           "type": "tip",
           "text": "En wellness, el <b>tono</b> comunica tanto como las palabras: frases cortas, suaves y sin prisa. Verbos clave: <b>relax, unwind, soothe, rejuvenate</b>. Pregunta siempre por la presión y por zonas de tensión antes de empezar."
         }
-      ]
+      ],
+      "reasoning": "El lenguaje del spa es suave y tranquilizador, y se acompaña de preguntas sobre salud (contraindicaciones), porque la seguridad del cliente va primero."
     },
     {
       "idx": "26.5",
@@ -1389,7 +1393,8 @@
           "type": "exception",
           "text": "No confundas <b>venue</b> (el espacio físico) con <b>event</b> (el acontecimiento). Y 'presupuesto' que das a un cliente = <b>a quote</b> / <b>a quotation</b>; <b>budget</b> es el dinero del que el cliente dispone."
         }
-      ]
+      ],
+      "reasoning": "En eventos lo que importa es la precisión logística (horarios, aforo, equipos). Un vocabulario claro y confirmaciones por escrito evitan errores que se notan ante muchas personas."
     },
     {
       "idx": "26.6",
@@ -1648,7 +1653,8 @@
           "type": "tip",
           "text": "La última impresión pesa tanto como la primera. 'Book direct' protege el margen frente a las OTAs (Booking, Expedia), así que siembra siempre el canal directo y el programa de fidelización en la despedida."
         }
-      ]
+      ],
+      "reasoning": "La última impresión pesa tanto como la primera. Agradecer, invitar a volver y mencionar algo personal de la estancia crea un recuerdo positivo."
     }
   ]
 }

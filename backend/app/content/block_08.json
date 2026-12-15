@@ -373,7 +373,8 @@
           "type": "emphasis",
           "text": "<b>be</b> (en el tiempo correcto) + <b>participio</b>. El agente con 'by' solo si importa quién: 'signed <b>by the owner</b>'."
         }
-      ]
+      ],
+      "reasoning": "La pasiva pone el foco en lo que recibe la acción cuando quién la hace no importa o no se sabe. Se forma siempre con <i>be</i> + participio, y <i>be</i> toma el tiempo verbal."
     },
     {
       "idx": "8.2",
@@ -669,7 +670,8 @@
           "type": "exception",
           "text": "Backshift un paso atrás: present→past, past→past perfect, <b>will→would</b>, <b>can→could</b>. Con verdades generales puede no cambiar."
         }
-      ]
+      ],
+      "reasoning": "Al contar lo que alguien dijo, el tiempo «retrocede» un paso porque el momento de hablar ya es pasado. Si lo dicho sigue siendo verdad, el cambio es opcional."
     },
     {
       "idx": "8.3",
@@ -954,7 +956,8 @@
           "type": "exception",
           "text": "Se pierde el orden de pregunta: 'She asked <b>where I lived</b>' (no 'where did I live'). Yes/no → con <b>if / whether</b>."
         }
-      ]
+      ],
+      "reasoning": "Una pregunta referida ya no es pregunta: pierde el auxiliar <i>do</i> y la inversión, y lleva orden de afirmación (<i>She asked where I lived</i>). Para un sí/no se usa <i>if</i> o <i>whether</i>."
     },
     {
       "idx": "8.4",
@@ -1224,7 +1227,8 @@
           "type": "tip",
           "text": "tell / ask + persona + <b>to</b> + infinitivo (afirmativo) o <b>not to</b> + infinitivo (negativo). No hay backshift de tiempos."
         }
-      ]
+      ],
+      "reasoning": "Las órdenes y peticiones se convierten en infinitivo (<i>told me to wait</i>), porque lo que se transmite es una acción futura que se espera del oyente."
     },
     {
       "idx": "8.5",
@@ -1548,7 +1552,8 @@
           "type": "exception",
           "text": "now→then, today→that day, tomorrow→<b>the next day</b>, here→there, this→that. El contexto ya no es 'aquí y ahora'."
         }
-      ]
+      ],
+      "reasoning": "<i>here, now, tomorrow</i> dependen de dónde y cuándo se habló. Al contarlo en otro momento hay que ajustarlos (<i>there, then, the next day</i>) para que sigan siendo correctos."
     },
     {
       "idx": "8.6",
@@ -1790,7 +1795,8 @@
           "type": "exception",
           "text": "Para algo <b>anterior</b>, se usa 'to have + participio': 'He is believed <b>to have left</b>' (se cree que ya se fue). Para algo simultáneo, 'to + infinitivo': 'to be', 'to speak'."
         }
-      ]
+      ],
+      "reasoning": "<i>It is said that…</i> y <i>He is said to…</i> transmiten una opinión general sin decir de quién es. Es un recurso del periodismo y del registro formal para tomar distancia."
     },
     {
       "idx": "8.7",
@@ -2044,7 +2050,8 @@
           "type": "exception",
           "text": "El orden es fijo: <b>have/get + objeto + participio</b> ('had the car <b>washed</b>', no 'had washed the car'). 'have' es más neutro/formal; 'get' más coloquial. Sirve también para desgracias sufridas (had her bag stolen)."
         }
-      ]
+      ],
+      "reasoning": "<i>have/get something done</i> indica que otra persona hace el trabajo por ti. El objeto va antes del participio porque lo importante es el resultado sobre la cosa, no quién lo hace."
     },
     {
       "idx": "8.8",
@@ -2295,7 +2302,8 @@
           "type": "exception",
           "text": "Cada verbo exige su patrón: offer/promise/agree/refuse + <b>to</b>; suggest/recommend/admit + <b>-ing</b> (o that); warn/remind/advise + <b>persona + to</b>; apologise <b>for</b> / insist <b>on</b> + -ing."
         }
-      ]
+      ],
+      "reasoning": "Los verbos introductores (<i>admit, deny, suggest, warn</i>) resumen la intención de quien habla, no solo sus palabras. Cada uno pide su propio patrón: <i>-ing</i>, <i>to</i> o <i>that</i>."
     },
     {
       "idx": "8.9",
@@ -2536,7 +2544,8 @@
           "type": "exception",
           "text": "La pasiva más natural hace sujeto al <b>objeto indirecto (persona)</b>: 'She was given a gift'. La cosa restante se queda tras el verbo, sin preposición. La otra pasiva ('A gift was given to her') suena más formal."
         }
-      ]
+      ],
+      "reasoning": "Con verbos de dos objetos, el inglés prefiere a la persona como sujeto de la pasiva (<i>She was given a prize</i>), porque las personas suelen ser el tema de la frase."
     }
   ]
 }

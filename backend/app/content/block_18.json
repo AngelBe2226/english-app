@@ -285,7 +285,8 @@
           "type": "tip",
           "text": "<b>How may I help you?</b> suena más profesional que 'How can I help you?'. Y usa el <b>apellido con Mr./Ms.</b> en cuanto lo sepas: personaliza el trato sin ser invasivo."
         }
-      ]
+      ],
+      "reasoning": "Los primeros segundos fijan la impresión de toda la estancia. Las fórmulas de bienvenida usan modales (<i>How may I help you?</i>) porque suenan atentas sin ser serviles."
     },
     {
       "idx": "18.2",
@@ -562,7 +563,8 @@
           "type": "tip",
           "text": "Da la información en <b>bloques cortos</b> y confirma sobre la marcha: número de habitación → planta → desayuno → wifi → llave. Termina siempre con <b>Enjoy your stay</b> y una indicación (dónde están los ascensores)."
         }
-      ]
+      ],
+      "reasoning": "El check-in sigue un guion fijo (reserva, documentos, pago, información) para que no se olvide nada. Anunciar cada paso (<i>Could I just see…</i>) hace que el cliente no se sienta interrogado."
     },
     {
       "idx": "18.3",
@@ -830,7 +832,8 @@
           "type": "tip",
           "text": "Cuando no puedas conceder algo, no digas solo 'no': usa <b>I'm afraid…</b> + una <b>alternativa</b> ('I'm afraid the gym is closed, but the pool is open until ten'). Deja siempre una puerta abierta."
         }
-      ]
+      ],
+      "reasoning": "Ante una petición, el huésped valora más la disposición que la respuesta. <i>I'll be happy to…</i> o <i>Let me check…</i> transmiten servicio aunque la respuesta final sea «no»."
     },
     {
       "idx": "18.4",
@@ -1094,7 +1097,8 @@
           "type": "exception",
           "text": "Nunca culpes al huésped ni a un compañero delante del cliente ('housekeeping forgot'). Asume la responsabilidad <b>en nombre del hotel</b>: 'Please accept <b>our</b> apologies'. Y ofrece una <b>solución concreta con plazo</b>, no un simple 'sorry'."
         }
-      ]
+      ],
+      "reasoning": "Una queja se calma primero reconociendo la emoción y después dando una solución concreta. Discutir los hechos al principio solo aumenta la tensión."
     },
     {
       "idx": "18.5",
@@ -1374,7 +1378,8 @@
           "type": "tip",
           "text": "Al teléfono, <b>repite y confirma</b> los datos clave (nombre deletreado, fechas, email) antes de colgar: evita errores caros. Y envía siempre una <b>confirmación por escrito</b>: 'I'll email you a confirmation'."
         }
-      ]
+      ],
+      "reasoning": "Por teléfono no hay lenguaje corporal y por email no hay tono, así que las fórmulas de cortesía y la claridad (repetir, confirmar por escrito) compensan esa falta."
     }
   ]
 }

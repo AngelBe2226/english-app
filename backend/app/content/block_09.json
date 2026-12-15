@@ -421,7 +421,8 @@
           "type": "exception",
           "text": "3ª persona (he/she/it) añade <b>-s/-es</b>: 'she works'. En negativa/pregunta el -s pasa al auxiliar: 'she <b>doesn't work</b>', 'does she work?' (no 'works')."
         }
-      ]
+      ],
+      "reasoning": "El presente simple describe lo que es habitual o siempre verdad, no lo que pasa ahora mismo. La <i>-s</i> de tercera persona es lo único que queda de la antigua conjugación."
     },
     {
       "idx": "9.2",
@@ -786,7 +787,8 @@
           "type": "exception",
           "text": "No se usa con <b>state verbs</b> (know, like, want, believe, need): 'I <b>know</b>', nunca 'I'm knowing'."
         }
-      ]
+      ],
+      "reasoning": "<i>be + -ing</i> presenta la acción en curso, temporal o sin terminar. Contrasta con el simple: <i>I work</i> (mi rutina) frente a <i>I'm working</i> (ahora o estos días)."
     },
     {
       "idx": "9.3",
@@ -1205,7 +1207,8 @@
           "type": "emphasis",
           "text": "Conecta pasado con presente: NO se usa con un momento pasado concreto. 'I've seen it' ✓ / 'I've seen it <b>yesterday</b>' ✗ → 'I <b>saw</b> it yesterday'."
         }
-      ]
+      ],
+      "reasoning": "El present perfect conecta el pasado con el presente: lo que importa es el resultado o la experiencia que sigue siendo relevante ahora. Por eso no admite una fecha concreta del pasado."
     },
     {
       "idx": "9.4",
@@ -1493,7 +1496,8 @@
           "type": "tip",
           "text": "Énfasis en la <b>duración</b> del proceso: 'I've been working <b>since</b> 9'. Los state verbs usan el perfecto simple, no el continuo."
         }
-      ]
+      ],
+      "reasoning": "Combina las dos ideas: algo que empezó en el pasado (perfecto) y sigue o acaba de parar (continuo). Destaca la duración o la actividad, no el resultado."
     },
     {
       "idx": "9.5",
@@ -1867,7 +1871,8 @@
           "type": "exception",
           "text": "En negativa/pregunta el pasado va en <b>did</b> + infinitivo: 'did you <b>enjoy</b>?', 'didn't <b>approve</b>' (no 'did enjoyed')."
         }
-      ]
+      ],
+      "reasoning": "El pasado simple sitúa la acción en un momento cerrado y terminado. Si dices o sobreentiendes <i>cuándo</i> (<i>yesterday, in 2019</i>), es pasado simple."
     },
     {
       "idx": "9.6",
@@ -2151,7 +2156,8 @@
           "type": "tip",
           "text": "Acción en curso <b>interrumpida</b> por otra: 'I <b>was checking in</b> when the alarm <b>went off</b>' (continuo = fondo, simple = interrupción)."
         }
-      ]
+      ],
+      "reasoning": "El pasado continuo describe una acción en curso en el pasado, muchas veces el «fondo» de otra más corta en pasado simple: <i>I was cooking when she called</i>."
     },
     {
       "idx": "9.7",
@@ -2451,7 +2457,8 @@
           "type": "emphasis",
           "text": "El <b>pasado del pasado</b>: una acción anterior a otra pasada. 'By the time we arrived, they <b>had</b> already <b>left</b>'."
         }
-      ]
+      ],
+      "reasoning": "El pasado perfecto mira «más atrás» desde un momento del pasado. Sirve para ordenar dos hechos pasados cuando el orden no es obvio."
     },
     {
       "idx": "9.8",
@@ -2730,7 +2737,8 @@
           "type": "tip",
           "text": "Duración <b>antes</b> de otro momento pasado: 'She <b>had been working</b> there for years before her promotion'."
         }
-      ]
+      ],
+      "reasoning": "Es el equivalente del present perfect continuous, pero mirado desde el pasado: una actividad que duraba hasta cierto momento pasado. Muchas veces explica un efecto visible (<i>she'd been crying</i>)."
     },
     {
       "idx": "9.9",
@@ -3030,7 +3038,8 @@
           "type": "exception",
           "text": "<b>will</b> = decisión espontánea/predicción; <b>going to</b> = plan previo o evidencia. 'I'll help' (ahora mismo) vs 'I'm going to help' (ya lo tenía pensado)."
         }
-      ]
+      ],
+      "reasoning": "<i>will</i> expresa decisiones del momento, promesas y predicciones de opinión; <i>going to</i>, planes ya decididos o predicciones con pruebas visibles. La diferencia es si la decisión ya existía."
     },
     {
       "idx": "9.10",
@@ -3307,7 +3316,8 @@
           "type": "tip",
           "text": "Acción <b>en progreso</b> en un momento futuro: 'This time tomorrow I'll be flying'. También para planes ya asumidos."
         }
-      ]
+      ],
+      "reasoning": "<i>will be + -ing</i> sitúa una acción en curso en un momento del futuro. También suena cortés para preguntar planes sin presionar: <i>Will you be staying long?</i>"
     },
     {
       "idx": "9.11",
@@ -3590,7 +3600,8 @@
           "type": "emphasis",
           "text": "Completado <b>antes</b> de un punto futuro, casi siempre con <b>by</b>: 'By Friday I'll have finished'."
         }
-      ]
+      ],
+      "reasoning": "<i>will have + participio</i> mira desde un momento futuro hacia atrás: algo ya estará terminado entonces. Suele ir con <i>by</i> (<i>by Friday</i>)."
     },
     {
       "idx": "9.12",
@@ -3852,7 +3863,8 @@
           "type": "tip",
           "text": "El más avanzado: <b>duración</b> hasta un punto futuro. 'By December I'll have been working here <b>for</b> five years'."
         }
-      ]
+      ],
+      "reasoning": "Mide la duración de una actividad hasta un momento futuro: <i>By June I'll have been working here for a year</i>. Es poco frecuente y casi siempre lleva <i>for</i>."
     },
     {
       "idx": "9.13",
@@ -4099,7 +4111,8 @@
           "type": "exception",
           "text": "<b>would</b> NO se usa para estados: 'It <b>used to be</b> a palace' ✓ pero 'It would be a palace' ✗. Y no confundas 'used to + infinitivo' (hábito pasado) con 'be used to + -ing' (estar acostumbrado a)."
         }
-      ]
+      ],
+      "reasoning": "<i>used to</i> marca hábitos o estados del pasado que ya no se dan. <i>would</i> solo sirve para acciones repetidas, no para estados, porque es un modal de acción."
     },
     {
       "idx": "9.14",
@@ -4340,7 +4353,8 @@
           "type": "exception",
           "text": "Tras <b>when, if, as soon as, before, after, until</b>, el futuro se expresa en <b>presente</b>: 'I'll call when I <b>arrive</b>' (no 'when I will arrive'). Horarios → presente simple; planes concertados → presente continuo."
         }
-      ]
+      ],
+      "reasoning": "El presente continuo se usa para citas ya organizadas y el simple para horarios fijos (trenes, programas). Se usa presente porque el plan ya está decidido en el presente."
     },
     {
       "idx": "9.15",
@@ -4581,7 +4595,8 @@
           "type": "exception",
           "text": "<b>was going to</b> suele implicar que el plan <b>no se cumplió</b> ('We were going to…, but…'). <b>would</b> es el 'condicional' del pasado en estilo indirecto: 'He said he <b>would</b> come' = dijo que vendría."
         }
-      ]
+      ],
+      "reasoning": "<i>was going to</i> y <i>would</i> expresan lo que era futuro visto desde el pasado. A menudo indican un plan que no se cumplió: <i>I was going to call, but…</i>"
     }
   ]
 }

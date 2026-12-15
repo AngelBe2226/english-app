@@ -355,7 +355,8 @@
           "type": "exception",
           "text": "<b>TH</b> (think) no es S ni T: saca la lengua entre los dientes. <b>V</b> (very) no es B: muerde ligeramente el labio inferior."
         }
-      ]
+      ],
+      "reasoning": "El español tiene cinco vocales y pocos sonidos finales; el inglés tiene unos doce sonidos vocálicos y muchos que no existen en español (/θ/, /v/, /ʃ/). El oído percibe lo que no conoce como algo cercano y por eso confunde."
     },
     {
       "idx": "14.2",
@@ -666,7 +667,8 @@
           "type": "emphasis",
           "text": "La duración de la vocal <b>cambia el significado</b>: <i>ship</i> (barco) ≠ <i>sheep</i> (oveja). No es un matiz opcional."
         }
-      ]
+      ],
+      "reasoning": "La diferencia larga/corta en inglés también es de calidad: los labios y la lengua cambian, no solo la duración. Por eso <i>ship</i> y <i>sheep</i> son palabras distintas."
     },
     {
       "idx": "14.3",
@@ -932,7 +934,8 @@
           "type": "tip",
           "text": "En sustantivos de 2 sílabas el acento suele ir en la <b>1ª</b> (PREsent), y en el verbo en la <b>2ª</b> (preSENT)."
         }
-      ]
+      ],
+      "reasoning": "El inglés marca el significado con el acento y la entonación más que el español. La sílaba acentuada es más larga y fuerte y las demás se debilitan."
     },
     {
       "idx": "14.4",
@@ -1220,7 +1223,8 @@
           "type": "tip",
           "text": "No necesitas imitar acentos: basta con <b>reconocerlos</b> para entender mejor en el listening."
         }
-      ]
+      ],
+      "reasoning": "Los acentos regionales cambian sobre todo las vocales y la /r/. Para entender a todo el mundo no hace falta imitarlos, pero sí acostumbrar el oído a escucharlos."
     },
     {
       "idx": "14.5",
@@ -1477,7 +1481,8 @@
           "type": "exception",
           "text": "No añadas nunca una 'e' de apoyo antes de s + consonante: es 'Spain', no 'Espain'; 'student', no 'estudent'. Y no te comas las consonantes finales: 'guest<b>s</b>', 'work<b>ed</b>'."
         }
-      ]
+      ],
+      "reasoning": "El español casi no termina palabras en consonantes agrupadas y por eso tiende a añadir una «e» (<i>Espain</i>) o a omitir el final. En inglés esas consonantes finales cambian el significado (<i>work/worked</i>)."
     },
     {
       "idx": "14.6",
@@ -1742,7 +1747,8 @@
           "type": "exception",
           "text": "La schwa solo aparece en sílabas <b>átonas</b>: si el acento se mueve, la reducción también (PHOtograph → phoTOGraphy). No pronuncies todas las vocales claras como en español; relaja las átonas."
         }
-      ]
+      ],
+      "reasoning": "La schwa /ə/ es el sonido más frecuente del inglés porque casi todas las vocales átonas se reducen a él. Si lo dominas, el ritmo de tu inglés cambia por completo."
     },
     {
       "idx": "14.7",
@@ -2018,7 +2024,8 @@
           "type": "exception",
           "text": "Las formas débiles se escriben igual pero se pronuncian reducidas: 'could have', no 'could of' (aunque suene así). En la escritura formal nunca uses 'wanna/gonna'; son solo representaciones del habla."
         }
-      ]
+      ],
+      "reasoning": "El inglés debilita y enlaza las palabras gramaticales (<i>to, of, and</i>) para que destaquen las palabras con significado. Así se mantiene el ritmo entre acentos."
     },
     {
       "idx": "14.8",
@@ -2285,7 +2292,8 @@
           "type": "exception",
           "text": "Los homófonos suenan igual, así que solo el <b>significado</b> te dice cómo escribirlos. Los tres grandes que más errores causan por escrito: their/there/they're, to/too/two y your/you're."
         }
-      ]
+      ],
+      "reasoning": "La ortografía inglesa se fijó hace siglos y la pronunciación siguió cambiando. Por eso hay palabras que suenan igual y se escriben distinto: el contexto las distingue."
     },
     {
       "idx": "14.9",
@@ -2612,7 +2620,8 @@
         "id": "b14-s9",
         "label": "<span class=\"badge\">tu turno</span>Busca en un diccionario la transcripción de tres palabras de tu trabajo (por ejemplo <i>reservation, receipt, available</i>) y escríbelas.",
         "placeholder": "Ej: receipt /rɪˈsiːt/ — la p no suena."
-      }
+      },
+      "reasoning": "Como la ortografía inglesa no indica bien la pronunciación, el IPA da un símbolo para cada sonido. Así puedes leer la pronunciación en cualquier diccionario sin adivinar."
     },
     {
       "idx": "14.10",
@@ -2836,7 +2845,8 @@
         "id": "b14-s10",
         "label": "<span class=\"badge\">tu turno</span>Escribe una frase con cada palabra de un par que te cueste (por ejemplo <i>full / fool</i>) y dila con «Dilo tú».",
         "placeholder": "Ej: The restaurant is full. Don't be a fool."
-      }
+      },
+      "reasoning": "Los pares mínimos se diferencian en un solo sonido (<i>ship/sheep</i>). Entrenar el oído con ellos obliga a percibir diferencias que el español no tiene."
     },
     {
       "idx": "14.11",
@@ -3051,7 +3061,8 @@
         "id": "b14-s11",
         "label": "<span class=\"badge\">tu turno</span>Escribe tres palabras de tu trabajo terminadas en <i>-tion</i> y marca la sílaba acentuada en mayúsculas.",
         "placeholder": "Ej: reserVAtion, cancelLAtion, recomMENdation"
-      }
+      },
+      "reasoning": "El acento de palabra no se marca por escrito, pero sigue patrones: muchos nombres de dos sílabas lo llevan en la primera y muchos verbos en la segunda (<i>a <b>RE</b>cord / to re<b>CORD</b></i>)."
     },
     {
       "idx": "14.12",
@@ -3274,7 +3285,8 @@
         "id": "b14-s12",
         "label": "<span class=\"badge\">tu turno</span>Escribe una frase que dices a menudo en el trabajo y marca en MAYÚSCULAS las palabras acentuadas.",
         "placeholder": "Ej: Can I SEE your PASSport, PLEASE?"
-      }
+      },
+      "reasoning": "El inglés es una lengua de ritmo acentual: el tiempo entre acentos es más o menos igual, así que las sílabas átonas se comprimen. El español da más o menos el mismo tiempo a cada sílaba."
     },
     {
       "idx": "14.13",
@@ -3498,7 +3510,8 @@
         "id": "b14-s13",
         "label": "<span class=\"badge\">tu turno</span>Escribe una pregunta de sí/no y una con wh- que hagas a los clientes y marca con ↗ o ↘ el final.",
         "placeholder": "Ej: Is this your first time here? ↗ · How was your flight? ↘"
-      }
+      },
+      "reasoning": "La entonación indica actitud e intención: bajar suena seguro o cerrado y subir, abierto o dudoso. Una frase correcta con la entonación equivocada puede sonar seca o insegura."
     }
   ]
 }

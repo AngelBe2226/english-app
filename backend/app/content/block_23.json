@@ -294,7 +294,8 @@
           "type": "exception",
           "text": "Ojo a los incontables que en español son contables: <b>advice, information, news, furniture, luggage, homework, progress, research, equipment</b>. Nunca 'an advice' ni 'furnitures'; usa un partitivo o reformula."
         }
-      ]
+      ],
+      "reasoning": "Los incontables no se cuentan directamente, así que hace falta una unidad: <i>a piece of advice, a glass of water</i>. Sin ella el nombre se queda en «masa»."
     },
     {
       "idx": "23.2",
@@ -527,7 +528,8 @@
           "type": "exception",
           "text": "'I want that you come' es un calco del español: incorrecto. En inglés → <b>I want you to come</b>. Y no confundas 'worth + -ing' (worth booking) con 'want + to' (want to book)."
         }
-      ]
+      ],
+      "reasoning": "Algunos verbos piden un patrón concreto de objeto + infinitivo, <i>-ing</i> o <i>that</i> (<i>suggest that…, recommend doing</i>). Hay que aprenderlos con el patrón para no calcarlos del español."
     },
     {
       "idx": "23.3",
@@ -752,7 +754,8 @@
           "type": "exception",
           "text": "El 'pasado' aquí es <b>irreal</b>, no habla del pasado: 'I'd rather you <b>came</b> tomorrow' = mañana. Y 'had better' NO es un pasado: es consejo presente/futuro con matiz de advertencia ('o si no…')."
         }
-      ]
+      ],
+      "reasoning": "<i>would rather</i> (con otro sujeto) e <i>it's time</i> van seguidos de pasado, y <i>had better</i> lleva <i>had</i>, sin hablar del pasado. Esa forma de pasado marca algo deseado que aún no es real, como en las condicionales irreales."
     },
     {
       "idx": "23.4",
@@ -984,7 +987,8 @@
           "type": "exception",
           "text": "El subjuntivo es invariable: 'that he <b>be</b>', 'that she <b>arrive</b>', 'that they <b>pay</b>' — nunca 'arrives/pays'. Es americano y formal; el británico informal prefiere 'should + base'. No lo confundas con 'suggest + -ing' (I suggest waiting)."
         }
-      ]
+      ],
+      "reasoning": "El subjuntivo inglés es la forma base del verbo (<i>I suggest he <b>be</b> on time</i>). Sobrevive en el registro formal y en expresiones fijas (<i>God save…</i>) porque presenta algo deseado, no un hecho."
     },
     {
       "idx": "23.5",
@@ -1228,7 +1232,8 @@
           "type": "tip",
           "text": "La nominalización es potente en informes y textos académicos, pero <b>en exceso</b> suena frío y burocrático. Alterna con verbos: úsala para enlazar ('The decision led to…') o resumir, no en cada frase."
         }
-      ]
+      ],
+      "reasoning": "Convertir verbos en nombres (<i>decide → decision</i>) concentra información y quita protagonismo a las personas. Por eso el registro formal y académico lo usa tanto."
     },
     {
       "idx": "23.6",
@@ -1484,7 +1489,8 @@
           "type": "tip",
           "text": "No hay un registro 'mejor': el error es la <b>incoherencia</b> (mezclar 'Dear Sir' con 'wanna') o pasarse de formal con un compañero. Ajusta al destinatario: cliente/dirección → formal; equipo → neutro-informal."
         }
-      ]
+      ],
+      "reasoning": "El inglés formal prefiere palabras de origen latino y frases completas; el informal, palabras cortas germánicas, phrasal verbs y contracciones. Elegir el registro forma parte del mensaje."
     },
     {
       "idx": "23.7",
@@ -1740,7 +1746,8 @@
           "type": "tip",
           "text": "En ventas y hostelería, la connotación vende: 'cosy' en vez de 'small', 'good value' en vez de 'cheap', 'pre-owned' en vez de 'used'. No es mentir: es elegir el matiz honesto más favorable."
         }
-      ]
+      ],
+      "reasoning": "Palabras con el mismo significado básico transmiten actitudes distintas (<i>slim</i> frente a <i>skinny</i>). Elegir la connotación adecuada evita ofender o sonar fuera de lugar."
     }
   ]
 }

@@ -335,7 +335,8 @@
           "type": "exception",
           "text": "Cambios ortográficos: verbo corto CVC dobla la consonante (stop→stop<b>p</b>ed); acabados en <b>-y</b> tras consonante → <b>-ied</b> (study→stud<b>ied</b>); acabados en <b>-e</b> solo añaden <b>-d</b> (like→like<b>d</b>)."
         }
-      ]
+      ],
+      "reasoning": "La terminación <i>-ed</i> se pronuncia /t/, /d/ o /ɪd/ según el sonido final del verbo. Así es más fácil de pronunciar: tras /t/ o /d/ hace falta una vocal extra."
     },
     {
       "idx": "11.2",
@@ -639,7 +640,8 @@
           "type": "tip",
           "text": "Agrúpalos por patrón (ver el <b>Glosario §17.1</b>): iguales las 3 formas, iguales pasado y participio, o las 3 distintas."
         }
-      ]
+      ],
+      "reasoning": "Los irregulares son los verbos más antiguos y frecuentes: el uso constante los protegió de regularizarse. Se agrupan por patrones (<i>sing-sang-sung</i>, <i>bring-brought</i>), que ayudan a memorizarlos."
     },
     {
       "idx": "11.3",
@@ -937,7 +939,8 @@
           "type": "emphasis",
           "text": "<b>be / do / have</b> son a la vez verbos con significado propio y auxiliares para formar tiempos, negativas y preguntas."
         }
-      ]
+      ],
+      "reasoning": "<i>be, have, do</i> son los auxiliares que «sostienen» los tiempos, preguntas y negaciones. El verbo principal aporta el significado y el auxiliar, la gramática."
     },
     {
       "idx": "11.4",
@@ -1288,7 +1291,8 @@
           "type": "exception",
           "text": "Con phrasal verbs <b>separables</b>, si el objeto es un pronombre va <b>en medio</b> obligatoriamente: \"set <b>it</b> up\", nunca \"set up it\"."
         }
-      ]
+      ],
+      "reasoning": "Los phrasal verbs son la forma natural y cotidiana de muchas acciones. El inglés hablado los prefiere al verbo latino equivalente (<i>find out</i> frente a <i>discover</i>), que suena más formal."
     },
     {
       "idx": "11.5",
@@ -1574,7 +1578,8 @@
           "type": "tip",
           "text": "Tras preposición siempre va <b>-ing</b> (good at <i>closing</i>). Verbos como <i>remember/stop</i> cambian de sentido según lleven gerundio o infinitivo."
         }
-      ]
+      ],
+      "reasoning": "Tras ciertos verbos va <i>-ing</i> (lo vivido, lo real) y tras otros <i>to</i> (lo que aún no se ha hecho, la intención). No hay regla perfecta, pero esa tendencia explica muchos casos."
     },
     {
       "idx": "11.6",
@@ -1839,7 +1844,8 @@
           "type": "exception",
           "text": "Algunos verbos cambian de sentido: 'have' (tener = estado / tomar = acción), 'think' (opinar = estado / reflexionar = acción), 'see' (ver = estado / reunirse = acción). Solo el sentido de acción admite continuo."
         }
-      ]
+      ],
+      "reasoning": "Los verbos de estado (<i>know, like, own</i>) describen situaciones, no actividades que progresan. Por eso normalmente no van en forma continua."
     },
     {
       "idx": "11.7",
@@ -2096,7 +2102,8 @@
           "type": "exception",
           "text": "Regla mnemotécnica: <b>-ing</b> mira al <b>pasado</b> o a la acción en sí (remember doing = ya hecho); <b>to</b> mira al <b>futuro</b> o al propósito (remember to do = tarea pendiente; stop to do = pararse con un fin)."
         }
-      ]
+      ],
+      "reasoning": "Con <i>remember, stop, try</i> el cambio de forma cambia el significado: <i>-ing</i> mira lo que ya pasó y <i>to</i> mira lo que viene. <i>stop smoking</i> (dejarlo) frente a <i>stop to smoke</i> (parar para fumar)."
     },
     {
       "idx": "11.8",
@@ -2353,7 +2360,8 @@
           "type": "exception",
           "text": "Nunca pongas 'to' tras <b>make</b>, <b>let</b>, <b>see</b>, <b>hear</b>, <b>watch</b>, <b>feel</b>: 'made him <b>wait</b>', 'saw her <b>leave</b>'. Excepción: <b>get</b> sí lleva 'to' (get him to sign), y la pasiva de make sí ('was made <b>to</b> wait')."
         }
-      ]
+      ],
+      "reasoning": "<i>make/let</i> + infinitivo sin <i>to</i> y <i>see/hear</i> + infinitivo o <i>-ing</i>: el infinitivo presenta la acción completa y el <i>-ing</i>, una parte de ella en curso."
     },
     {
       "idx": "11.9",
@@ -2615,7 +2623,8 @@
           "type": "exception",
           "text": "El patrón por partícula es orientativo, no absoluto: hay excepciones (look <b>up</b> = buscar, take <b>off</b> = despegar o quitarse). Úsalo como ayuda memorística, verificando siempre el significado real."
         }
-      ]
+      ],
+      "reasoning": "Cada partícula aporta una idea que se repite en muchos verbos: <i>up</i> = completar o aumentar, <i>off</i> = separar o cancelar, <i>out</i> = hasta el final o hacia fuera. Si conoces la partícula, puedes adivinar verbos nuevos."
     }
   ]
 }

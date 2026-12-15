@@ -227,7 +227,8 @@
           "¿Una tiene un sujeto largo (grupo nominal)?",
           "¿Pones sujeto explícito (no lo omites como en español)?"
         ]
-      }
+      },
+      "reasoning": "Toda oración inglesa tiene sujeto explícito, y el verbo concuerda con él. Encontrar el sujeto es el primer paso para entender cualquier frase compleja."
     },
     {
       "idx": "28.2",
@@ -475,7 +476,8 @@
           "¿La segunda usa 'to' con el orden CD + CI?",
           "¿El verbo admite ambas (give, send, bring, offer…)?"
         ]
-      }
+      },
+      "reasoning": "En inglés la función depende de la posición: el CD va tras el verbo y el CI delante (sin preposición) o detrás (con <i>to/for</i>). Analizarlo ayuda a ordenar tus propias frases."
     },
     {
       "idx": "28.3",
@@ -731,7 +733,8 @@
           "¿La frase sigue siendo correcta si quitas los CC?",
           "¿Colocas los CC de forma natural (tiempo/lugar al final o al inicio)?"
         ]
-      }
+      },
+      "reasoning": "Los complementos circunstanciales responden a dónde, cuándo, cómo o por qué, y son la parte más móvil de la oración. Identificarlos aclara qué es esencial y qué es contexto."
     },
     {
       "idx": "28.4",
@@ -959,7 +962,8 @@
           "¿Cada frase lleva un atributo (adjetivo o grupo nominal)?",
           "¿Evitas tratar el atributo como CD?"
         ]
-      }
+      },
+      "reasoning": "Los verbos copulativos (<i>be, seem, become</i>) no expresan una acción: unen al sujeto con una cualidad. Por eso van con adjetivo y no con adverbio: <i>She seems happy</i>."
     },
     {
       "idx": "28.5",
@@ -1200,7 +1204,8 @@
           "¿La otra tiene una subordinada que depende de la principal?",
           "¿Cada oración tiene su propio sujeto y verbo?"
         ]
-      }
+      },
+      "reasoning": "La coordinación une partes iguales y la subordinación hace que una dependa de otra. Ver esa jerarquía es la clave para leer y escribir frases largas."
     },
     {
       "idx": "28.6",
@@ -1448,7 +1453,8 @@
           "¿Añades uno o más CC y, si puedes, una subordinada?",
           "¿Identificas correctamente la función de cada parte?"
         ]
-      }
+      },
+      "reasoning": "Analizar una oración completa combina todo: sujeto, verbo, complementos y oraciones subordinadas. Es la forma de comprobar que entiendes cómo funciona la frase y no solo lo que dice."
     }
   ]
 }

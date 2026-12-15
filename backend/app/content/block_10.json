@@ -285,7 +285,8 @@
           "type": "emphasis",
           "text": "En el condicional 0 puedes cambiar <b>if</b> por <b>when</b> sin que cambie el sentido: son verdades que se cumplen siempre."
         }
-      ]
+      ],
+      "reasoning": "Presente + presente, porque no hay hipótesis: es una ley o un hecho que siempre se cumple. <i>if</i> equivale aquí a <i>when</i>."
     },
     {
       "idx": "10.2",
@@ -584,7 +585,8 @@
           "type": "exception",
           "text": "Nunca uses <b>will</b> en la parte del <i>if</i>: se dice \"If it <b>rains</b>...\", no \"If it will rain\"."
         }
-      ]
+      ],
+      "reasoning": "Presente en la condición y <i>will</i> en el resultado: la condición es posible y realista. El futuro se marca una sola vez."
     },
     {
       "idx": "10.3",
@@ -872,7 +874,8 @@
           "type": "tip",
           "text": "\"If I <b>were</b> you...\" usa <i>were</i> para todas las personas (no <i>was</i>): es el subjuntivo, típico para dar consejos."
         }
-      ]
+      ],
+      "reasoning": "El pasado (<i>if I had</i>) no habla del pasado: lo «aleja» de la realidad. Usar el pasado para lo hipotético es la clave de todas las condicionales irreales."
     },
     {
       "idx": "10.4",
@@ -1164,7 +1167,8 @@
           "type": "emphasis",
           "text": "El condicional 3 habla de un pasado <b>imposible de cambiar</b>: sirve para lamentar o explicar por qué algo no salió."
         }
-      ]
+      ],
+      "reasoning": "El pasado perfecto aleja todavía más: un pasado que ya no se puede cambiar. Por eso expresa arrepentimiento o reproche (<i>If I had known…</i>)."
     },
     {
       "idx": "10.5",
@@ -1439,7 +1443,8 @@
           "type": "tip",
           "text": "Mezcla los tiempos según <b>cuándo</b> pasa cada parte: condición pasada + resultado presente, o al revés."
         }
-      ]
+      ],
+      "reasoning": "Mezclan tiempos porque la causa y el efecto están en momentos distintos: una condición del pasado con un resultado presente, o al revés. Cada parte toma el tiempo del momento al que se refiere."
     },
     {
       "idx": "10.6",
@@ -1763,7 +1768,8 @@
           "type": "exception",
           "text": "Los modales <b>no llevan -s</b> en 3ª persona (she <i>can</i>, no \"she cans\") y van seguidos de <b>infinitivo sin to</b> (must <i>go</i>)."
         }
-      ]
+      ],
+      "reasoning": "Los modales expresan la actitud del hablante (posibilidad, obligación, capacidad). No llevan <i>-s</i> ni <i>to</i> y no se combinan entre sí; por eso hacen falta sustitutos como <i>be able to</i> o <i>have to</i>."
     },
     {
       "idx": "10.7",
@@ -2024,7 +2030,8 @@
           "type": "exception",
           "text": "Para deducir imposibilidad se usa <b>can't</b>, nunca 'mustn't' (que es prohibición). Pasado: modal + <b>have + participio</b>: 'must have left', 'can't have known', 'might have forgotten'."
         }
-      ]
+      ],
+      "reasoning": "<i>must</i> (seguro que sí), <i>might</i> (quizá) y <i>can't</i> (seguro que no) indican cuánta seguridad tienes. Para deducir en negativo se usa <i>can't</i>, no <i>mustn't</i>, porque <i>mustn't</i> es prohibición."
     },
     {
       "idx": "10.8",
@@ -2276,7 +2283,8 @@
           "type": "exception",
           "text": "Cuidado: <b>mustn't</b> = prohibido ('You mustn't park here'); <b>don't have to</b> = opcional ('You don't have to tip'). No son intercambiables aunque en español ambos empiecen por 'no'."
         }
-      ]
+      ],
+      "reasoning": "<i>must</i> expresa una obligación que siente el hablante y <i>have to</i>, una externa (normas). <i>should</i> es un consejo: una obligación suave que se puede no cumplir."
     },
     {
       "idx": "10.9",
@@ -2532,7 +2540,8 @@
           "type": "exception",
           "text": "Se escribe 'should <b>have</b>' (no 'should of', error común en inglés hablado). 'should have' = reproche; 'could have' = oportunidad perdida; 'must have' = deducción sobre el pasado."
         }
-      ]
+      ],
+      "reasoning": "Modal + <i>have</i> + participio lleva el modal al pasado, porque los modales no tienen pasado propio. <i>should have</i> reprocha, <i>could have</i> ve posibilidades perdidas y <i>must have</i> deduce."
     },
     {
       "idx": "10.10",
@@ -2778,7 +2787,8 @@
           "type": "exception",
           "text": "<b>wish + pasado</b> = presente irreal (I wish I had… = ojalá tuviera); <b>wish + past perfect</b> = pasado (I wish I had had… = ojalá hubiera tenido); <b>wish + would</b> = deseo de que OTRO cambie. Se usa 'were' para todas las personas."
         }
-      ]
+      ],
+      "reasoning": "<i>wish</i> pide el tiempo «un paso atrás», como las condicionales irreales: deseas algo que no es real. Pasado para lamentar el presente y pasado perfecto para lamentar el pasado."
     }
   ]
 }
