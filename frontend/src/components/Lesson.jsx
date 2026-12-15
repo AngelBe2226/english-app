@@ -167,9 +167,10 @@ function Tip({ t }) {
 // Línea del tiempo en SVG: pasado ← AHORA → futuro.
 function Timeline({ t }) {
   const W = 640;
-  const H = 120 + (t.spans?.length || 0) * 0;
+  const nSpans = t.spans?.length || 0;
+  const axisY = 34 + nSpans * 30;
+  const H = axisY + 62;
   const x = (v) => 30 + ((v + 100) / 200) * (W - 60);
-  const axisY = 70;
   return (
     <figure className="lx-timeline">
       {t.caption && <figcaption>{t.caption}</figcaption>}
@@ -182,10 +183,10 @@ function Timeline({ t }) {
         <line x1={x(-100)} y1={axisY} x2={x(100)} y2={axisY} className="lx-tl-axis" markerEnd="url(#lx-arrow)" />
         <text x={x(-100)} y={axisY + 30} className="lx-tl-lbl">pasado</text>
         <text x={x(100) - 4} y={axisY + 30} className="lx-tl-lbl" textAnchor="end">futuro</text>
-        <line x1={x(0)} y1={axisY - 40} x2={x(0)} y2={axisY + 14} className="lx-tl-now" />
+        <line x1={x(0)} y1={axisY - 22 - nSpans * 30} x2={x(0)} y2={axisY + 14} className="lx-tl-now" />
         <text x={x(0)} y={axisY + 30} className="lx-tl-nowt" textAnchor="middle">AHORA</text>
         {(t.spans || []).map((s, j) => {
-          const y = axisY - 20 - j * 14;
+          const y = axisY - 22 - j * 30;
           return (
             <g key={"s" + j}>
               <rect x={x(s.from)} y={y - 6} width={Math.max(4, x(s.to) - x(s.from))} height="12" rx="6" className={"lx-tl-span" + (s.dashed ? " is-dashed" : "")} />
@@ -199,7 +200,7 @@ function Timeline({ t }) {
           <g key={"p" + j}>
             <circle cx={x(p.at)} cy={axisY} r="8" className="lx-tl-pt" />
             {p.label && (
-              <text x={x(p.at)} y={axisY + 50} textAnchor="middle" className="lx-tl-plbl">{p.label}</text>
+              <text x={x(p.at)} y={axisY + 48} textAnchor="middle" className="lx-tl-plbl">{p.label}</text>
             )}
           </g>
         ))}

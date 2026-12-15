@@ -19,6 +19,201 @@
       "title": "Presente simple",
       "level": "A1",
       "rule": "<b>Estructura:</b> sujeto + verbo (+<b>-s/-es</b> en 3ª persona) / don't·doesn't + verbo / Do·Does + sujeto + verbo? <b>Usos:</b> rutinas, hechos generales y verdades, horarios fijos. Describe lo que ocurre <b>habitualmente</b> o <b>siempre</b>, no lo que pasa ahora mismo. Marcadores: <b>always, usually, every day, on Mondays</b>.",
+      "lesson": [
+        {
+          "def": "El <b>presente simple</b> sirve para lo que es <b>habitual, permanente o siempre cierto</b>: rutinas, hechos, horarios. No habla de lo que pasa justo ahora."
+        },
+        {
+          "scene": {
+            "title": "Una rutina",
+            "lines": [
+              {
+                "en": "Marta <b>works</b> at a hotel in Seville.",
+                "es": "Marta trabaja en un hotel de Sevilla."
+              },
+              {
+                "en": "She <b>starts</b> at seven and <b>finishes</b> at three.",
+                "es": "Empieza a las siete y termina a las tres."
+              },
+              {
+                "en": "<b>Does</b> she <b>like</b> it? — Yes, she <b>does</b>.",
+                "es": "¿Le gusta? — Sí."
+              },
+              {
+                "en": "But she <b>doesn't work</b> on Sundays.",
+                "es": "Pero no trabaja los domingos."
+              }
+            ]
+          }
+        },
+        {
+          "timeline": {
+            "caption": "Se repite: antes, ahora y después",
+            "points": [
+              {
+                "at": -80,
+                "label": ""
+              },
+              {
+                "at": -50,
+                "label": ""
+              },
+              {
+                "at": -20,
+                "label": ""
+              },
+              {
+                "at": 20,
+                "label": ""
+              },
+              {
+                "at": 50,
+                "label": ""
+              },
+              {
+                "at": 80,
+                "label": ""
+              }
+            ],
+            "spans": [
+              {
+                "from": -95,
+                "to": 95,
+                "label": "hábito / verdad general",
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "h": "Usos"
+        },
+        {
+          "uses": [
+            {
+              "title": "Rutinas y hábitos",
+              "ex": [
+                "I <b>check</b> my email every morning."
+              ],
+              "gloss": "Suele llevar adverbios de frecuencia."
+            },
+            {
+              "title": "Hechos y verdades generales",
+              "ex": [
+                "Water <b>boils</b> at 100 degrees.",
+                "The sun <b>rises</b> in the east."
+              ]
+            },
+            {
+              "title": "Horarios y programas (también futuros)",
+              "ex": [
+                "The train <b>leaves</b> at 9:15 tomorrow."
+              ],
+              "gloss": "Horario fijo, aunque sea futuro."
+            },
+            {
+              "title": "Verbos de estado",
+              "ex": [
+                "I <b>know</b> the answer.",
+                "This bag <b>belongs</b> to the guest in 204."
+              ],
+              "gloss": "know, want, like, need, belong… no suelen ir en continuo."
+            }
+          ]
+        },
+        {
+          "h": "Forma"
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Afirmativa",
+              "Negativa",
+              "Pregunta"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "I / you / we / they",
+                "I <b>work</b>",
+                "I <b>don't</b> work",
+                "<b>Do</b> I work?"
+              ],
+              [
+                "he / she / it",
+                "she <b>works</b>",
+                "she <b>doesn't</b> work",
+                "<b>Does</b> she work?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "title": "la -s de 3.ª persona",
+            "html": "Con he/she/it el verbo lleva <b>-s</b>. Si hay <i>does/doesn't</i>, la -s desaparece del verbo: <i>She works</i> → <i>Does she <b>work</b>?</i> (✗ <i>Does she works?</i>)"
+          }
+        },
+        {
+          "table": {
+            "caption": "Ortografía de la -s",
+            "head": [
+              "Regla",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Regla general: + s",
+                "work → works · play → plays"
+              ],
+              [
+                "-s, -ss, -sh, -ch, -x, -o: + es",
+                "watch → watch<b>es</b> · go → go<b>es</b> · fix → fix<b>es</b>"
+              ],
+              [
+                "consonante + y: y → ies",
+                "carry → carr<b>ies</b> · study → stud<b>ies</b>"
+              ],
+              [
+                "Irregular",
+                "have → <b>has</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "signals": {
+            "words": [
+              "always",
+              "usually",
+              "often",
+              "sometimes",
+              "never",
+              "every day",
+              "on Mondays",
+              "once a week",
+              "at weekends"
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.2",
+              "label": "Presente continuo"
+            },
+            {
+              "idx": "4.4",
+              "label": "Adverbios de frecuencia"
+            },
+            {
+              "idx": "9.14",
+              "label": "Presente con valor de futuro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">checks</span> in guests <span class=\"r-adv\">every morning</span>.",
@@ -447,6 +642,211 @@
       "title": "Presente perfecto simple",
       "level": "A2",
       "rule": "<b>Estructura:</b> have/has + <b>participio pasado</b>. <b>Usos:</b> experiencias de vida (sin decir cuándo), acciones que empezaron en el pasado y <b>continúan</b>, y el <b>resultado presente</b> de algo pasado. Es el tiempo que <b>conecta pasado y presente</b>: por eso no se combina con un momento concreto. Marcadores: <b>ever, never, just, already, yet, since, for</b>.",
+      "lesson": [
+        {
+          "def": "El <b>present perfect</b> une el <b>pasado con el presente</b>: habla de algo que ocurrió antes de ahora <b>sin decir cuándo</b>, o que empezó en el pasado y <b>sigue</b>. Lo que importa es el resultado o la experiencia, no la fecha."
+        },
+        {
+          "scene": {
+            "title": "Antes de la reunión",
+            "lines": [
+              {
+                "en": "<b>Have</b> you <b>sent</b> the proposal yet?",
+                "es": "¿Has enviado ya la propuesta?"
+              },
+              {
+                "en": "Yes, I<b>'ve</b> just <b>sent</b> it.",
+                "es": "Sí, la acabo de enviar."
+              },
+              {
+                "en": "<b>Has</b> the client <b>replied</b>?",
+                "es": "¿Ha contestado el cliente?"
+              },
+              {
+                "en": "Not yet. We<b>'ve known</b> them for years, they always take time.",
+                "es": "Aún no. Los conocemos desde hace años; siempre tardan."
+              }
+            ]
+          }
+        },
+        {
+          "timeline": {
+            "caption": "Pasado sin fecha, con efecto en el ahora",
+            "points": [
+              {
+                "at": -45,
+                "label": "I've sent it"
+              }
+            ],
+            "spans": [
+              {
+                "from": -45,
+                "to": 0,
+                "label": "resultado ahora",
+                "dashed": true
+              },
+              {
+                "from": -85,
+                "to": 0,
+                "label": "for years → hasta hoy"
+              }
+            ]
+          }
+        },
+        {
+          "h": "Usos"
+        },
+        {
+          "uses": [
+            {
+              "title": "Experiencias (alguna vez en la vida)",
+              "ex": [
+                "<b>Have</b> you ever <b>been</b> to London?",
+                "I<b>'ve</b> never <b>worked</b> nights."
+              ],
+              "gloss": "No importa cuándo; con ever / never."
+            },
+            {
+              "title": "Resultado visible ahora",
+              "ex": [
+                "Someone <b>has left</b> a bag in the lobby."
+              ],
+              "gloss": "La bolsa está ahí ahora."
+            },
+            {
+              "title": "Acción reciente",
+              "ex": [
+                "The guests <b>have</b> just <b>arrived</b>."
+              ],
+              "gloss": "Con just, already, yet."
+            },
+            {
+              "title": "Situación que empezó y continúa",
+              "ex": [
+                "She<b>'s worked</b> here <b>since</b> 2019.",
+                "We<b>'ve had</b> this website <b>for</b> five years."
+              ],
+              "gloss": "En español usamos presente: «trabaja aquí desde 2019»."
+            },
+            {
+              "title": "Periodo que aún no ha terminado",
+              "ex": [
+                "We<b>'ve had</b> three complaints <b>this week</b>."
+              ],
+              "gloss": "this week / this year / today siguen abiertos."
+            }
+          ]
+        },
+        {
+          "h": "Forma"
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "have / has",
+            "+",
+            "participio (3.ª columna)"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Afirmativa",
+              "Negativa",
+              "Pregunta"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "I / you / we / they",
+                "I <b>have</b> (I've) worked",
+                "I <b>haven't</b> worked",
+                "<b>Have</b> you worked?"
+              ],
+              [
+                "he / she / it",
+                "she <b>has</b> (she's) worked",
+                "she <b>hasn't</b> worked",
+                "<b>Has</b> she worked?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "el participio",
+            "html": "Regulares: <b>-ed</b> (worked, booked). Irregulares: 3.ª columna de la lista (go → gone, see → seen, be → been). Los tienes todos en <i>Anexo · Verbos y conjugación</i>."
+          }
+        },
+        {
+          "signals": {
+            "words": [
+              "ever",
+              "never",
+              "just",
+              "already",
+              "yet",
+              "so far",
+              "recently",
+              "since + punto",
+              "for + periodo",
+              "this week",
+              "today"
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Dónde van las palabras señal",
+            "head": [
+              "Palabra",
+              "Posición",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "just · already · ever · never",
+                "entre have y el participio",
+                "I've <b>already</b> checked."
+              ],
+              [
+                "yet",
+                "al final; negativas y preguntas",
+                "Has he paid <b>yet</b>?"
+              ],
+              [
+                "for / since",
+                "al final",
+                "I've lived here <b>since</b> May."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Con una <b>fecha o momento terminado</b> (yesterday, last year, in 2020, ago) se usa <b>pasado simple</b>, nunca present perfect: <i>✗ I've seen him yesterday</i> → <i>I <b>saw</b> him yesterday.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            },
+            {
+              "idx": "9.4",
+              "label": "Present perfect continuo"
+            },
+            {
+              "idx": "24.5",
+              "label": "for / since / ago"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-adv\">Have</span> you <span class=\"r-verb\">ever worked</span> in sales?",
@@ -871,6 +1271,170 @@
       "title": "Pasado simple",
       "level": "A1",
       "rule": "<b>Estructura:</b> verbo + <b>-ed</b> (regulares) o forma irregular / did + verbo base en negativa y pregunta. <b>Usos:</b> acciones <b>terminadas</b> en un momento concreto del pasado, sin conexión con el presente. Es el tiempo de la narración. Marcadores: <b>yesterday, last week, in 2020, ago</b>.",
+      "lesson": [
+        {
+          "def": "El <b>pasado simple</b> cuenta acciones <b>terminadas</b> en un <b>momento concreto del pasado</b>. Es el tiempo de las historias y de las fechas."
+        },
+        {
+          "scene": {
+            "title": "Ayer en el turno",
+            "lines": [
+              {
+                "en": "Yesterday a big group <b>arrived</b> at midnight.",
+                "es": "Ayer llegó un grupo grande a medianoche."
+              },
+              {
+                "en": "We <b>didn't have</b> enough rooms ready.",
+                "es": "No teníamos suficientes habitaciones listas."
+              },
+              {
+                "en": "<b>What did</b> you <b>do</b>? — I <b>called</b> the hotel next door.",
+                "es": "¿Qué hiciste? — Llamé al hotel de al lado."
+              }
+            ]
+          }
+        },
+        {
+          "timeline": {
+            "caption": "Acción cerrada en un punto del pasado",
+            "points": [
+              {
+                "at": -60,
+                "label": "yesterday"
+              },
+              {
+                "at": -30,
+                "label": "at midnight"
+              }
+            ]
+          }
+        },
+        {
+          "h": "Usos"
+        },
+        {
+          "uses": [
+            {
+              "title": "Acción terminada con momento conocido",
+              "ex": [
+                "I <b>started</b> this job in 2021."
+              ]
+            },
+            {
+              "title": "Acciones seguidas (una historia)",
+              "ex": [
+                "She <b>opened</b> the door, <b>turned</b> on the light and <b>saw</b> the problem."
+              ]
+            },
+            {
+              "title": "Hábitos o estados pasados",
+              "ex": [
+                "We <b>lived</b> in London for three years."
+              ],
+              "gloss": "Ya no vivimos allí."
+            }
+          ]
+        },
+        {
+          "h": "Forma"
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Afirmativa",
+              "Negativa",
+              "Pregunta"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Todas las personas",
+                "I <b>worked</b> · she <b>went</b>",
+                "I <b>didn't</b> work",
+                "<b>Did</b> you work?"
+              ],
+              [
+                "be",
+                "I/he/she/it <b>was</b> · you/we/they <b>were</b>",
+                "<b>wasn't</b> / <b>weren't</b>",
+                "<b>Was</b> she…? <b>Were</b> they…?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Con <b>did / didn't</b> el verbo vuelve a la forma base: <i>Did you <b>see</b> it?</i> (✗ <i>Did you saw</i>). El pasado ya está en <i>did</i>."
+          }
+        },
+        {
+          "table": {
+            "caption": "Ortografía de -ed y pronunciación",
+            "head": [
+              "Regla",
+              "Ejemplo",
+              "Suena"
+            ],
+            "rows": [
+              [
+                "General: + ed",
+                "work → worked",
+                "/t/ tras sonido sordo"
+              ],
+              [
+                "Termina en -e: + d",
+                "arrive → arrived",
+                "/d/ tras sonido sonoro"
+              ],
+              [
+                "consonante + y → ied",
+                "study → studied",
+                "/d/"
+              ],
+              [
+                "CVC acentuada: dobla consonante",
+                "stop → stopped · plan → planned",
+                "/t/ · /d/"
+              ],
+              [
+                "Tras /t/ o /d/",
+                "want → wanted · need → needed",
+                "/ɪd/ (sílaba extra)"
+              ]
+            ]
+          }
+        },
+        {
+          "signals": {
+            "words": [
+              "yesterday",
+              "last night / week / year",
+              "… ago",
+              "in 2020",
+              "when I was…",
+              "then",
+              "after that"
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.3",
+              "label": "Present perfect"
+            },
+            {
+              "idx": "9.6",
+              "label": "Pasado continuo"
+            },
+            {
+              "idx": "9.13",
+              "label": "used to"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">signed</span> the contract <span class=\"r-adv\">yesterday</span>.",

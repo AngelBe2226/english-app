@@ -29,48 +29,136 @@
       "rule": "Todo pronombre personal tiene <b>dos formas</b> según su papel en la oración. Los de <b>sujeto</b> (I, you, he, she, it, we, they) realizan la acción y van <b>antes del verbo</b>. Los de <b>objeto</b> (me, you, him, her, it, us, them) la reciben y aparecen <b>después del verbo</b> o de una <b>preposición</b> (with me, for us). Elegir bien sujeto vs objeto es la base de toda frase y evita el error más común al empezar.",
       "lesson": [
         {
-          "h": "Qué es un pronombre personal"
+          "def": "Un <b>pronombre personal</b> sustituye a una persona o cosa que ya conocemos. En inglés cada pronombre tiene <b>dos formas</b>: una para cuando <b>hace</b> la acción (sujeto) y otra para cuando la <b>recibe</b> (objeto)."
         },
         {
-          "p": "Es la palabra que ocupa el lugar de una persona o cosa que ya conocemos, para no repetir su nombre: <i>The manager called. <b>He</b> wants the report.</i> En inglés cada pronombre tiene <b>dos formas</b>, y elegir una u otra depende solo de su <b>función en la frase</b>, no de su significado."
+          "scene": {
+            "title": "En recepción",
+            "lines": [
+              {
+                "en": "<b>I</b> have a booking for tonight.",
+                "es": "Tengo una reserva para esta noche."
+              },
+              {
+                "en": "Of course. Can you show <b>me</b> your passport?",
+                "es": "Claro. ¿Me enseña su pasaporte?"
+              },
+              {
+                "en": "My wife has it. <b>She</b> is parking the car.",
+                "es": "Lo tiene mi mujer. Está aparcando."
+              },
+              {
+                "en": "No problem, we can wait for <b>her</b>.",
+                "es": "No pasa nada, la esperamos."
+              }
+            ]
+          }
         },
         {
-          "h": "Las dos formas, una al lado de la otra"
+          "h": "Tabla resumen"
         },
         {
-          "list": [
-            "<b>I → me</b> · <i>I</i> hago la acción; la acción cae sobre <i>me</i>.",
-            "<b>you → you</b> · la única que no cambia (singular y plural, tú y usted).",
-            "<b>he → him</b> · <b>she → her</b> · <b>it → it</b>",
-            "<b>we → us</b> · <b>they → them</b>"
+          "table": {
+            "head": [
+              "",
+              "1.ª sing.",
+              "2.ª sing.",
+              "3.ª sing.",
+              "1.ª pl.",
+              "2.ª pl.",
+              "3.ª pl."
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Sujeto",
+                "I",
+                "you",
+                "he · she · it",
+                "we",
+                "you",
+                "they"
+              ],
+              [
+                "Objeto",
+                "<b>me</b>",
+                "you",
+                "<b>him · her</b> · it",
+                "<b>us</b>",
+                "you",
+                "<b>them</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Dónde va cada forma"
+        },
+        {
+          "formula": [
+            "SUJETO",
+            "+",
+            "verbo",
+            "+",
+            "OBJETO"
           ]
         },
         {
-          "p": "La forma de <b>sujeto</b> (<i>I, he, she, we, they</i>) va <b>delante del verbo</b>. La forma de <b>objeto</b> (<i>me, him, her, us, them</i>) va <b>detrás del verbo</b> o <b>detrás de una preposición</b> (<i>with me, for them, to her</i>)."
+          "uses": [
+            {
+              "title": "Sujeto: delante del verbo",
+              "ex": [
+                "<b>They</b> work at the front desk.",
+                "<b>It</b> is raining."
+              ],
+              "gloss": "En inglés el sujeto nunca se omite; para el tiempo y la hora se usa it."
+            },
+            {
+              "title": "Objeto: detrás del verbo",
+              "ex": [
+                "The manager called <b>us</b>.",
+                "I'll send <b>them</b> the invoice."
+              ],
+              "gloss": "El español lo pone delante («nos llamó»); el inglés, detrás."
+            },
+            {
+              "title": "Objeto: detrás de preposición",
+              "ex": [
+                "This message is for <b>you</b> and <b>me</b>.",
+                "Can I come with <b>you</b>?"
+              ],
+              "gloss": "Nunca «between you and I»: tras preposición, siempre forma de objeto."
+            }
+          ]
         },
         {
-          "h": "Por qué cuesta a un hispanohablante"
+          "tip": {
+            "kind": "truco",
+            "html": "¿La palabra <b>hace</b> la acción? → sujeto. ¿La <b>recibe</b> o va tras <i>to, for, with, about</i>? → objeto. En respuestas cortas se usa el objeto: <i>Who's next? — Me!</i>"
+          }
         },
         {
-          "p": "1) En español el sujeto se omite (<i>«Trabajo aquí»</i>); en inglés <b>nunca</b>: <i>I work here</i>. Hasta para el tiempo o la hora hace falta un sujeto vacío: <i>It's raining. It's nine o'clock.</i>"
+          "tip": {
+            "kind": "info",
+            "title": "they singular",
+            "html": "Para una persona de género desconocido o no binaria, el inglés actual usa <b>they / them</b>: <i>A guest left their phone. Can you call them?</i>"
+          }
         },
         {
-          "p": "2) En español el objeto va delante del verbo (<i>«la llamo»</i>); en inglés va detrás: <i>I call <b>her</b></i>. Si traduces palabra por palabra sale <i>✗ I her call</i>."
-        },
-        {
-          "p": "3) Tras preposición el español usa <i>mí / ti</i>; el inglés usa la forma de objeto: <i>for <b>me</b></i>, <i>with <b>him</b></i>, <i>between you and <b>me</b></i> (no <i>✗ between you and I</i>)."
-        },
-        {
-          "h": "Truco para no fallar"
-        },
-        {
-          "p": "Pregúntate: ¿esta palabra <b>hace</b> la acción o la <b>recibe</b>? Si la hace → sujeto. Si la recibe o va tras <i>to, for, with, about…</i> → objeto. En respuestas cortas e informales se usa el objeto: <i>— Who's there? — <b>Me</b>.</i> / <i>— I'm tired. — <b>Me too</b>.</i>"
-        },
-        {
-          "h": "it, they y el género"
-        },
-        {
-          "p": "<i>it</i> es para cosas, animales sin nombre propio e ideas. Para una persona de la que no sabemos el género, o que no se identifica con <i>he/she</i>, el inglés actual usa <b>they</b> en singular: <i>Someone left <b>their</b> key. Ask <b>them</b>.</i>"
+          "compare": [
+            {
+              "idx": "1.2",
+              "label": "Posesivos"
+            },
+            {
+              "idx": "1.6",
+              "label": "Reflexivos"
+            },
+            {
+              "idx": "1.16",
+              "label": "it y there"
+            }
+          ]
         }
       ],
       "examples": [

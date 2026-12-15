@@ -697,6 +697,147 @@
       "title": "Adverbios de frecuencia",
       "level": "A1",
       "rule": "Indican <b>cada cuánto</b> ocurre algo, en una escala de más a menos: <b>always, usually, often, sometimes, rarely, never</b>. La posición es la clave: van <b>antes del verbo principal</b> (I always check) pero <b>después</b> del verbo 'to be' y de los auxiliares (I am always busy; I have never seen). Las expresiones de frecuencia definida (every day, once a week) van al final.",
+      "lesson": [
+        {
+          "def": "Los <b>adverbios de frecuencia</b> dicen <b>cuántas veces</b> ocurre algo. Responden a <i>How often…?</i>"
+        },
+        {
+          "bars": {
+            "caption": "De siempre a nunca (frecuencia aproximada)",
+            "unit": "%",
+            "items": [
+              [
+                "always",
+                100
+              ],
+              [
+                "usually",
+                90
+              ],
+              [
+                "normally / generally",
+                80
+              ],
+              [
+                "often / frequently",
+                70
+              ],
+              [
+                "sometimes",
+                50
+              ],
+              [
+                "occasionally",
+                30
+              ],
+              [
+                "rarely / seldom",
+                10
+              ],
+              [
+                "hardly ever",
+                5
+              ],
+              [
+                "never",
+                0.5
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Posición en la frase"
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "ADVERBIO",
+            "+",
+            "verbo principal"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Delante del verbo principal",
+              "ex": [
+                "She <b>always</b> checks the bookings twice.",
+                "We <b>rarely</b> get complaints."
+              ]
+            },
+            {
+              "title": "Detrás de be",
+              "ex": [
+                "The restaurant is <b>usually</b> full on Fridays.",
+                "He's <b>never</b> late."
+              ]
+            },
+            {
+              "title": "Entre auxiliar y verbo",
+              "ex": [
+                "I have <b>often</b> worked weekends.",
+                "You can <b>always</b> call reception."
+              ]
+            }
+          ]
+        },
+        {
+          "table": {
+            "caption": "Expresiones de frecuencia exacta (van al final)",
+            "head": [
+              "Expresión",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "once / twice a day",
+                "una / dos veces al día",
+                "We clean the rooms <b>once a day</b>."
+              ],
+              [
+                "three times a week",
+                "tres veces por semana",
+                "I go to the gym <b>three times a week</b>."
+              ],
+              [
+                "every + tiempo",
+                "cada…",
+                "The bus leaves <b>every twenty minutes</b>."
+              ],
+              [
+                "now and then",
+                "de vez en cuando",
+                "We get a celebrity <b>now and then</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>sometimes, usually, often</i> también pueden ir al principio para dar énfasis: <i>Sometimes we upgrade loyal guests.</i> <b>Never</b> y <b>always</b> no: <i>✗ Always I check…</i>"
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "<i>hardly ever, rarely, never</i> ya son negativos: no los uses con <i>not</i>. <i>✗ I don't never…</i> → <i>I never…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.1",
+              "label": "Presente simple"
+            },
+            {
+              "idx": "4.9",
+              "label": "Posición de los adverbios"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <span class=\"r-adv\">always</span> confirm the booking by email.",
