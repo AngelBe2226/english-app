@@ -19,10 +19,13 @@ import HighlightButton from "./HighlightButton";
 //            infografía de tiempo: at/from/to en -100…100 (0 = ahora)
 //   bars     { caption?, unit?, items: [[label, value]] } gráfico de barras
 //   compare  [{ idx, label }] enlaces a otros epígrafes
-export default function Lesson({ lesson, hlId }) {
+//   model    { title?, parts: [{ label, text }] } texto modelo anotado por partes
+//   cards    [{ title, sub?, html?, ex?, timeline? }] rejilla de fichas
+//   phrases  { title?, items: [[en, es]] } frases útiles con audio
+export default function Lesson({ lesson, hlId, tag = "apuntes" }) {
   return (
     <div className="lesson">
-      <span className="lesson-tag">apuntes</span>
+      <span className="lesson-tag">{tag}</span>
       {hlId && <HighlightButton id={hlId} label="apuntes destacados" />}
       {lesson.map((it, i) => (
         <Item key={i} it={it} />
@@ -52,6 +55,9 @@ function Item({ it }) {
   if (it.timeline) return <Timeline t={it.timeline} />;
   if (it.bars) return <Bars b={it.bars} />;
   if (it.compare) return <Compare items={it.compare} />;
+  if (it.model) return <Model m={it.model} />;
+  if (it.cards) return <Cards cards={it.cards} />;
+  if (it.phrases) return <Phrases ph={it.phrases} />;
   return null;
 }
 
@@ -165,14 +171,14 @@ function Tip({ t }) {
 }
 
 // Línea del tiempo en SVG: pasado ← AHORA → futuro.
-function Timeline({ t }) {
+function Timeline({ t, mini = false }) {
   const W = 640;
   const nSpans = t.spans?.length || 0;
   const axisY = 34 + nSpans * 30;
-  const H = axisY + 62;
+  const H = axisY + (mini ? 40 : 62);
   const x = (v) => 30 + ((v + 100) / 200) * (W - 60);
   return (
-    <figure className="lx-timeline">
+    <figure className={"lx-timeline" + (mini ? " is-mini" : "")}>
       {t.caption && <figcaption>{t.caption}</figcaption>}
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t.caption || "Línea del tiempo"}>
         <defs>
@@ -242,5 +248,61 @@ function Compare({ items }) {
         </button>
       ))}
     </nav>
+  );
+}
+
+// Texto modelo (email, informe…) con cada parte etiquetada en el margen.
+function Model({ m }) {
+  return (
+    <figure className="lx-model">
+      <figcaption>
+        <span>{m.title || "Modelo"}</span>
+        <SpeakButton text={m.parts.map((p) => p.text.replace(/<[^>]*>/g, ""))} title="Escuchar el modelo" />
+      </figcaption>
+      {m.parts.map((p, j) => (
+        <div key={j} className="lx-model-part">
+          <span className="lx-model-label">{p.label}</span>
+          <EnText as="div" className="lx-model-text" html={p.text} />
+        </div>
+      ))}
+    </figure>
+  );
+}
+
+function Cards({ cards }) {
+  return (
+    <div className="lx-cards">
+      {cards.map((c, j) => (
+        <div key={j} className={"lx-card lx-card--" + (j % 5)}>
+          <b className="lx-card-title">{c.title}</b>
+          {c.sub && <RichText className="lx-card-sub" html={c.sub} />}
+          {c.timeline && <Timeline t={c.timeline} mini />}
+          {c.html && <RichText as="p" className="lx-card-p" html={c.html} />}
+          {c.ex && (
+            <p className="lx-card-ex">
+              <EnText html={c.ex} />
+              <SpeakButton text={c.ex} title="Escuchar" className="ex-speak" />
+            </p>
+          )}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Phrases({ ph }) {
+  return (
+    <div className="lx-phrases">
+      <span className="lx-signals-t">{ph.title || "Frases útiles"}</span>
+      <ul>
+        {ph.items.map(([en, es], j) => (
+          <li key={j}>
+            <SpeakButton text={en} title="Escuchar" className="ex-speak" />
+            <span className="lx-ph-en">{en}</span>
+            {es && <span className="lx-ph-es">{es}</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }
