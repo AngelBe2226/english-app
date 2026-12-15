@@ -19,6 +19,55 @@
       "title": "Sujeto y predicado",
       "level": "B1",
       "rule": "Toda oración tiene <b class=\"hl\">sujeto</b> (quién realiza o de quién se dice algo) y <b class=\"hl\">predicado</b> (lo que se dice, con el verbo como núcleo). El sujeto puede ser una sola palabra o un <b>grupo largo</b> (The guests in room 12). En inglés el sujeto es <b>casi siempre obligatorio</b>: incluso cuando no significa nada se pone <b class=\"hl\">it</b> o <b class=\"hl\">there</b> (It's raining; There is a problem).",
+      "lesson": [
+        {
+          "def": "Toda oración tiene <b>sujeto</b> (de quién se dice algo) y <b>predicado</b> (lo que se dice, con el verbo como núcleo)."
+        },
+        {
+          "table": {
+            "head": [
+              "Sujeto",
+              "Predicado"
+            ],
+            "rows": [
+              [
+                "The guest",
+                "is waiting in the lobby."
+              ],
+              [
+                "Our new restaurant on the top floor",
+                "opens tomorrow."
+              ],
+              [
+                "Booking online",
+                "is easier."
+              ],
+              [
+                "It",
+                "is raining."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Para encontrar el sujeto, pregunta <b>«¿quién?» / «¿qué?»</b> + verbo. En inglés casi siempre va <b>antes</b> del verbo y nunca se omite."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.1",
+              "label": "Sujeto y verbo"
+            },
+            {
+              "idx": "28.2",
+              "label": "CD y CI"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Encuentra el sujeto",
         "items": [
@@ -185,6 +234,68 @@
       "title": "El verbo y sus objetos: CD y CI",
       "level": "B1–B2",
       "rule": "Muchos verbos llevan objetos. El <b class=\"hl\">CD</b> (objeto directo) recibe la acción (<i>¿qué?</i>): brought <b>the luggage</b>. El <b class=\"hl\">CI</b> (objeto indirecto) es el destinatario (<i>¿a quién?</i>): brought <b>the guests</b> their luggage. Orden: sin 'to', el <b>CI va antes</b> del CD (gave <b>the guest</b> a map); con 'to', el <b>CD va primero</b> (gave a map <b>to the guest</b>).",
+      "lesson": [
+        {
+          "def": "El <b>CD</b> recibe la acción (¿qué?); el <b>CI</b> es el destinatario (¿a quién?)."
+        },
+        {
+          "table": {
+            "head": [
+              "Sujeto",
+              "Verbo",
+              "CI",
+              "CD"
+            ],
+            "rows": [
+              [
+                "The porter",
+                "brought",
+                "—",
+                "the luggage."
+              ],
+              [
+                "We",
+                "sent",
+                "the guest",
+                "an email."
+              ],
+              [
+                "She",
+                "gave",
+                "me",
+                "the key."
+              ],
+              [
+                "We",
+                "sent",
+                "—",
+                "an email <b>to</b> the guest. (CI con to)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Algunos verbos no aceptan el CI sin preposición: <i>explain / describe / suggest <b>to</b> sb</i>. <i>✗ Explain me</i> → <i>Explain <b>to me</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.2",
+              "label": "Complemento directo"
+            },
+            {
+              "idx": "5.3",
+              "label": "Complemento indirecto"
+            },
+            {
+              "idx": "8.9",
+              "label": "Pasiva con dos objetos"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Distingue CD y CI",
         "items": [
@@ -371,6 +482,79 @@
       "title": "Complementos circunstanciales (CC)",
       "level": "B1–B2",
       "rule": "El <b class=\"hl\">CC</b> (complemento circunstancial) añade información sobre las circunstancias: <b>tiempo</b> (at noon), <b>lugar</b> (at the lobby), <b>modo</b> (with great care), <b>frecuencia</b> (every hour). No es imprescindible para el verbo (se puede quitar) y puede haber <b>varios</b> en una misma frase. Suele ir al final, pero el CC de tiempo o lugar también puede ir al principio.",
+      "lesson": [
+        {
+          "def": "Los <b>complementos circunstanciales</b> añaden circunstancias: tiempo, lugar, modo, frecuencia, causa, finalidad."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Pregunta",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Tiempo",
+                "¿cuándo?",
+                "at noon, yesterday"
+              ],
+              [
+                "Lugar",
+                "¿dónde?",
+                "in the lobby"
+              ],
+              [
+                "Modo",
+                "¿cómo?",
+                "carefully, with great care"
+              ],
+              [
+                "Frecuencia",
+                "¿con qué frecuencia?",
+                "every day, twice a week"
+              ],
+              [
+                "Causa",
+                "¿por qué?",
+                "because of the rain"
+              ],
+              [
+                "Finalidad",
+                "¿para qué?",
+                "to check in"
+              ]
+            ]
+          }
+        },
+        {
+          "formula": [
+            "S",
+            "+",
+            "V",
+            "+",
+            "O",
+            "+",
+            "modo",
+            "+",
+            "lugar",
+            "+",
+            "tiempo"
+          ]
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.4",
+              "label": "Circunstanciales"
+            },
+            {
+              "idx": "4.9",
+              "label": "Posición de los adverbios"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Localiza los CC",
         "items": [
@@ -554,6 +738,64 @@
       "title": "Oraciones copulativas y atributo",
       "level": "B2",
       "rule": "Los <b class=\"hl\">verbos copulativos</b> (be, seem, look, feel, taste, sound, become, get) no llevan CD: llevan <b class=\"hl\">atributo</b>, que describe o identifica al sujeto. The room <b>is</b> <b class=\"hl\">spacious</b>; The soup <b>tastes</b> <b class=\"hl\">delicious</b>. El atributo puede ser un adjetivo (happy) o un grupo nominal (the new manager). Truco: si puedes sustituir el verbo por <b>be</b> sin cambiar el sentido, es copulativo.",
+      "lesson": [
+        {
+          "def": "Los verbos <b>copulativos</b> (be, seem, look, feel, become…) no llevan CD sino <b>atributo</b>: describen o identifican al sujeto."
+        },
+        {
+          "table": {
+            "head": [
+              "Sujeto",
+              "Verbo copulativo",
+              "Atributo"
+            ],
+            "rows": [
+              [
+                "The room",
+                "is",
+                "spacious."
+              ],
+              [
+                "She",
+                "seems",
+                "tired."
+              ],
+              [
+                "The soup",
+                "tastes",
+                "delicious."
+              ],
+              [
+                "He",
+                "became",
+                "the manager."
+              ],
+              [
+                "It",
+                "is getting",
+                "dark."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "El atributo es un <b>adjetivo</b>, no un adverbio: <i>It smells <b>good</b></i> (✗ <i>well</i>), <i>You look <b>great</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.5",
+              "label": "Complemento predicativo"
+            },
+            {
+              "idx": "4.3",
+              "label": "Adverbios de modo"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Identifica el atributo",
         "items": [
@@ -724,6 +966,56 @@
       "title": "Coordinación y subordinación",
       "level": "B2–C1",
       "rule": "Una frase puede unir varias oraciones mediante <b class=\"hl\">nexos</b>. La <b>coordinación</b> une oraciones del mismo nivel (and, but, or, so): cada una conserva su sujeto y verbo. La <b>subordinación</b> mete una oración dentro de otra (because, although, that, when, if): la subordinada depende de la principal. Analiza cada oración por separado y marca el <b class=\"hl\">nexo</b> que las une.",
+      "lesson": [
+        {
+          "def": "Una oración compuesta une varias cláusulas: por <b>coordinación</b> (al mismo nivel) o por <b>subordinación</b> (una depende de otra)."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Coordinación",
+              "Subordinación"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Nexos",
+                "and, but, or, so",
+                "because, although, when, if, that, who…"
+              ],
+              [
+                "Relación",
+                "las dos son independientes",
+                "una depende de la principal"
+              ],
+              [
+                "Ejemplo",
+                "The room is small, <b>but</b> it's quiet.",
+                "<b>Although</b> the room is small, it's quiet."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Prueba: si puedes separar las dos partes con un punto y siguen teniendo sentido, es coordinación."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.1",
+              "label": "Coordinantes"
+            },
+            {
+              "idx": "3.2",
+              "label": "Subordinantes"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Separa las oraciones y el nexo",
         "items": [
@@ -915,6 +1207,63 @@
       "title": "Análisis integrado",
       "level": "C1",
       "rule": "Ahora todo junto. En frases reales aparecen varios complementos a la vez y el orden se altera (un CC al principio, una subordinada intercalada). <b class=\"hl\">Método:</b> (1) localiza el verbo principal; (2) busca su sujeto; (3) identifica CD/CI/atributo; (4) marca los CC; (5) señala nexos y subordinadas. Analiza las siguientes con calma.",
+      "lesson": [
+        {
+          "def": "En frases reales aparecen varios elementos juntos. Analízalas con un <b>método</b> fijo."
+        },
+        {
+          "list": [
+            "1. Localiza el <b>verbo</b> (o los verbos: cada uno es una cláusula).",
+            "2. Busca el <b>sujeto</b> de cada verbo.",
+            "3. Identifica <b>CD, CI o atributo</b>.",
+            "4. Marca los <b>circunstanciales</b>.",
+            "5. Señala los <b>nexos</b> y qué tipo de subordinada introducen."
+          ]
+        },
+        {
+          "model": {
+            "title": "Ejemplo",
+            "parts": [
+              {
+                "label": "Oración",
+                "text": "When the guests arrived, the receptionist, who was new, gave them the keys immediately."
+              },
+              {
+                "label": "Subordinada de tiempo",
+                "text": "When the guests arrived"
+              },
+              {
+                "label": "Sujeto principal",
+                "text": "the receptionist"
+              },
+              {
+                "label": "Relativa explicativa",
+                "text": "who was new"
+              },
+              {
+                "label": "Verbo + CI + CD",
+                "text": "gave · them · the keys"
+              },
+              {
+                "label": "CC de modo / tiempo",
+                "text": "immediately"
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "28.5",
+              "label": "Coordinación y subordinación"
+            },
+            {
+              "idx": "6.12",
+              "label": "Cláusulas de participio"
+            }
+          ]
+        }
+      ],
       "analysis": {
         "title": "Analiza la frase completa",
         "items": [

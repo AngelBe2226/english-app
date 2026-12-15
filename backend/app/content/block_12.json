@@ -15,6 +15,48 @@
       "title": "Trabajo y negocios",
       "level": "B1",
       "rule": "Idioms <b>#1–9</b>: el vocabulario idiomático del <b>día a día profesional</b> — reuniones, proyectos, negociaciones y trato de oficina (hit the ground running, touch base, on the same page…). Son expresiones que un nativo usa con total naturalidad; dominarlas te hace sonar <b>fluido y cercano</b> sin caer en lo demasiado coloquial.",
+      "lesson": [
+        {
+          "def": "Los <b>idioms</b> son expresiones cuyo significado no se deduce de sus palabras. En el trabajo se oyen a diario en reuniones y emails."
+        },
+        {
+          "scene": {
+            "title": "En la reunión del lunes",
+            "lines": [
+              {
+                "en": "Let's get the ball rolling. Is everyone on the same page about the summer campaign?",
+                "es": "Empecemos. ¿Estamos todos de acuerdo con la campaña de verano?"
+              },
+              {
+                "en": "Mostly. Can you give us a ballpark figure for the budget?",
+                "es": "Casi. ¿Nos das una cifra aproximada del presupuesto?"
+              },
+              {
+                "en": "Around 20k. And please keep me in the loop with the agencies.",
+                "es": "Unos 20.000. Y mantenme informado con las agencias."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Aprende los idioms en una <b>frase completa</b> y con su situación. Úsalos con moderación: uno o dos por conversación suenan naturales; diez suenan forzados."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "12.2",
+              "label": "Tiempo y urgencia"
+            },
+            {
+              "idx": "13.7",
+              "label": "Negocios y finanzas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The new advisor <b class=\"hl\">hit the ground running</b> on day one.",
@@ -362,6 +404,54 @@
       "title": "Tiempo y urgencia",
       "level": "B1",
       "rule": "Idioms <b>#10–17</b> para hablar de <b>plazos, prisa y oportunidad</b>: contrarreloj, justo a tiempo, aprovechar el momento (against the clock, in the nick of time, strike while the iron is hot). Muy útiles al negociar fechas o transmitir urgencia a un cliente sin sonar brusco.",
+      "lesson": [
+        {
+          "def": "Idioms para hablar de <b>plazos, prisa y oportunidades</b>. Muchos usan imágenes del reloj o del último momento."
+        },
+        {
+          "table": {
+            "head": [
+              "Grupo",
+              "Idioms"
+            ],
+            "rows": [
+              [
+                "Con prisa",
+                "against the clock · at the eleventh hour · on short notice · jump the gun"
+              ],
+              [
+                "Justo a tiempo",
+                "in the nick of time · with time to spare"
+              ],
+              [
+                "Aprovechar",
+                "strike while the iron is hot"
+              ],
+              [
+                "Sin plan fijo",
+                "play it by ear"
+              ],
+              [
+                "Mucho / poco frecuente",
+                "around the clock · once in a blue moon · for ages"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>in due course</i> = a su debido tiempo (formal, muy usado en emails): <i>You will receive confirmation <b>in due course</b>.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "12.1",
+              "label": "Trabajo y negocios"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We're working <b class=\"hl\">against the clock</b> to confirm.",
@@ -693,6 +783,53 @@
       "title": "Dificultades y problemas",
       "level": "B2",
       "rule": "Idioms <b>#18–25</b> para nombrar <b>retos, obstáculos y decisiones difíciles</b> (bite the bullet, hit a snag, between a rock and a hard place). Permiten reconocer un problema con elegancia y sin dramatismo — algo clave al gestionar una queja o una situación delicada.",
+      "lesson": [
+        {
+          "def": "Idioms para nombrar <b>problemas</b> y decisiones difíciles. Permiten reconocer un contratiempo sin dramatizar."
+        },
+        {
+          "table": {
+            "head": [
+              "Situación",
+              "Idioms"
+            ],
+            "rows": [
+              [
+                "Aparece un problema",
+                "hit a snag · a spanner in the works · open a can of worms"
+              ],
+              [
+                "Decisión difícil",
+                "bite the bullet · caught between a rock and a hard place"
+              ],
+              [
+                "En apuros",
+                "in hot water · on thin ice"
+              ],
+              [
+                "Sin decidir",
+                "up in the air · a grey area"
+              ],
+              [
+                "Mejorando",
+                "turn the corner · out of the woods · back on track"
+              ],
+              [
+                "Exagerar / empeorar",
+                "make a mountain out of a molehill · add fuel to the fire"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "12.4",
+              "label": "Éxito y fracaso"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We had to <b class=\"hl\">bite the bullet</b> and refund them.",
@@ -1030,6 +1167,58 @@
       "title": "Éxito y fracaso",
       "level": "B2",
       "rule": "Idioms <b>#26–33</b> para describir <b>logros y también decepciones</b> (hit the jackpot, go the extra mile, fall through, back to square one). Dan color al relatar cómo fue una venta o un proyecto: qué salió bien, qué se cayó y qué hubo que rehacer.",
+      "lesson": [
+        {
+          "def": "Idioms para contar <b>logros</b> y <b>decepciones</b>: cómo fue un evento, un proyecto o una venta."
+        },
+        {
+          "table": {
+            "head": [
+              "Éxito ✓",
+              "Fracaso ✗"
+            ],
+            "rows": [
+              [
+                "hit the jackpot",
+                "fall through"
+              ],
+              [
+                "go off without a hitch",
+                "back to square one"
+              ],
+              [
+                "knock it out of the park",
+                "fall flat"
+              ],
+              [
+                "pull it off",
+                "backfire"
+              ],
+              [
+                "on a roll",
+                "go south"
+              ],
+              [
+                "bear fruit / pay off",
+                "miss the boat"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>go the extra mile</i> (esforzarse más de lo exigido) es <b>la</b> frase de la hostelería de calidad."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "12.3",
+              "label": "Dificultades"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "With that suite, you've <b class=\"hl\">hit the jackpot</b>.",
@@ -1361,6 +1550,72 @@
       "title": "Dinero",
       "level": "B2",
       "rule": "Idioms <b>#34–41</b> centrados en <b>precio, coste y valor</b> (a good deal, break the bank, bang for your buck, worth its weight in gold). Son <b>oro para ventas</b>: transmiten valor y cierre de forma persuasiva y natural, sin sonar agresivo ni demasiado técnico.",
+      "lesson": [
+        {
+          "def": "Idioms de <b>dinero</b>: precio, coste y valor. Muy útiles en ventas para transmitir valor sin sonar agresivo."
+        },
+        {
+          "bars": {
+            "caption": "Del más barato al más caro",
+            "items": [
+              [
+                "dirt cheap",
+                10
+              ],
+              [
+                "a good deal",
+                35
+              ],
+              [
+                "worth every penny",
+                60
+              ],
+              [
+                "cost a fortune",
+                85
+              ],
+              [
+                "cost an arm and a leg / daylight robbery",
+                100
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Para el cliente (positivo)",
+              "Para evitar"
+            ],
+            "rows": [
+              [
+                "worth every penny",
+                "daylight robbery"
+              ],
+              [
+                "great bang for your buck",
+                "cost an arm and a leg"
+              ],
+              [
+                "won't break the bank",
+                "cut corners"
+              ],
+              [
+                "go a long way",
+                "money for nothing"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.2",
+              "label": "Presentar beneficios"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "This package won't <b class=\"hl\">break the bank</b>.",
@@ -1698,6 +1953,55 @@
       "title": "Comunicación y actitud",
       "level": "C1",
       "rule": "Idioms <b>#42–50</b> para describir <b>cómo alguien habla o se comporta</b> (get straight to the point, read between the lines, on the same wavelength, rub someone the wrong way). Ayudan a hablar de estilo, sintonía y trato — muy útiles al describir a un cliente o a un compañero.",
+      "lesson": [
+        {
+          "def": "Idioms sobre <b>cómo nos comunicamos</b>: ir al grano, dar rodeos, entenderse o chocar."
+        },
+        {
+          "table": {
+            "head": [
+              "Directo",
+              "Indirecto",
+              "Relación"
+            ],
+            "rows": [
+              [
+                "get straight to the point",
+                "beat around the bush",
+                "on the same wavelength"
+              ],
+              [
+                "speak your mind",
+                "drop a hint",
+                "see eye to eye"
+              ],
+              [
+                "in a nutshell",
+                "read between the lines",
+                "rub someone the wrong way"
+              ],
+              [
+                "clear the air",
+                "put your foot in your mouth",
+                "step on someone's toes"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>break the ice</i> = romper el hielo; <i>keep someone posted</i> = tener a alguien al tanto (ideal para cerrar un email)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.4",
+              "label": "Acuerdo y desacuerdo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Don't <b class=\"hl\">beat around the bush</b> — quote the price.",
@@ -2033,6 +2337,40 @@
       "title": "Emociones y estados de ánimo",
       "level": "B1",
       "rule": "Modismos frecuentes para describir cómo se siente alguien. Aparecen mucho en el trato con huéspedes y compañeros, donde nombrar el estado de ánimo con naturalidad ayuda a conectar. Recuerda que un idiom no se traduce literalmente: '<b>over the moon</b>' no habla de la luna, sino de estar felicísimo. Apréndelos como bloque, con un ejemplo, y fíjate en la preposición que los acompaña.",
+      "lesson": [
+        {
+          "def": "Idioms para describir <b>estados de ánimo</b>. Útiles para leer cómo se siente un huésped o un compañero."
+        },
+        {
+          "table": {
+            "head": [
+              "Contento",
+              "Triste o harto",
+              "Nervioso o enfadado",
+              "Tranquilo"
+            ],
+            "rows": [
+              [
+                "over the moon",
+                "down in the dumps",
+                "on edge",
+                "cool as a cucumber"
+              ],
+              [
+                "on cloud nine",
+                "fed up with",
+                "lose your cool / blow a fuse",
+                "keep your chin up (ánimo)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>take it to heart</i> = tomárselo a pecho. <i>Don't take it to heart</i> es una forma amable de consolar."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "The couple were <b class=\"hl\">over the moon</b> with the upgrade.",
@@ -2289,6 +2627,49 @@
       "title": "Relaciones y trabajo en equipo",
       "level": "B2",
       "rule": "Modismos sobre cómo colaboran (o chocan) las personas. Son muy útiles en un entorno de hostelería, donde el trabajo en equipo lo es todo. Muchos usan imágenes físicas ('<b>see eye to eye</b>', '<b>pull your weight</b>') que hay que memorizar como conjunto. Presta atención a si el idiom describe cooperación (positivo) o fricción (negativo).",
+      "lesson": [
+        {
+          "def": "Idioms del <b>trabajo en equipo</b>: colaborar, apoyarse o echarse la culpa."
+        },
+        {
+          "table": {
+            "head": [
+              "Colaborar ✓",
+              "Chocar ✗"
+            ],
+            "rows": [
+              [
+                "pull together · work hand in hand",
+                "point fingers"
+              ],
+              [
+                "have someone's back",
+                "throw someone under the bus"
+              ],
+              [
+                "put our heads together",
+                "not pull your weight"
+              ],
+              [
+                "on board · lead by example",
+                "—"
+              ],
+              [
+                "bury the hatchet (hacer las paces)",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "12.1",
+              "label": "Trabajo y negocios"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The whole team <b class=\"hl\">pulls together</b> in high season.",
@@ -2545,6 +2926,50 @@
       "title": "Decisiones y opiniones",
       "level": "B2",
       "rule": "Modismos para expresar juicios, dudas y decisiones, habituales al aconsejar a un cliente o debatir en el equipo. Muchos giran en torno a 'sentarse sobre la valla' (<b>sit on the fence</b>) o 'jugar sobre seguro' (<b>play it safe</b>). Fíjate en el matiz: algunos indican firmeza (put your foot down), otros indecisión (in two minds).",
+      "lesson": [
+        {
+          "def": "Idioms para <b>decidir</b> y <b>opinar</b>: dudar, pensarlo, mantenerse firme."
+        },
+        {
+          "table": {
+            "head": [
+              "Dudar",
+              "Decidir",
+              "Mantenerse"
+            ],
+            "rows": [
+              [
+                "sit on the fence",
+                "a no-brainer (decisión obvia)",
+                "put your foot down"
+              ],
+              [
+                "in two minds",
+                "weigh the pros and cons",
+                "stand your ground"
+              ],
+              [
+                "sleep on it",
+                "a judgment call",
+                "play it safe"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>Don't jump to conclusions</i> = no saques conclusiones precipitadas."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.6",
+              "label": "Opinar y argumentar"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Don't <b class=\"hl\">sit on the fence</b> — pick a supplier.",
@@ -2801,6 +3226,58 @@
       "title": "Comida, cuerpo y vida cotidiana",
       "level": "B1",
       "rule": "Un gran grupo de idioms nace de la comida y del cuerpo, y son de los más frecuentes en conversación informal. '<b>A piece of cake</b>' no es un postre, sino algo facilísimo; '<b>give a hand</b>' es ayudar. Como siempre, memorízalos con un ejemplo y no traduzcas palabra por palabra. Son perfectos para sonar natural con huéspedes y compañeros.",
+      "lesson": [
+        {
+          "def": "Muchos idioms vienen de la <b>comida</b> y el <b>cuerpo</b>. Son de los más frecuentes en conversación informal."
+        },
+        {
+          "table": {
+            "head": [
+              "Idiom",
+              "Imagen",
+              "Significa"
+            ],
+            "rows": [
+              [
+                "a piece of cake",
+                "un trozo de tarta",
+                "muy fácil"
+              ],
+              [
+                "the icing on the cake",
+                "el glaseado",
+                "la guinda del pastel"
+              ],
+              [
+                "have a lot on your plate",
+                "el plato lleno",
+                "tener mucho trabajo"
+              ],
+              [
+                "a hard pill to swallow",
+                "una pastilla difícil de tragar",
+                "algo difícil de aceptar"
+              ],
+              [
+                "up to your ears",
+                "hasta las orejas",
+                "hasta arriba"
+              ],
+              [
+                "the tip of the iceberg",
+                "la punta del iceberg",
+                "solo una parte del problema"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Algunos coinciden con el español (la punta del iceberg); otros no (<i>a piece of cake</i> ≈ «pan comido»)."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "Can you <b class=\"hl\">give me a hand</b> with the tables?",

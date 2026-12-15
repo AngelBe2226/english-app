@@ -19,6 +19,101 @@
       "title": "Partitivos e incontables",
       "level": "B2",
       "rule": "Los <b>incontables</b> (advice, information, bread, money, furniture) no llevan <b>a/an</b> ni plural. Para contar una porción se usa un <b class=\"hl\">partitivo</b>: <b class=\"hl\">a piece of</b> advice/information/furniture, <b class=\"hl\">a slice of</b> bread/cake, <b class=\"hl\">a bit of</b> luck, <b class=\"hl\">a loaf of</b> bread, <b class=\"hl\">a bar of</b> chocolate, <b class=\"hl\">a drop of</b> water. Para cantidades grandes formales: <b class=\"hl\">a great deal of</b> money/time. Error típico del hispanohablante: 'an advice', 'informations', 'a furniture'.",
+      "lesson": [
+        {
+          "def": "Los <b>incontables</b> no llevan <i>a/an</i> ni plural. Para contarlos se usa un <b>partitivo</b>: «un trozo de», «una porción de»."
+        },
+        {
+          "table": {
+            "head": [
+              "Partitivo",
+              "Con…"
+            ],
+            "rows": [
+              [
+                "a piece of",
+                "advice, information, news, furniture, luggage, cake"
+              ],
+              [
+                "a slice of",
+                "bread, cake, pizza, ham"
+              ],
+              [
+                "a cup / glass / bottle of",
+                "coffee, water, wine"
+              ],
+              [
+                "a loaf of",
+                "bread"
+              ],
+              [
+                "a bar of",
+                "chocolate, soap"
+              ],
+              [
+                "an item of",
+                "clothing, news, luggage (formal)"
+              ],
+              [
+                "a bit of",
+                "help, luck, time (informal)"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Incontables con plural en español",
+            "head": [
+              "Inglés (incontable)",
+              "Español"
+            ],
+            "rows": [
+              [
+                "advice",
+                "consejos"
+              ],
+              [
+                "information",
+                "informaciones, datos"
+              ],
+              [
+                "furniture",
+                "muebles"
+              ],
+              [
+                "luggage / baggage",
+                "maletas, equipaje"
+              ],
+              [
+                "news",
+                "noticias"
+              ],
+              [
+                "equipment",
+                "equipos"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Algunos cambian de sentido si se cuentan: <i>a coffee</i> (una taza), <i>a paper</i> (un periódico), <i>a glass</i> (un vaso) vs <i>glass</i> (el material)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.7",
+              "label": "-s, plurales e incontables"
+            },
+            {
+              "idx": "1.11",
+              "label": "much / many"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Let me give you <b class=\"hl\">a piece of advice</b>. (no 'an advice')",
@@ -206,6 +301,62 @@
       "title": "Patrones verbales avanzados",
       "level": "B2–C1",
       "rule": "Dos patrones muy productivos. <b>it + adjetivo + to-infinitivo</b>: el sujeto vacío 'it' evita empezar con un infinitivo largo — <b class=\"hl\">It's easy to book online.</b> (no 'To book online is easy' en habla normal). Con persona: <b class=\"hl\">It was kind of you to help.</b>. <b>verbo + objeto + to-infinitivo</b>: want, expect, ask, tell, advise, allow, encourage, persuade, would like — <b class=\"hl\">I want you to confirm.</b>, <b class=\"hl\">We advised them to book early.</b>. (Recuerda: make/let/see/hear van sin 'to' — bloque 11.8.)",
+      "lesson": [
+        {
+          "def": "Dos patrones muy productivos en inglés formal: <b>it + adjetivo + to</b> y <b>sujeto + verbo + objeto + adjetivo/infinitivo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Patrón",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "it + be + adj. + to-inf.",
+                "<b>It's easy to</b> book online."
+              ],
+              [
+                "it + be + adj. + for sb + to-inf.",
+                "<b>It's important for</b> guests <b>to</b> feel welcome."
+              ],
+              [
+                "it + be + adj. + that…",
+                "<b>It's essential that</b> we confirm today."
+              ],
+              [
+                "find / make + it + adj. + to-inf.",
+                "I <b>find it hard to</b> say no."
+              ],
+              [
+                "verbo + obj. + adj.",
+                "The news <b>made her happy</b>."
+              ],
+              [
+                "be + adj. + to-inf.",
+                "We're <b>happy to</b> help."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No empieces con un infinitivo largo: <i>To book online is easy</i> es correcto pero suena pesado; lo natural es <i><b>It's</b> easy to book online</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.16",
+              "label": "it y there"
+            },
+            {
+              "idx": "11.5",
+              "label": "Gerundio vs infinitivo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">It's important to</b> confirm in writing.",
@@ -383,6 +534,64 @@
       "title": "Pasado irreal: would rather, had better, it's time",
       "level": "B2–C1",
       "rule": "Tres estructuras muy útiles. <b class=\"hl\">would rather</b> + infinitivo sin 'to' = preferencia propia (I'd rather stay); + <b>sujeto + pasado</b> = preferencia sobre otro (I'd rather you <b>stayed</b>). <b class=\"hl\">had better</b> ('d better) + infinitivo sin 'to' = consejo o advertencia fuerte (You'd better book now, o te quedas sin sitio). <b class=\"hl\">it's (high) time</b> + <b>sujeto + pasado</b> = ya va siendo hora (It's time we <b>left</b>). En estas dos últimas el 'pasado' es <b>irreal</b>: se refiere al presente/futuro.",
+      "lesson": [
+        {
+          "def": "<b>would rather</b>, <b>had better</b> e <b>it's time</b>: tres estructuras con «pasado» que no es pasado."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "would rather + inf. (sin to)",
+                "preferir (uno mismo)",
+                "I'<b>d rather stay</b> in."
+              ],
+              [
+                "would rather + sujeto + pasado",
+                "preferir que otro…",
+                "I'<b>d rather you didn't</b> smoke."
+              ],
+              [
+                "had better + inf. (sin to)",
+                "más vale que (aviso)",
+                "You'<b>d better hurry</b>."
+              ],
+              [
+                "it's (high) time + sujeto + pasado",
+                "ya es hora de que",
+                "<b>It's time we left</b>."
+              ],
+              [
+                "it's time + to-inf.",
+                "ya es hora de (general)",
+                "<b>It's time to</b> go."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>had better</i> es presente/futuro aunque lleve <i>had</i>. Negativa: <i>You'd better <b>not</b> be late</i> (✗ <i>hadn't better</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.10",
+              "label": "wish / if only"
+            },
+            {
+              "idx": "10.8",
+              "label": "Obligación y consejo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I'<b class=\"hl\">d rather stay</b> in tonight. (preferencia propia)",
@@ -550,6 +759,66 @@
       "title": "El subjuntivo (mandative & fixed)",
       "level": "C1",
       "rule": "Tras verbos y adjetivos de <b>petición, recomendación o necesidad</b>, el inglés formal usa el <b>subjuntivo</b>: <b>that + sujeto + infinitivo base</b> (sin -s, sin to), igual para todas las personas. Verbos: <b class=\"hl\">suggest, recommend, insist, demand, request, propose, require</b>. Adjetivos: <b class=\"hl\">it's essential/important/vital/crucial that…</b>. Ej.: <b class=\"hl\">We recommend that she arrive early.</b> (no 'arrives'). En negativo, solo 'not' + base (that he <b>not be</b> late). En registro informal se usa 'should' en su lugar.",
+      "lesson": [
+        {
+          "def": "El <b>subjuntivo</b> inglés aparece tras verbos y adjetivos de petición o necesidad: <b>that + sujeto + forma base</b>, igual para todas las personas."
+        },
+        {
+          "formula": [
+            "recommend / insist / suggest…",
+            "+",
+            "that",
+            "+",
+            "sujeto",
+            "+",
+            "verbo base"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Tras…",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "verbos: suggest, recommend, insist, request, demand",
+                "We recommend that every guest <b>arrive</b> early."
+              ],
+              [
+                "adjetivos: essential, vital, important, necessary",
+                "It's essential that he <b>be</b> informed."
+              ],
+              [
+                "negativa",
+                "They requested that the room <b>not be</b> cleaned."
+              ],
+              [
+                "fórmulas fijas",
+                "<b>God save</b> the King. · <b>Be that as it may</b>, … · <b>So be it</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "En inglés británico informal se prefiere <i>should</i>: <i>We recommend that every guest <b>should arrive</b> early.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.8",
+              "label": "Verbos introductores"
+            },
+            {
+              "idx": "23.6",
+              "label": "Registro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We recommend that every guest <b class=\"hl\">be</b> greeted by name.",
@@ -722,6 +991,58 @@
       "title": "Nominalización (estilo formal)",
       "level": "C1–C2",
       "rule": "La <b>nominalización</b> convierte verbos y adjetivos en <b>sustantivos</b> para condensar y elevar el registro, típico del inglés académico y de informes. 'They decided to close' → '<b class=\"hl\">Their decision to close</b>…'; 'The prices rose sharply' → '<b class=\"hl\">The sharp rise in prices</b>…'; 'We failed' → '<b class=\"hl\">our failure</b>'. Permite empaquetar información y enlazar ideas, pero en exceso suena impersonal: úsala con criterio.",
+      "lesson": [
+        {
+          "def": "La <b>nominalización</b> convierte verbos y adjetivos en sustantivos. Condensa la información y eleva el registro."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbal (neutro)",
+              "Nominal (formal)"
+            ],
+            "rows": [
+              [
+                "They <b>decided</b> to close the spa.",
+                "The <b>decision</b> to close the spa…"
+              ],
+              [
+                "Prices <b>rose</b> sharply.",
+                "There was a sharp <b>rise</b> in prices."
+              ],
+              [
+                "Guests were <b>satisfied</b>.",
+                "Guest <b>satisfaction</b> was high."
+              ],
+              [
+                "We <b>analysed</b> the data and found…",
+                "<b>Analysis</b> of the data revealed…"
+              ],
+              [
+                "Because it's <b>available</b>, …",
+                "Given its <b>availability</b>, …"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No abuses: demasiados sustantivos hacen el texto difícil. Úsala en informes y emails formales, no al hablar con un cliente."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.6",
+              "label": "Formación de palabras"
+            },
+            {
+              "idx": "23.6",
+              "label": "Registro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "'They decided to expand' → <b class=\"hl\">Their decision to expand</b> paid off.",
@@ -914,6 +1235,69 @@
       "title": "Registro: formal vs. informal",
       "level": "B2–C1",
       "rule": "El <b>registro</b> es adecuar el lenguaje a la situación. El formal prefiere: verbos <b>latinos</b> sobre phrasal verbs (<b class=\"hl\">obtain</b> vs get, <b class=\"hl\">postpone</b> vs put off, <b class=\"hl\">investigate</b> vs look into), sin contracciones (<b class=\"hl\">do not</b> vs don't), vocabulario preciso (<b class=\"hl\">require</b> vs need, <b class=\"hl\">purchase</b> vs buy, <b class=\"hl\">assist</b> vs help) y fórmulas corteses. El informal usa phrasal verbs, contracciones y vocabulario cotidiano. Un email a un cliente = formal; un mensaje a un compañero = informal.",
+      "lesson": [
+        {
+          "def": "El <b>registro</b> es adaptar el lenguaje a la situación: no es lo mismo un email a dirección que un mensaje a un compañero."
+        },
+        {
+          "table": {
+            "head": [
+              "Rasgo",
+              "Informal",
+              "Formal"
+            ],
+            "rows": [
+              [
+                "Verbos",
+                "get, put off, look into, find out",
+                "obtain, postpone, investigate, discover"
+              ],
+              [
+                "Contracciones",
+                "I'm, we'll, don't",
+                "I am, we will, do not"
+              ],
+              [
+                "Conectores",
+                "but, so, also",
+                "however, therefore, furthermore"
+              ],
+              [
+                "Peticiones",
+                "Can you send…?",
+                "I would be grateful if you could send…"
+              ],
+              [
+                "Voz",
+                "We made a mistake.",
+                "A mistake was made."
+              ],
+              [
+                "Saludo / despedida",
+                "Hi Tom, / Cheers,",
+                "Dear Mr. Lee, / Yours sincerely,"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "El error típico no es ser informal, sino <b>mezclar</b>: <i>Dear Sir, I wanna know…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "23.5",
+              "label": "Nominalización"
+            },
+            {
+              "idx": "22.8",
+              "label": "Hedging"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Formal: We <b class=\"hl\">require</b> a deposit. · Informal: We <b class=\"hl\">need</b> a deposit.",
@@ -1107,6 +1491,70 @@
       "title": "Connotación y matiz",
       "level": "C1–C2",
       "rule": "Palabras con el mismo <b>significado literal</b> (denotación) pueden tener <b>carga emocional</b> distinta (connotación): positiva, neutra o negativa. 'Slim' (positivo) / 'thin' (neutro) / 'skinny' (negativo) describen lo mismo. Elegir bien evita ofender y afina el mensaje: llamar a un cliente <b class=\"hl\">assertive</b> (positivo) no es lo mismo que <b class=\"hl\">bossy</b> (negativo). En ventas y atención al cliente, la connotación lo es todo.",
+      "lesson": [
+        {
+          "def": "Palabras con el mismo significado pueden tener carga emocional distinta: <b>connotación</b> positiva, neutra o negativa."
+        },
+        {
+          "table": {
+            "head": [
+              "Positiva",
+              "Neutra",
+              "Negativa"
+            ],
+            "rows": [
+              [
+                "slim",
+                "thin",
+                "skinny"
+              ],
+              [
+                "economical",
+                "cheap",
+                "stingy"
+              ],
+              [
+                "cosy",
+                "small",
+                "cramped"
+              ],
+              [
+                "confident",
+                "self-assured",
+                "arrogant"
+              ],
+              [
+                "curious",
+                "inquisitive",
+                "nosy"
+              ],
+              [
+                "vintage",
+                "old",
+                "outdated"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "En ventas elige siempre la columna positiva: un piso <i>cosy</i> se vende, uno <i>cramped</i> no."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "27.3",
+              "label": "Lectura: anuncio inmobiliario"
+            },
+            {
+              "idx": "23.6",
+              "label": "Registro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">slim</b> (+) / thin (=) / <b class=\"hl\">skinny</b> (−) — delgado",
