@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api } from "../api";
+import { MENU_GROUPS, NON_GRAMMAR } from "../data/route";
 
 function Chevron() {
   return (
@@ -82,6 +83,8 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
       expanded !== "verbs" &&
       expanded !== "sync" &&
       expanded !== "route" &&
+      expanded !== "shadowing" &&
+      expanded !== "literature" &&
       !secCache[expanded]
     ) {
       api
@@ -143,6 +146,61 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
     else onGoToSection(r.block, r.idx);
     setQuery("");
   }
+
+
+  // Un capítulo del menú: fila con su número + epígrafes desplegables.
+  const chapter = (b) => {
+              const open = expanded === b.block;
+              const sections = secCache[b.block];
+              return (
+                <div className={"nav-chapter" + (open ? " open" : "")} key={b.block}>
+                  <div className={"nav-row" + (b.block === current ? " current" : "")}>
+                    <button className="nav-item" onClick={() => onSelectBlock(b.block)}>
+                      <span className="nav-num">{b.block}</span>
+                      <span className="nav-title">{b.title}</span>
+                    </button>
+                    <button
+                      className="nav-chevron"
+                      aria-expanded={open}
+                      aria-label={open ? "Contraer capítulo" : "Expandir capítulo"}
+                      onClick={() => toggle(b.block)}
+                    >
+                      <Chevron />
+                    </button>
+                  </div>
+
+                  {open && (
+                    <div className="nav-sections">
+                      {sections ? (
+                        sections.map((s) => (
+                          <button
+                            key={s.idx}
+                            className="nav-sub"
+                            onClick={() => onGoToSection(b.block, s.idx)}
+                          >
+                            <span className="sub-idx">{s.idx}</span>
+                            <span className="sub-title">{s.title}</span>
+                          </button>
+                        ))
+                      ) : (
+                        <div className="nav-sub muted">Cargando…</div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              );
+            };
+  const byNum = Object.fromEntries((index || []).map((b) => [b.block, b]));
+  const blocksOf = (g) => MENU_GROUPS[g].map((n) => byNum[n]).filter(Boolean);
+  const grammar = (index || []).filter((b) => !NON_GRAMMAR.has(b.block));
+  const pin = (view, label, d) => (
+    <button className={"nav-pin" + (current === view ? " current" : "")} onClick={() => onSelectBlock(view)}>
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+        <path d={d} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+      {label}
+    </button>
+  );
 
   const searching = q.length > 0;
   const nq = norm(q);
@@ -315,6 +373,28 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
             </svg>
             Repaso diario
           </button>
+          <nav className="toc">{blocksOf("practice").map(chapter)}</nav>
+          </div>
+
+
+          <span className="nav-group-label nav-group-label--toc">Temario</span>
+          <nav className="toc">{grammar.map(chapter)}</nav>
+
+          <div className="nav-group">
+            <span className="nav-group-label">Inglés profesional</span>
+            <nav className="toc">{blocksOf("pro").map(chapter)}</nav>
+          </div>
+
+          <div className="nav-group">
+            <span className="nav-group-label">Pronunciación y escucha</span>
+            <nav className="toc">{blocksOf("sound").map(chapter)}</nav>
+            {pin("shadowing", "Shadowing", "M3 12h2l2-6 4 12 3-9 2 3h5")}
+          </div>
+
+          <div className="nav-group">
+            <span className="nav-group-label">Lectura y literatura</span>
+            <nav className="toc">{blocksOf("reading").map(chapter)}</nav>
+            {pin("literature", "Literatura anglosajona", "M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z M12 6v13.5")}
           </div>
 
           <div className="nav-group">
@@ -335,52 +415,8 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
             </svg>
             Verbos y conjugación
           </button>
+          <nav className="toc">{blocksOf("annex").map(chapter)}</nav>
           </div>
-
-          <span className="nav-group-label nav-group-label--toc">Temario</span>
-          <nav className="toc">
-            {index.map((b) => {
-              const open = expanded === b.block;
-              const sections = secCache[b.block];
-              return (
-                <div className={"nav-chapter" + (open ? " open" : "")} key={b.block}>
-                  <div className={"nav-row" + (b.block === current ? " current" : "")}>
-                    <button className="nav-item" onClick={() => onSelectBlock(b.block)}>
-                      <span className="nav-num">{b.block}</span>
-                      <span className="nav-title">{b.title}</span>
-                    </button>
-                    <button
-                      className="nav-chevron"
-                      aria-expanded={open}
-                      aria-label={open ? "Contraer capítulo" : "Expandir capítulo"}
-                      onClick={() => toggle(b.block)}
-                    >
-                      <Chevron />
-                    </button>
-                  </div>
-
-                  {open && (
-                    <div className="nav-sections">
-                      {sections ? (
-                        sections.map((s) => (
-                          <button
-                            key={s.idx}
-                            className="nav-sub"
-                            onClick={() => onGoToSection(b.block, s.idx)}
-                          >
-                            <span className="sub-idx">{s.idx}</span>
-                            <span className="sub-title">{s.title}</span>
-                          </button>
-                        ))
-                      ) : (
-                        <div className="nav-sub muted">Cargando…</div>
-                      )}
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </nav>
         </>
       )}
     </>

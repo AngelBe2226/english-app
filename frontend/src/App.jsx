@@ -31,9 +31,11 @@ const PANEL_TITLES = {
   route: "Recorrido",
 };
 
+// Los capítulos muestran un epígrafe cada vez: se pide a la página del
+// bloque que abra ese epígrafe (si aún no ha cargado, lo recoge al montar).
 function scrollToSection(idx) {
-  const el = document.getElementById("sec-" + idx.replace(/\./g, "-"));
-  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  window.__openSection = idx;
+  window.dispatchEvent(new CustomEvent("open-section", { detail: idx }));
 }
 
 // Iconos de la barra de pestañas (trazo, heredan color).

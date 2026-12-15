@@ -98,3 +98,13 @@ export const REFERENCE = [
 const TINT_BY_BLOCK = {};
 for (const st of [...STAGES, BRANCH]) for (const s of st.stops) TINT_BY_BLOCK[s.block] = st.tint;
 export const tintOf = (block) => TINT_BY_BLOCK[block] || "sky";
+
+// Apartados del menú: los bloques que no son temario de gramática.
+export const MENU_GROUPS = {
+  practice: ["15"],
+  pro: ["18", "20", "19", "21", "25", "26"],
+  sound: ["14"],
+  reading: ["27"],
+  annex: ["17"],
+};
+export const NON_GRAMMAR = new Set(Object.values(MENU_GROUPS).flat());

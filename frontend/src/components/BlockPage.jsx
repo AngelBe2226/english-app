@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import RichText from "./RichText";
 import SectionCard from "./SectionCard";
 import { useProgress } from "../progress";
@@ -95,11 +95,143 @@ export default function BlockPage({ block, onReset }) {
         </div>
       )}
 
-      <div className="sections">
-        {block.sections.map((s) => (
-          <SectionCard key={s.idx} section={s} />
-        ))}
-      </div>
+      <SectionPager block={block} getVal={getVal} />
     </article>
+  );
+}
+
+// ---------- Epígrafes paginados: uno cada vez, con su índice arriba ----------
+
+const lastKey = (b) => "sec:last:" + b;
+function readLast(b) {
+  try {
+    return localStorage.getItem(lastKey(b));
+  } catch {
+    return null;
+  }
+}
+function writeLast(b, idx) {
+  try {
+    localStorage.setItem(lastKey(b), idx);
+  } catch {
+    /* sin almacenamiento: no pasa nada */
+  }
+}
+
+// Un epígrafe está hecho cuando todas sus preguntas tienen respuesta.
+function sectionState(s, getVal) {
+  const qs = s.quiz || [];
+  if (!qs.length) return "read";
+  const n = qs.filter((q) => getVal(q.id) !== null).length;
+  return n === 0 ? "todo" : n === qs.length ? "done" : "started";
+}
+
+function SectionPager({ block, getVal }) {
+  const secs = block.sections;
+  const blockNum = parseInt(block.block, 10);
+  const belongs = (idx) => idx && parseInt(idx, 10) === blockNum && secs.some((s) => s.idx === idx);
+
+  const [active, setActive] = useState(() => {
+    const req = window.__openSection;
+    if (belongs(req)) {
+      window.__openSection = null;
+      return req;
+    }
+    const last = readLast(block.block);
+    return belongs(last) ? last : secs[0]?.idx;
+  });
+  const topRef = useRef(null);
+  const wantScroll = useRef(false);
+
+  // Petición desde el menú o el buscador: abrir ese epígrafe.
+  useEffect(() => {
+    const onOpen = (e) => {
+      if (!belongs(e.detail)) return;
+      window.__openSection = null;
+      wantScroll.current = true;
+      setActive(e.detail);
+    };
+    window.addEventListener("open-section", onOpen);
+    return () => window.removeEventListener("open-section", onOpen);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [block.block]);
+
+  useEffect(() => {
+    if (active) writeLast(block.block, active);
+    if (wantScroll.current) {
+      wantScroll.current = false;
+      topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [active, block.block]);
+
+  // Al pulsar en el índice el foco va al principio del epígrafe.
+  const chipsRef = useRef(null);
+  useEffect(() => {
+    const el = chipsRef.current?.querySelector(".sec-chip.active");
+    el?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  }, [active]);
+
+  const i = Math.max(0, secs.findIndex((s) => s.idx === active));
+  const cur = secs[i];
+  const prev = secs[i - 1];
+  const next = secs[i + 1];
+  const go = (idx) => {
+    wantScroll.current = true;
+    setActive(idx);
+  };
+
+  return (
+    <div className="sec-pager" ref={topRef}>
+      <nav className="sec-index" aria-label="Epígrafes del capítulo">
+        <span className="sec-index-label">
+          Epígrafe {i + 1} de {secs.length}
+        </span>
+        <div className="sec-chips" ref={chipsRef}>
+          {secs.map((s) => {
+            const st = sectionState(s, getVal);
+            return (
+              <button
+                key={s.idx}
+                className={"sec-chip is-" + st + (s.idx === cur.idx ? " active" : "")}
+                aria-current={s.idx === cur.idx ? "page" : undefined}
+                onClick={() => go(s.idx)}
+                title={s.title}
+              >
+                <span className="sec-chip-idx">{s.idx}</span>
+                <span className="sec-chip-title">{s.title}</span>
+                {st === "done" && <span className="sec-chip-ok" aria-label="hecho">✓</span>}
+              </button>
+            );
+          })}
+        </div>
+      </nav>
+
+      <div className="sections">
+        <SectionCard key={cur.idx} section={cur} />
+      </div>
+
+      <nav className="sec-nav" aria-label="Pasar de epígrafe">
+        {prev ? (
+          <button className="sec-nav-btn prev" onClick={() => go(prev.idx)}>
+            <span className="sec-nav-dir">← Anterior</span>
+            <span className="sec-nav-title">
+              {prev.idx} · {prev.title}
+            </span>
+          </button>
+        ) : (
+          <span />
+        )}
+        {next ? (
+          <button className="sec-nav-btn next" onClick={() => go(next.idx)}>
+            <span className="sec-nav-dir">Siguiente →</span>
+            <span className="sec-nav-title">
+              {next.idx} · {next.title}
+            </span>
+          </button>
+        ) : (
+          <span className="sec-nav-end">Fin del capítulo</span>
+        )}
+      </nav>
+    </div>
   );
 }

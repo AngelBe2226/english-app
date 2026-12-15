@@ -71,13 +71,13 @@ export function stopAll() {
   stopSpeaking();
 }
 
-function speakAsync(text) {
+function speakAsync(text, rate) {
   return new Promise((resolve) => {
-    if (!speechSupported() || !speak(text, { onend: resolve })) resolve();
+    if (!speechSupported() || !speak(text, { onend: resolve, rate })) resolve();
   });
 }
 
-async function playClip(text, my) {
+async function playClip(text, my, rate = 1) {
   const res = await fetch(`${AUDIO_BASE}/${audioPath(text)}`, { mode: "cors" });
   if (!res.ok) throw new Error("no-audio");
   const blob = await res.blob();
@@ -86,6 +86,8 @@ async function playClip(text, my) {
   if (blobUrl) URL.revokeObjectURL(blobUrl);
   blobUrl = URL.createObjectURL(blob);
   a.src = blobUrl;
+  a.playbackRate = rate;
+  a.preservesPitch = true;
   await new Promise((resolve, reject) => {
     a.onended = resolve;
     a.onerror = () => reject(new Error("decode"));
@@ -96,7 +98,8 @@ async function playClip(text, my) {
 
 // Reproduce un texto o una lista de textos seguidos (p. ej. un diálogo).
 // Devuelve una promesa que se resuelve al terminar (o al ser interrumpida).
-export async function playTexts(input) {
+// `rate` (0.5–1.25) ralentiza o acelera sin cambiar el tono (shadowing).
+export async function playTexts(input, { rate = 1 } = {}) {
   stopAll();
   const my = token;
   const list = (Array.isArray(input) ? input : [input]).map(normText).filter(Boolean);
@@ -104,13 +107,13 @@ export async function playTexts(input) {
     if (my !== token) return;
     if (AUDIO_BASE) {
       try {
-        await playClip(text, my);
+        await playClip(text, my, rate);
         continue;
       } catch {
         // Sin audio para este texto (o sin conexión y sin caché): voz del sistema.
       }
     }
     if (my !== token) return;
-    await speakAsync(text);
+    await speakAsync(text, rate);
   }
 }

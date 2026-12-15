@@ -30,6 +30,30 @@ function Note({ note, hlId }) {
   );
 }
 
+// Apuntes: la explicación a fondo del epígrafe (subtítulos, párrafos y listas),
+// en papel de cuaderno. `lesson` = [{h}|{p}|{list:[...]}], todo HTML propio.
+function Lesson({ lesson, hlId }) {
+  return (
+    <div className="lesson">
+      <span className="lesson-tag">apuntes</span>
+      <HighlightButton id={hlId} label="apuntes destacados" />
+      {lesson.map((it, i) =>
+        it.h ? (
+          <h4 key={i} className="lesson-h">{it.h}</h4>
+        ) : it.list ? (
+          <ul key={i} className="lesson-list">
+            {it.list.map((li, j) => (
+              <RichText as="li" key={j} html={li} />
+            ))}
+          </ul>
+        ) : (
+          <RichText as="p" key={i} className="lesson-p" html={it.p} />
+        )
+      )}
+    </div>
+  );
+}
+
 // A subtopic card: heading + level badge, the rule (in a highlighted box),
 // optional reasoning, examples, reference tables, exception/emphasis notes,
 // quizzes and the produce box. Rule, notes and examples each carry a
@@ -66,6 +90,8 @@ export default function SectionCard({ section }) {
           <RichText as="div" className="rule" html={section.rule} />
         </div>
       )}
+
+      {section.lesson?.length > 0 && <Lesson lesson={section.lesson} hlId={`hl:${section.idx}-lesson`} />}
 
       {section.reasoning && (
         <div className="note note-why">

@@ -42,7 +42,7 @@ if (synth && typeof synth.addEventListener === "function") {
 
 // Lee un texto en inglés. Si ya se está leyendo, corta lo anterior.
 // onend/onerror notifican el fin para que el botón recupere su estado.
-export function speak(text, { onend } = {}) {
+export function speak(text, { onend, rate = 1 } = {}) {
   if (!speechSupported()) return false;
   const clean = typeof text === "string" ? text : "";
   if (!clean) return false;
@@ -51,7 +51,7 @@ export function speak(text, { onend } = {}) {
   u.lang = "en-US";
   const v = pickEnglishVoice();
   if (v) u.voice = v;
-  u.rate = 0.95;
+  u.rate = 0.95 * rate;
   if (onend) {
     u.onend = onend;
     u.onerror = onend;
