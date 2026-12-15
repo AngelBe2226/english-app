@@ -23,6 +23,57 @@
       "title": "Condicional 0 (verdades generales)",
       "level": "A2",
       "rule": "<b>Estructura:</b> If + presente simple, presente simple. Expresa <b>certezas</b>, no hipótesis: verdades científicas, hechos generales y rutinas automáticas, donde 'if' equivale a 'siempre que / cuando' (If you heat ice, it melts). Como el resultado es seguro, ambas partes van en presente y <b>if</b> puede cambiarse por <b>when</b> sin alterar el sentido.",
+      "lesson": [
+        {
+          "def": "El <b>condicional 0</b> expresa verdades generales y rutinas: si pasa A, <b>siempre</b> pasa B."
+        },
+        {
+          "formula": [
+            "If",
+            "+",
+            "presente",
+            ",",
+            "presente"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Hechos y ciencia",
+              "ex": [
+                "If you heat ice, it melts."
+              ]
+            },
+            {
+              "title": "Normas y rutinas",
+              "ex": [
+                "If guests check out late, we charge a fee."
+              ]
+            },
+            {
+              "title": "Instrucciones",
+              "ex": [
+                "If the alarm goes off, leave the building."
+              ],
+              "gloss": "Con imperativo en la principal."
+            }
+          ]
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Aquí <i>if</i> equivale a <i>when / whenever</i>: si puedes cambiarlo sin que cambie el sentido, es condicional 0."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.2",
+              "label": "Condicional 1"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> you heat ice, <span class=\"r-corr\">it melts</span>.",
@@ -241,6 +292,87 @@
       "title": "Condicional 1 (futuro real/posible)",
       "level": "A2",
       "rule": "<b>Estructura:</b> If + presente simple, <b>will</b> + infinitivo. Se usa para situaciones futuras <b>realmente posibles</b>: una condición razonable y su consecuencia probable (If you book today, you'll save 15%). El 'will' va solo en la parte del <b>resultado</b>, nunca en la del 'if'. Es el condicional de las ofertas, promesas y planes reales.",
+      "lesson": [
+        {
+          "def": "El <b>condicional 1</b> habla de una situación futura <b>real o probable</b> y su consecuencia."
+        },
+        {
+          "formula": [
+            "If",
+            "+",
+            "presente",
+            ",",
+            "will + inf."
+          ]
+        },
+        {
+          "bars": {
+            "caption": "Probabilidad de la condición",
+            "items": [
+              [
+                "Condicional 0 · siempre",
+                100
+              ],
+              [
+                "Condicional 1 · probable",
+                70
+              ],
+              [
+                "Condicional 2 · improbable/imaginario",
+                25
+              ],
+              [
+                "Condicional 3 · ya imposible",
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "Consecuencia probable",
+              "ex": [
+                "If you book today, you'll save 15%."
+              ]
+            },
+            {
+              "title": "Avisos y amenazas",
+              "ex": [
+                "If you don't hurry, you'll miss the train."
+              ]
+            },
+            {
+              "title": "Con modales o imperativo",
+              "ex": [
+                "If you're cold, I can bring a blanket.",
+                "If you need help, call me."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Nunca <i>will</i> tras <i>if</i>: <i>✗ If it will rain</i> → <i>If it <b>rains</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.1",
+              "label": "Condicional 0"
+            },
+            {
+              "idx": "10.3",
+              "label": "Condicional 2"
+            },
+            {
+              "idx": "6.4",
+              "label": "unless / in case"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> you book today, <span class=\"r-corr\">you'll get</span> a discount.",
@@ -459,6 +591,76 @@
       "title": "Condicional 2 (hipotético presente/futuro)",
       "level": "B1",
       "rule": "<b>Estructura:</b> If + pasado simple, <b>would</b> + infinitivo. Describe situaciones <b>hipotéticas, improbables o imaginarias</b> del presente o futuro — no lo que pasará, sino lo que <b>pasaría</b> (If we had more rooms, we'd offer you one). Aquí el pasado no es tiempo real, sino 'distancia' de la realidad. Con el verbo 'be' se prefiere <b>were</b> para todas las personas (If I were you…).",
+      "lesson": [
+        {
+          "def": "El <b>condicional 2</b> imagina una situación <b>irreal o improbable</b> en el presente o el futuro: lo que <b>pasaría</b>."
+        },
+        {
+          "formula": [
+            "If",
+            "+",
+            "pasado",
+            ",",
+            "would + inf."
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Hipótesis sobre el presente",
+              "ex": [
+                "If we had more rooms, we'd take more groups."
+              ],
+              "gloss": "No tenemos más habitaciones."
+            },
+            {
+              "title": "Improbable en el futuro",
+              "ex": [
+                "If I won the lottery, I'd open a hotel."
+              ]
+            },
+            {
+              "title": "Consejo",
+              "ex": [
+                "If I were you, I'd take the earlier flight."
+              ]
+            },
+            {
+              "title": "Petición muy cortés",
+              "ex": [
+                "It would help if you could arrive early."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "En inglés cuidado se usa <i>were</i> para todas las personas: <i>If I/he/she <b>were</b>…</i> Con <i>was</i> es informal."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "El pasado aquí <b>no</b> es pasado: es la marca de irrealidad. <i>If I had a car</i> = si tuviera (ahora)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.2",
+              "label": "Condicional 1"
+            },
+            {
+              "idx": "10.4",
+              "label": "Condicional 3"
+            },
+            {
+              "idx": "10.10",
+              "label": "wish"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> I <span class=\"r-sub\">were</span> you, <span class=\"r-corr\">I would take</span> the offer.",
@@ -677,6 +879,76 @@
       "title": "Condicional 3 (hipotético pasado)",
       "level": "B2",
       "rule": "<b>Estructura:</b> If + pasado perfecto, <b>would have</b> + participio. Habla de algo que <b>no ocurrió</b> en el pasado y su consecuencia imaginaria: ya no se puede cambiar (If we had known, we'd have upgraded them). Es el condicional del <b>arrepentimiento y la explicación</b> ('si hubiera… habría…'). Ambas partes miran a un pasado que fue distinto.",
+      "lesson": [
+        {
+          "def": "El <b>condicional 3</b> imagina un pasado distinto: algo que <b>no ocurrió</b> y lo que habría pasado. Ya no se puede cambiar."
+        },
+        {
+          "formula": [
+            "If",
+            "+",
+            "had + participio",
+            ",",
+            "would have + participio"
+          ]
+        },
+        {
+          "timeline": {
+            "caption": "Todo ocurre en el pasado (y no ocurrió)",
+            "spans": [
+              {
+                "from": -85,
+                "to": -40,
+                "label": "if we had known",
+                "dashed": true
+              },
+              {
+                "from": -40,
+                "to": -10,
+                "label": "we'd have upgraded",
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "Arrepentimiento",
+              "ex": [
+                "If I had left earlier, I wouldn't have missed the flight."
+              ]
+            },
+            {
+              "title": "Crítica o reflexión",
+              "ex": [
+                "If you had told us, we would have helped."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "En el habla: <i>If I'd known, I'd've come</i>. Ojo: el primer <i>'d</i> = <b>had</b>; el segundo = <b>would</b>. <i>✗ If I would have known</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.5",
+              "label": "Mixtos"
+            },
+            {
+              "idx": "10.9",
+              "label": "Modales de pasado"
+            },
+            {
+              "idx": "7.1",
+              "label": "Inversión (Had I known)"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> I had known about the delay, <span class=\"r-corr\">I would have rebooked</span> earlier.",
@@ -899,6 +1171,59 @@
       "title": "Condicionales mixtos",
       "level": "C1",
       "rule": "Combinan <b>dos tiempos distintos</b> cuando la condición y el resultado ocurren en momentos diferentes. <b>Pasado + presente</b>: una condición pasada con consecuencia <b>ahora</b> (If I had studied law, I'd be a lawyer now). <b>Presente + pasado</b>: una condición permanente con consecuencia <b>pasada</b> (If he weren't so careless, he wouldn't have lost the client). Cada mitad se elige según cuándo pasa.",
+      "lesson": [
+        {
+          "def": "Los <b>mixtos</b> combinan tiempos cuando la condición y el resultado están en momentos distintos."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Pasado → presente",
+                "If + had + participio, would + inf.",
+                "If I <b>had studied</b> law, I<b>'d be</b> a lawyer now."
+              ],
+              [
+                "Presente → pasado",
+                "If + pasado, would have + participio",
+                "If I <b>spoke</b> French, I<b>'d have got</b> the job."
+              ]
+            ]
+          }
+        },
+        {
+          "timeline": {
+            "caption": "Condición pasada, consecuencia ahora",
+            "points": [
+              {
+                "at": -70,
+                "label": "had studied"
+              },
+              {
+                "at": 0,
+                "label": "would be"
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.3",
+              "label": "Condicional 2"
+            },
+            {
+              "idx": "10.4",
+              "label": "Condicional 3"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> I had taken that job, <span class=\"r-corr\">I would be</span> living abroad now. (pasado → presente)",
@@ -1121,6 +1446,81 @@
       "title": "Verbos modales",
       "level": "A2",
       "rule": "Los <b>modales</b> (can, could, may, might, must, should, will, would) <b>matizan</b> el verbo principal: capacidad, permiso, obligación, consejo o probabilidad. Tienen reglas propias: <b>no llevan -s</b> en 3ª persona, no usan 'do' en negativas ni preguntas, y van seguidos de <b>infinitivo sin 'to'</b> (must go), salvo 'have to' y 'ought to'. Un mismo modal cambia de sentido según el contexto (must = obligación o deducción).",
+      "lesson": [
+        {
+          "def": "Los <b>modales</b> matizan el verbo: capacidad, permiso, obligación, consejo o probabilidad. Tienen reglas propias."
+        },
+        {
+          "table": {
+            "head": [
+              "Modal",
+              "Usos principales",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "can",
+                "capacidad, permiso, posibilidad",
+                "<b>Can</b> I help you?"
+              ],
+              [
+                "could",
+                "capacidad pasada, petición cortés, posibilidad",
+                "<b>Could</b> you sign here?"
+              ],
+              [
+                "may",
+                "permiso formal, posibilidad",
+                "<b>May</b> I see your passport?"
+              ],
+              [
+                "might",
+                "posibilidad baja",
+                "It <b>might</b> rain later."
+              ],
+              [
+                "must",
+                "obligación, deducción",
+                "You <b>must</b> wear a helmet."
+              ],
+              [
+                "should",
+                "consejo, lo esperado",
+                "You <b>should</b> try the paella."
+              ],
+              [
+                "will / would",
+                "futuro, ofrecimiento / condicional, cortesía",
+                "<b>Would</b> you like a drink?"
+              ]
+            ]
+          }
+        },
+        {
+          "list": [
+            "Sin <b>-s</b> en 3.ª persona: <i>✗ she cans</i>.",
+            "Seguidos de infinitivo <b>sin to</b>: <i>✗ can to go</i>.",
+            "Negación y pregunta sin <i>do</i>: <i>can't · Can you…?</i>",
+            "No tienen infinitivo ni pasado propio: se usa <i>be able to, have to</i>."
+          ]
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.8",
+              "label": "Obligación y consejo"
+            },
+            {
+              "idx": "10.7",
+              "label": "Deducción"
+            },
+            {
+              "idx": "22.3",
+              "label": "Peticiones corteses"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "You <span class=\"r-verb\">can</span> check in from 3pm.",
@@ -1370,6 +1770,74 @@
       "title": "Modales de deducción (must be / can't be / might be)",
       "level": "B2",
       "rule": "Los modales expresan el <b>grado de certeza</b> de una deducción. Casi seguro que SÍ: <b>must</b> (must be tired). Casi seguro que NO: <b>can't</b> (can't be right) — nunca 'mustn't' para deducción. Posible: <b>might / may / could</b> (might be delayed). Para el <b>pasado</b>, se usa modal + <b>have + participio</b>: 'She must have left', 'He can't have known', 'They might have missed it'. Es la forma natural de razonar sobre lo que probablemente pasa o pasó.",
+      "lesson": [
+        {
+          "def": "Los modales indican el <b>grado de certeza</b> de una deducción."
+        },
+        {
+          "bars": {
+            "caption": "Certeza (presente)",
+            "unit": "%",
+            "items": [
+              [
+                "must be (seguro que sí)",
+                95
+              ],
+              [
+                "should be (lo lógico)",
+                75
+              ],
+              [
+                "may be",
+                50
+              ],
+              [
+                "might / could be",
+                35
+              ],
+              [
+                "can't be (seguro que no)",
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Presente",
+              "Pasado"
+            ],
+            "rows": [
+              [
+                "He <b>must be</b> tired.",
+                "He <b>must have been</b> tired."
+              ],
+              [
+                "She <b>might be</b> at lunch.",
+                "She <b>might have gone</b> to lunch."
+              ],
+              [
+                "It <b>can't be</b> true.",
+                "It <b>can't have been</b> true."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Lo contrario de <i>must be</i> en deducción es <b>can't be</b>, no <i>mustn't be</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.9",
+              "label": "Modales de pasado"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The lobby's empty — everyone <b class=\"hl\">must be</b> at dinner.",
@@ -1563,6 +2031,65 @@
       "title": "Obligación, permiso y consejo (must / have to / should)",
       "level": "A2",
       "rule": "Distinguir estos modales evita malentendidos. Obligación: <b>must</b> (regla del que habla) y <b>have to</b> (obligación externa). Ausencia de obligación: <b>don't have to / needn't</b> ('no hace falta'). Prohibición: <b>mustn't / can't</b> ('no se puede'). Permiso: <b>can / may / be allowed to</b>. Consejo: <b>should / ought to / had better</b>. Cuidado: <b>mustn't</b> (prohibido) ≠ <b>don't have to</b> (opcional).",
+      "lesson": [
+        {
+          "def": "Obligación, ausencia de obligación, prohibición y consejo. Confundirlos cambia mucho el mensaje."
+        },
+        {
+          "table": {
+            "head": [
+              "Significado",
+              "Forma",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Obligación (del que habla)",
+                "must",
+                "I <b>must</b> call my mother."
+              ],
+              [
+                "Obligación externa",
+                "have to",
+                "Staff <b>have to</b> wear a uniform."
+              ],
+              [
+                "No hace falta",
+                "don't have to / needn't",
+                "You <b>don't have to</b> pay now."
+              ],
+              [
+                "Prohibido",
+                "mustn't / can't",
+                "You <b>mustn't</b> smoke here."
+              ],
+              [
+                "Consejo",
+                "should / ought to",
+                "You <b>should</b> book in advance."
+              ],
+              [
+                "Consejo fuerte / aviso",
+                "had better",
+                "You<b>'d better</b> hurry."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>mustn't</i> ≠ <i>don't have to</i>. <i>You <b>mustn't</b> pay</i> = prohibido pagar. <i>You <b>don't have to</b> pay</i> = no es necesario."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.6",
+              "label": "Modales"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Guests <b class=\"hl\">have to</b> check out by noon.",
@@ -1756,6 +2283,69 @@
       "title": "Modales de pasado (should have / could have / must have)",
       "level": "B2",
       "rule": "Modal + <b>have + participio</b> comenta acciones pasadas. <b>should have done</b> = crítica o arrepentimiento (algo que no se hizo y debía): 'You <b>should have called</b>'. <b>shouldn't have done</b> = algo que se hizo y no debía. <b>could have done</b> = posibilidad no aprovechada ('podríamos haber…'). <b>would have done</b> = resultado hipotético. <b>might/may have done</b> = posibilidad. Es la estructura para hablar de lo que 'habría podido/debido' ser.",
+      "lesson": [
+        {
+          "def": "<b>Modal + have + participio</b> comenta el pasado: críticas, deducciones y posibilidades que no ocurrieron."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "should have + p.",
+                "debería haber (no lo hizo)",
+                "You <b>should have called</b>."
+              ],
+              [
+                "shouldn't have + p.",
+                "no debería haber (lo hizo)",
+                "I <b>shouldn't have eaten</b> so much."
+              ],
+              [
+                "could have + p.",
+                "podría haber (no lo hizo)",
+                "We <b>could have taken</b> a taxi."
+              ],
+              [
+                "must have + p.",
+                "seguro que",
+                "They <b>must have left</b> early."
+              ],
+              [
+                "can't have + p.",
+                "es imposible que",
+                "She <b>can't have seen</b> us."
+              ],
+              [
+                "might / may have + p.",
+                "puede que",
+                "He <b>might have missed</b> the bus."
+              ],
+              [
+                "needn't have + p.",
+                "no hacía falta (y lo hizo)",
+                "You <b>needn't have brought</b> a gift."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.7",
+              "label": "Deducción"
+            },
+            {
+              "idx": "10.4",
+              "label": "Condicional 3"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We <b class=\"hl\">should have confirmed</b> the booking sooner.",
@@ -1949,6 +2539,59 @@
       "title": "wish / if only (deseos y arrepentimientos)",
       "level": "B2",
       "rule": "Expresan deseos irreales. <b>wish / if only + pasado</b> = deseo sobre el <b>presente</b> (I wish I <b>had</b> more time = ojalá tuviera). <b>wish + past perfect</b> = arrepentimiento sobre el <b>pasado</b> (I wish I <b>had booked</b> = ojalá hubiera reservado). <b>wish + would</b> = queja o deseo de que otro cambie un comportamiento (I wish it <b>would stop</b> raining). Como en el condicional 2, se usa <b>were</b> para todas las personas (I wish I were…). 'If only' es una variante más enfática.",
+      "lesson": [
+        {
+          "def": "<b>wish</b> e <b>if only</b> expresan deseos irreales y arrepentimientos. El verbo <b>retrocede</b> un tiempo, como en los condicionales."
+        },
+        {
+          "table": {
+            "head": [
+              "Deseo sobre…",
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "el presente",
+                "wish + pasado",
+                "I wish I <b>had</b> more time. (no lo tengo)"
+              ],
+              [
+                "el pasado",
+                "wish + past perfect",
+                "I wish I <b>had booked</b> earlier."
+              ],
+              [
+                "un cambio / queja",
+                "wish + would",
+                "I wish they <b>would</b> turn the music down."
+              ],
+              [
+                "una capacidad",
+                "wish + could",
+                "I wish I <b>could</b> speak Japanese."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No se usa <i>wish + would</i> con uno mismo: <i>✗ I wish I would…</i>. Para deseos reales del futuro: <i>I <b>hope</b> you have a nice stay</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.3",
+              "label": "Condicional 2"
+            },
+            {
+              "idx": "6.9",
+              "label": "as if"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <b class=\"hl\">wish</b> we <b class=\"hl\">had</b> a bigger conference room.",

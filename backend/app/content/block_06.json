@@ -19,6 +19,65 @@
       "title": "Sustantivas (Noun clauses)",
       "level": "B1",
       "rule": "Una cláusula sustantiva hace el papel de un <b>sustantivo</b> dentro de la oración: puede ser el <b>sujeto</b> (What she said surprised me), el <b>objeto</b> (I know that he's right) o un complemento. Se introducen con <b>that</b> (a menudo omitible cuando es objeto), con <b>wh-words</b> (what, where, why, who…) o con <b>if/whether</b> en preguntas indirectas. Todo el bloque funciona como una sola pieza nominal.",
+      "lesson": [
+        {
+          "def": "Una <b>cláusula sustantiva</b> ocupa el lugar de un sustantivo: puede ser sujeto, objeto o complemento de la oración."
+        },
+        {
+          "table": {
+            "head": [
+              "Introductor",
+              "Función",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "that",
+                "hecho, afirmación",
+                "I know <b>that he's right</b>."
+              ],
+              [
+                "if / whether",
+                "pregunta de sí/no",
+                "I'm not sure <b>if the room is ready</b>."
+              ],
+              [
+                "wh- (what, where, when…)",
+                "pregunta abierta",
+                "Can you tell me <b>where the lift is</b>?"
+              ],
+              [
+                "what (sujeto)",
+                "lo que",
+                "<b>What she said</b> surprised me."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Dentro de la cláusula, orden de <b>afirmación</b> (sin inversión): <i>✗ Tell me where is the lift</i> → <i>Tell me where <b>the lift is</b></i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "<i>that</i> puede omitirse tras verbos comunes: <i>I think (that) it's fine</i>. No se omite cuando la cláusula es sujeto."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.3",
+              "label": "Reported questions"
+            },
+            {
+              "idx": "6.13",
+              "label": "Relativas nominales"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I know <span class=\"r-sub\">that</span> <span class=\"r-corr\">he's right</span>. (objeto del verbo \"know\")",
@@ -245,6 +304,100 @@
       "title": "Adjetivas / Relativas",
       "level": "B1",
       "rule": "Describen a un sustantivo como lo haría un adjetivo largo, uniendo dos ideas. Hay dos clases: <b>restrictivas</b> (sin comas, esenciales para identificar de quién/qué hablamos, admiten who/which/that) y <b>no restrictivas</b> (con comas, información extra prescindible, solo who/which, nunca that). Existen además relativas <b>reducidas</b>, que eliminan el pronombre y el auxiliar (the man (who is) waiting outside).",
+      "lesson": [
+        {
+          "def": "Las <b>relativas</b> describen a un sustantivo. Las <b>especificativas</b> dicen <i>cuál</i> (sin comas); las <b>explicativas</b> añaden información extra (entre comas)."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Especificativa",
+              "Explicativa"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Función",
+                "identifica (esencial)",
+                "añade (prescindible)"
+              ],
+              [
+                "Comas",
+                "no",
+                "sí"
+              ],
+              [
+                "that",
+                "✓ se puede usar",
+                "✗ nunca"
+              ],
+              [
+                "Omitir el relativo",
+                "✓ si es objeto",
+                "✗ nunca"
+              ],
+              [
+                "Ejemplo",
+                "The guest <b>who called</b> wants a taxi.",
+                "Mr. Lee, <b>who called earlier</b>, wants a taxi."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Pronombres",
+            "head": [
+              "Para",
+              "Relativo"
+            ],
+            "rows": [
+              [
+                "personas",
+                "who (that)"
+              ],
+              [
+                "cosas",
+                "which (that)"
+              ],
+              [
+                "posesión",
+                "whose"
+              ],
+              [
+                "lugar",
+                "where"
+              ],
+              [
+                "tiempo",
+                "when"
+              ],
+              [
+                "objeto formal de persona",
+                "whom"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No repitas el pronombre: <i>✗ The room that I booked it</i> → <i>The room (that) I booked</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.5",
+              "label": "Pronombres relativos"
+            },
+            {
+              "idx": "6.12",
+              "label": "Cláusulas de participio"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The man <span class=\"r-sub\">who</span> <span class=\"r-corr\">called earlier</span> is my boss. (restrictiva)",
@@ -471,6 +624,85 @@
       "title": "Adverbiales de tiempo",
       "level": "A2",
       "rule": "Sitúan <b>cuándo</b> ocurre la acción principal con conectores como <b>when, while, before, after, as soon as, until</b>. La regla decisiva: para referirse al <b>futuro</b> tras estos conectores se usa el <b>presente</b>, nunca 'will' (When the guest <b>arrives</b>, we'll call him). La cláusula puede ir delante (con coma) o detrás de la principal.",
+      "lesson": [
+        {
+          "def": "Las <b>adverbiales de tiempo</b> sitúan la acción principal en el tiempo. Regla clave: para hablar del futuro, <b>presente</b> tras el conector."
+        },
+        {
+          "timeline": {
+            "caption": "before · when · after",
+            "points": [
+              {
+                "at": -50,
+                "label": "before"
+              },
+              {
+                "at": 0,
+                "label": "when"
+              },
+              {
+                "at": 50,
+                "label": "after"
+              }
+            ],
+            "spans": [
+              {
+                "from": 0,
+                "to": 80,
+                "label": "until / as soon as…",
+                "dashed": true
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Conector",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "when",
+                "<b>When</b> the guests arrive, offer them a drink."
+              ],
+              [
+                "while",
+                "<b>While</b> you were out, Mr. Lee called."
+              ],
+              [
+                "before / after",
+                "Check the room <b>before</b> they check in."
+              ],
+              [
+                "as soon as",
+                "I'll call you <b>as soon as</b> I know."
+              ],
+              [
+                "until",
+                "Wait <b>until</b> the light turns green."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ as soon as I will know</i> → <i>as soon as I <b>know</b></i>. Para algo terminado, present perfect: <i>after you <b>have checked</b> out</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.9",
+              "label": "Conjunciones de tiempo"
+            },
+            {
+              "idx": "9.14",
+              "label": "Presente con valor de futuro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">When</span> <span class=\"r-corr\">the guest arrives</span>, call me. (no \"will arrive\")",
@@ -697,6 +929,71 @@
       "title": "Adverbiales de condición",
       "level": "B1",
       "rule": "Establecen la <b>condición</b> necesaria para que se cumpla la principal: <b>if</b> (si), <b>unless</b> (= if…not, 'a menos que'), <b>provided that / as long as</b> ('siempre que') e <b>in case</b> ('por si acaso'). Se engranan con la maquinaria de los condicionales (bloque 10): el tiempo de cada parte marca cuán <b>real o hipotética</b> es la situación.",
+      "lesson": [
+        {
+          "def": "Las <b>adverbiales de condición</b> fijan qué tiene que pasar para que ocurra lo principal."
+        },
+        {
+          "table": {
+            "head": [
+              "Conector",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "if",
+                "si",
+                "<b>If</b> you need anything, call reception."
+              ],
+              [
+                "unless",
+                "a menos que (= if… not)",
+                "We'll go out <b>unless</b> it rains."
+              ],
+              [
+                "provided (that) / as long as",
+                "siempre que",
+                "You can stay <b>as long as</b> you're quiet."
+              ],
+              [
+                "in case",
+                "por si acaso",
+                "Take an umbrella <b>in case</b> it rains."
+              ],
+              [
+                "otherwise",
+                "si no, de lo contrario",
+                "Book now; <b>otherwise</b>, there may be no room."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>unless</i> ya es negativo: <i>✗ unless you don't book</i> → <i>unless you book</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "if / in case",
+            "html": "<i>I'll take a coat <b>if</b> it's cold</i> (solo si hace frío). <i>I'll take a coat <b>in case</b> it's cold</i> (me lo llevo ya, por si acaso)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.2",
+              "label": "Condicional 1"
+            },
+            {
+              "idx": "10.3",
+              "label": "Condicional 2"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">If</span> <span class=\"r-corr\">you book today</span>, you'll get a discount.",
@@ -923,6 +1220,55 @@
       "title": "Adverbiales de causa",
       "level": "A2",
       "rule": "Explican el <b>porqué</b> de la acción principal. <b>because</b> es la más neutra y común; <b>since / as</b> son algo más formales y suelen ir al <b>principio</b> (Since you're a member…); <b>due to the fact that</b> es muy formal y, a diferencia de 'due to' + sustantivo, introduce una <b>oración completa</b>. Todas llevan una cláusula con sujeto y verbo.",
+      "lesson": [
+        {
+          "def": "Las <b>adverbiales de causa</b> explican por qué ocurre la acción principal."
+        },
+        {
+          "table": {
+            "head": [
+              "Conector",
+              "Registro",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "because",
+                "neutro",
+                "We closed <b>because</b> it was late."
+              ],
+              [
+                "as / since",
+                "algo formal, suele ir delante",
+                "<b>Since</b> you're a member, it's free."
+              ],
+              [
+                "now that",
+                "ahora que",
+                "<b>Now that</b> summer's here, we're busier."
+              ],
+              [
+                "due to the fact that",
+                "muy formal",
+                "…<b>due to the fact that</b> demand fell."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>because</i> + oración; <i>because of</i> + sustantivo. <i>✗ because the rain</i> → <i>because <b>of</b> the rain</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.6",
+              "label": "Causa y consecuencia"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We upgraded her room <span class=\"r-sub\">because</span> <span class=\"r-corr\">she's a loyal member</span>.",
@@ -1149,6 +1495,60 @@
       "title": "Adverbiales de concesión",
       "level": "B2",
       "rule": "Expresan un <b>contraste inesperado</b>: algo ocurre 'a pesar de' otra cosa. Con <b>oración completa</b> se usa <b>although, even though, though</b> (Although it rained, the gala went ahead); con <b>sustantivo o -ing</b>, <b>despite / in spite of</b> (Despite the rain…). El error típico es mezclarlas: nunca 'despite it rained' ni 'although the rain'.",
+      "lesson": [
+        {
+          "def": "Las <b>concesivas</b> expresan un contraste inesperado: algo ocurre <b>a pesar de</b> otra cosa."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Conectores",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "+ oración",
+                "although, even though, though",
+                "<b>Although</b> it rained, the event went ahead."
+              ],
+              [
+                "+ sustantivo / -ing",
+                "despite, in spite of",
+                "<b>Despite</b> the rain, …"
+              ],
+              [
+                "+ the fact that + oración",
+                "despite the fact that",
+                "<b>Despite the fact that</b> it rained, …"
+              ],
+              [
+                "al final (informal)",
+                "though",
+                "It was expensive. Worth it, <b>though</b>."
+              ],
+              [
+                "muy enfático",
+                "however + adj.",
+                "<b>However hard</b> we tried, …"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No se combinan <i>although</i> y <i>but</i>: <i>✗ Although it was late, but we stayed</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.5",
+              "label": "Conectores de contraste"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">Although</span> <span class=\"r-corr\">the price was high</span>, she signed the contract.",
@@ -1375,6 +1775,64 @@
       "title": "Adverbiales de finalidad",
       "level": "B1",
       "rule": "Expresan el <b>propósito</b> ('para qué'). <b>so that</b> + cláusula completa, normalmente con can/could/would (I called early so that we could confirm); <b>to / in order to / so as to</b> + infinitivo cuando el sujeto de las dos partes es el <b>mismo</b> (I called to confirm). La elección depende de si hay o no cambio de sujeto.",
+      "lesson": [
+        {
+          "def": "Las <b>finales</b> dicen <b>para qué</b> se hace algo."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Cuándo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "to + infinitivo",
+                "mismo sujeto (lo más común)",
+                "I came <b>to help</b>."
+              ],
+              [
+                "in order to / so as to",
+                "más formal",
+                "<b>In order to</b> confirm, please sign here."
+              ],
+              [
+                "in order not to / so as not to",
+                "negativa",
+                "We whispered <b>so as not to</b> wake them."
+              ],
+              [
+                "so that + can/could/will/would",
+                "distinto sujeto",
+                "I called early <b>so that</b> we <b>could</b> confirm."
+              ],
+              [
+                "for + sustantivo / -ing",
+                "propósito de un objeto",
+                "This key is <b>for</b> the minibar."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ I came for help you</i> → <i>I came <b>to</b> help you</i>. <i>for</i> + verbo no expresa finalidad de una persona."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.4",
+              "label": "Causa y propósito"
+            },
+            {
+              "idx": "11.5",
+              "label": "Gerundio o infinitivo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I called early <span class=\"r-sub\">so that</span> <span class=\"r-corr\">I could confirm the details</span>.",
@@ -1601,6 +2059,71 @@
       "title": "Adverbiales de resultado",
       "level": "B2",
       "rule": "Expresan la <b>consecuencia</b>, casi siempre ligada a una intensidad. Estructuras clave: <b>so + adjetivo/adverbio + that</b> ('tan… que': so good that…) y <b>such + (a/an) + sustantivo + that</b> ('un/a… tan… que': such a good deal that…). También un <b>so</b> más informal une causa y resultado (It was late, so we left).",
+      "lesson": [
+        {
+          "def": "Las <b>consecutivas</b> unen una intensidad con su resultado: «tan… que»."
+        },
+        {
+          "formula": [
+            "so",
+            "+",
+            "adj. / adv.",
+            "+",
+            "that",
+            "+",
+            "resultado"
+          ]
+        },
+        {
+          "formula": [
+            "such (a)",
+            "+",
+            "adj. + sust.",
+            "+",
+            "that",
+            "+",
+            "resultado"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "so + adjetivo",
+                "The food was <b>so good that</b> we came back."
+              ],
+              [
+                "such a + adj. + sust. contable",
+                "It was <b>such a good meal that</b> we came back."
+              ],
+              [
+                "such + adj. + incontable/plural",
+                "They were <b>such nice people that</b>…"
+              ],
+              [
+                "so many / so much + sust.",
+                "There were <b>so many guests that</b> we ran out of chairs."
+              ],
+              [
+                "so (que = así que)",
+                "It was full, <b>so</b> we left."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "4.7",
+              "label": "too / enough / so / such"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The offer was <span class=\"r-sub\">so</span> good <span class=\"r-corr\">that</span> <span class=\"r-corr\">she signed immediately</span>.",
@@ -1827,6 +2350,56 @@
       "title": "Adverbiales de modo (as if / as though)",
       "level": "B2",
       "rule": "Describen <b>cómo</b> se hace algo o a qué se parece. <b>as if</b> / <b>as though</b> (como si) introducen una comparación imaginaria: si es irreal, el verbo va en <b>pasado</b> aunque hablemos del presente (He talks as if he <b>owned</b> the place). <b>the way</b> = 'de la manera en que' (Do it the way I showed you). <b>as</b> = 'como/tal y como' (Leave it as it is). No confundas 'as if' (comparación) con 'like' informal, que en registro cuidado se evita.",
+      "lesson": [
+        {
+          "def": "<b>as if / as though</b> («como si») comparan con algo imaginario. Si es irreal, el verbo <b>retrocede un tiempo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Situación",
+              "Verbo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Parece real/posible",
+                "presente",
+                "It looks <b>as if</b> it's going to rain."
+              ],
+              [
+                "Irreal en presente",
+                "pasado (were)",
+                "He talks <b>as if</b> he <b>were</b> the boss."
+              ],
+              [
+                "Irreal en pasado",
+                "past perfect",
+                "She looked <b>as if</b> she <b>had seen</b> a ghost."
+              ],
+              [
+                "Modo real",
+                "as / like",
+                "Do it <b>as</b> I showed you."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "En el habla informal se oye <i>like</i> en lugar de <i>as if</i>: <i>It looks <b>like</b> it's going to rain.</i> En un texto formal, mejor <i>as if</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.10",
+              "label": "wish / if only"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She greeted us <b class=\"hl\">as if</b> we were old friends.",
@@ -2020,6 +2593,50 @@
       "title": "Adverbiales de lugar (where / wherever)",
       "level": "B1",
       "rule": "Indican <b>dónde</b> ocurre la acción de la principal. <b>where</b> = en el lugar en que (Put it where you found it). <b>wherever</b> = en cualquier lugar que / dondequiera que (Sit wherever you like). <b>everywhere / anywhere</b> también encabezan cláusulas de lugar. No llevan preposición delante ('the place where', no 'where in'). Son muy útiles para dar indicaciones a huéspedes.",
+      "lesson": [
+        {
+          "def": "Las adverbiales de <b>lugar</b> dicen dónde ocurre algo."
+        },
+        {
+          "table": {
+            "head": [
+              "Conector",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "where",
+                "donde",
+                "Put it back <b>where</b> you found it."
+              ],
+              [
+                "wherever",
+                "dondequiera, donde quieras",
+                "Sit <b>wherever</b> you like."
+              ],
+              [
+                "everywhere",
+                "por todas partes donde",
+                "<b>Everywhere</b> we went, people were friendly."
+              ],
+              [
+                "anywhere",
+                "a cualquier sitio",
+                "We can go <b>anywhere</b> you want."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.2",
+              "label": "Relativas (where)"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Put your bags <b class=\"hl\">where</b> the porter can see them.",
@@ -2213,6 +2830,58 @@
       "title": "Comparativas (than / as clauses)",
       "level": "B2",
       "rule": "Introducen el segundo término de una comparación como una cláusula, no solo una palabra. Con <b>than</b> tras comparativo (It's cheaper <b>than I expected</b>). Con <b>as… as</b> para igualdad (as good <b>as it looks</b>). Con <b>the… the</b> para variación proporcional (<b>the more</b> you book, <b>the more</b> you save). Ojo al pronombre tras 'than': en registro cuidado 'than I' (do), en informal 'than me'. La cláusula puede reducirse omitiendo el verbo repetido.",
+      "lesson": [
+        {
+          "def": "En las <b>comparativas</b>, el segundo término puede ser una oración completa tras <i>than</i> o <i>as</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "comparativo + than + oración",
+                "It's cheaper <b>than I expected</b>."
+              ],
+              [
+                "as … as + oración",
+                "It's <b>as good as</b> everyone says."
+              ],
+              [
+                "than + auxiliar (elipsis)",
+                "She earns more <b>than I do</b>."
+              ],
+              [
+                "than + pronombre objeto (informal)",
+                "She's taller <b>than me</b>."
+              ],
+              [
+                "than ever / than usual",
+                "It's busier <b>than usual</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No repitas el sujeto ni el objeto: <i>✗ It's bigger than I thought it</i> → <i>…than I thought</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "4.2",
+              "label": "Comparativos"
+            },
+            {
+              "idx": "4.8",
+              "label": "as…as / the…the"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The suite is bigger <b class=\"hl\">than I remembered</b>.",
@@ -2406,6 +3075,64 @@
       "title": "Cláusulas reducidas de participio (-ing / -ed)",
       "level": "C1",
       "rule": "Son subordinadas <b>abreviadas</b> que eliminan el sujeto y el auxiliar, dejando un participio. Con <b>-ing</b> (participio activo) sustituyen a cláusulas de tiempo o causa cuando el sujeto es el mismo: 'While she waited…' → '<b>Waiting</b> at the desk, she read her email'. Con <b>-ed</b> (participio pasivo): 'Because it was booked…' → '<b>Booked</b> months ahead, the suite was ready'. Dan un estilo compacto y formal, típico de informes y descripciones. El sujeto del participio debe coincidir con el de la principal.",
+      "lesson": [
+        {
+          "def": "Las <b>cláusulas de participio</b> acortan una subordinada eliminando sujeto y auxiliar. Suenan más formales y fluidas."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Completa",
+              "Reducida"
+            ],
+            "rows": [
+              [
+                "-ing (activa, simultánea)",
+                "While she was walking home, she…",
+                "<b>Walking</b> home, she…"
+              ],
+              [
+                "-ing (causa)",
+                "Because he felt tired, he…",
+                "<b>Feeling</b> tired, he…"
+              ],
+              [
+                "having + participio (anterior)",
+                "After we had finished, we…",
+                "<b>Having finished</b>, we…"
+              ],
+              [
+                "-ed (pasiva)",
+                "The rooms, which were renovated in 2024, …",
+                "The rooms, <b>renovated</b> in 2024, …"
+              ],
+              [
+                "relativa activa",
+                "guests who stay more than a week",
+                "guests <b>staying</b> more than a week"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "El sujeto implícito debe ser el <b>mismo</b> que el de la principal. <i>✗ Walking home, the rain started</i> (¿la lluvia andaba?)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.2",
+              "label": "Relativas"
+            },
+            {
+              "idx": "28.6",
+              "label": "Análisis sintáctico"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Waiting</b> in the lobby, she checked her phone.",
@@ -2599,6 +3326,64 @@
       "title": "Relativas nominales (what / whatever / whoever)",
       "level": "B2",
       "rule": "Son cláusulas que funcionan como un <b>sustantivo</b> (sujeto u objeto) e incluyen su propio antecedente: <b>what</b> = 'lo que' (What you need is rest). <b>whatever</b> = 'lo que sea que / cualquier cosa que'. <b>whoever</b> = 'quienquiera que'. <b>whichever</b> = 'cualquiera que (de un grupo)'. <b>wherever/whenever/however</b> extienden la idea a lugar, tiempo y modo. No confundas <b>what</b> (sin antecedente) con <b>that/which</b> (con antecedente): 'the thing <b>that</b> I need' = 'what I need'.",
+      "lesson": [
+        {
+          "def": "Las <b>relativas nominales</b> llevan el antecedente incluido: <i>what</i> = «lo que», <i>whoever</i> = «quien sea que»."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "what",
+                "lo que",
+                "<b>What you need</b> is a rest."
+              ],
+              [
+                "whatever",
+                "lo que sea que",
+                "Order <b>whatever you like</b>."
+              ],
+              [
+                "whoever",
+                "quien sea que",
+                "<b>Whoever arrives first</b> gets the key."
+              ],
+              [
+                "whichever",
+                "el/la que sea (entre opciones)",
+                "Take <b>whichever room</b> you prefer."
+              ],
+              [
+                "whenever / wherever",
+                "cuando / donde sea",
+                "Call <b>whenever</b> you want."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Lo que» = <i>what</i>, no <i>that</i> ni <i>which</i>: <i>✗ That I need is…</i> → <i><b>What</b> I need is…</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "7.3",
+              "label": "Cleft sentences"
+            },
+            {
+              "idx": "6.1",
+              "label": "Sustantivas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">What</b> the guest wants is a quiet room.",
