@@ -790,3 +790,106 @@
   .lx-bar-l { grid-column: 1 / -1; }
   .lx-scene-line:nth-of-type(even) { padding-left: 0.6rem; }
 }
+
+/* ---------- «Dilo tú»: reconocimiento de voz ---------- */
+.say { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.examples .say { margin-left: 0.35rem; vertical-align: -2px; }
+.shadow-line .say { display: contents; }
+.say-btn {
+  display: inline-flex; align-items: center; gap: 0.35rem; font: inherit; font-size: 0.8rem; font-weight: 600;
+  height: 1.7rem; padding: 0 0.5rem; color: var(--ink); background: var(--tint-coral);
+  border: 1.5px solid var(--edge); border-radius: 8px; box-shadow: var(--hard-sm); cursor: pointer;
+}
+.say--compact .say-btn { width: 1.7rem; padding: 0; justify-content: center; }
+.say-btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--hard-c); }
+.say-btn.is-on { background: var(--no); color: #fff; animation: cue-pulse 1s ease-in-out infinite; }
+.say-err { font-size: 0.78rem; color: var(--no); }
+.say-result {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem;
+  width: 100%; margin-top: 0.3rem; padding: 0.4rem 0.6rem; font-size: 0.86rem;
+  border: 1.5px solid var(--edge); border-radius: var(--r-sm); background: var(--surface);
+}
+.say-result.is-great { background: var(--tint-mint); }
+.say-result.is-good { background: var(--tint-yellow); }
+.say-result.is-low { background: var(--tint-coral); }
+.say-score { font-family: var(--mono); font-weight: 700; font-size: 0.95rem; }
+.say-words { display: inline-flex; flex-wrap: wrap; gap: 0.25rem; }
+.say-ok { color: var(--ok); font-weight: 600; }
+.say-miss { color: var(--no); text-decoration: underline wavy; text-underline-offset: 3px; }
+.say-heard { flex-basis: 100%; font-size: 0.78rem; color: var(--ink-soft); }
+
+/* ---------- Comprensión oral y lectura ---------- */
+.comp-card--listen { background: var(--tint-mint); }
+.comp-card--read { background: var(--tint-yellow); }
+.comp-item > * + * { margin-top: 1rem; }
+.comp-player {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 0.9rem 1rem;
+  background: var(--tint-mint); border: 2px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--hard);
+}
+.comp-player--read { background: var(--tint-yellow); }
+.comp-play {
+  width: 3.2rem; height: 3.2rem; flex: 0 0 auto; border-radius: 50%; font-size: 1.2rem; cursor: pointer;
+  color: var(--surface); background: var(--ink); border: 2px solid var(--edge); box-shadow: var(--hard-sm);
+}
+.comp-play:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--hard-c); }
+.comp-play.is-on { background: var(--no); }
+.comp-player-info { flex: 1 1 12rem; display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.88rem; color: var(--ink-soft); }
+.comp-player-info b { color: var(--ink); font-size: 1rem; }
+.comp-text.is-dialogue .lit-line { margin: 0 0 0.4rem; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.6rem; }
+.comp-speaker { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--stamp); padding-top: 0.35rem; }
+.comp-reveal { display: block; }
+.comp-quiz .note-tag { align-self: flex-start; }
+@media (max-width: 560px) { .comp-text.is-dialogue .lit-line { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---------- Vocabulario ---------- */
+.vocab-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.vocab-themes { margin-bottom: 0.8rem; }
+.vocab-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.2rem; margin-bottom: 0.6rem; }
+.vocab-hide { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.88rem; cursor: pointer; }
+.vocab-known { margin-left: auto; font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); }
+.vocab-track { margin-bottom: 1rem; }
+.vocab-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.8rem; }
+.vocab-card {
+  display: flex; flex-direction: column; gap: 0.35rem; padding: 0.8rem 0.9rem;
+  background: var(--surface); border: 1.5px solid var(--edge); border-radius: var(--r-md); box-shadow: var(--hard-sm);
+}
+.vocab-card.is-known { background: var(--tint-mint); }
+.vocab-top { display: flex; align-items: center; gap: 0.4rem; }
+.vocab-top .lit-chip { margin-left: auto; }
+.vocab-en { font-family: var(--display); font-size: 1.1rem; font-weight: 600; }
+.vocab-es { font-size: 0.9rem; color: var(--ink-soft); }
+.vocab-peek { align-self: flex-start; font: inherit; font-size: 0.8rem; color: var(--ink-soft); background: none; border: 1px dashed var(--line-strong); border-radius: var(--r-sm); padding: 0.1rem 0.5rem; cursor: pointer; }
+.vocab-ex { margin: 0; font-family: var(--display); font-size: 0.92rem; color: var(--ink); }
+.vocab-mark { align-self: flex-start; margin-top: auto; font: inherit; font-size: 0.78rem; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.vocab-colloc { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1rem; }
+.vocab-coll { background: var(--surface); border: 2px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--hard); overflow: hidden; }
+.vocab-coll header { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.6rem 0.9rem; background: var(--blk-tint); border-bottom: 2px solid var(--edge); }
+.vocab-coll header b { font-family: var(--display); font-size: 1.25rem; }
+.vocab-coll header span { font-size: 0.82rem; color: var(--ink-soft); }
+.vocab-coll ul { list-style: none; margin: 0; padding: 0.4rem 0.9rem 0.7rem; }
+
+/* ---------- Apuntes: modelo anotado, fichas y frases ---------- */
+.lx-model { margin: 0.6rem 0 0.9rem; padding: 0.8rem 1rem; background: var(--surface); border: 2px solid var(--edge); border-radius: var(--r-md); box-shadow: var(--hard-sm); line-height: 1.55; }
+.lx-model figcaption { display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); margin-bottom: 0.5rem; }
+.lx-model-part { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.8rem; padding: 0.35rem 0; border-top: 1px dashed var(--line-strong); }
+.lx-model-part:first-of-type { border-top: 0; }
+.lx-model-label { font-family: var(--hand); font-size: 1.15rem; color: var(--stamp); line-height: 1.3; text-align: right; }
+.lx-model-text { font-family: var(--display); font-size: 1rem; }
+@media (max-width: 560px) { .lx-model-part { grid-template-columns: 1fr; gap: 0; } .lx-model-label { text-align: left; } }
+.lx-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 0.8rem; margin: 0.5rem 0 0.9rem; line-height: 1.45; }
+.lx-card { display: flex; flex-direction: column; gap: 0.3rem; padding: 0.7rem 0.8rem; border: 2px solid var(--edge); border-radius: var(--r-md); box-shadow: var(--hard-sm); background: var(--tint-sky); }
+.lx-card--1 { background: var(--tint-mint); } .lx-card--2 { background: var(--tint-yellow); } .lx-card--3 { background: var(--tint-lilac); } .lx-card--4 { background: var(--tint-coral); }
+.lx-card-title { font-family: var(--display); font-size: 1.02rem; }
+.lx-card-sub { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); }
+.lx-card-p { margin: 0; font-size: 0.88rem; }
+.lx-card-ex { margin: 0; font-family: var(--display); font-size: 0.95rem; }
+.lx-timeline.is-mini { margin: 0.2rem 0; }
+.lx-timeline.is-mini svg { box-shadow: none; border-width: 1.5px; }
+.lx-phrases { margin: 0.6rem 0 0.9rem; line-height: 1.45; }
+.lx-phrases ul, .vocab-coll ul { list-style: none; }
+.lx-phrases ul { margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.lx-phrases li, .vocab-coll li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.55rem; align-items: center; padding: 0.3rem 0; }
+.vocab-coll li + li { border-top: 1px dashed var(--line); }
+.lx-ph-en { font-family: var(--display); font-weight: 600; }
+.lx-ph-es { grid-column: 2; font-size: 0.84rem; color: var(--ink-soft); }
+.guide-card .lesson { margin-bottom: 1rem; }

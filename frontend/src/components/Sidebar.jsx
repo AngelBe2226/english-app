@@ -85,6 +85,7 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
       expanded !== "route" &&
       expanded !== "shadowing" &&
       expanded !== "literature" &&
+      !["listening", "reading", "vocabulary", "writing", "tenses", "culture"].includes(expanded) &&
       !secCache[expanded]
     ) {
       api
@@ -378,22 +379,32 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
 
 
           <span className="nav-group-label nav-group-label--toc">Temario</span>
+          {pin("tenses", "Tiempos verbales: mapa y comparaciones", "M3 12h18 M7 8v8 M12 6v12 M17 9v6")}
           <nav className="toc">{grammar.map(chapter)}</nav>
 
           <div className="nav-group">
-            <span className="nav-group-label">Inglés profesional</span>
+            <span className="nav-group-label">Vocabulario</span>
+            {pin("vocabulary", "Vocabulario por nivel", "M4 6h16 M4 12h10 M4 18h13")}
+          </div>
+
+          <div className="nav-group">
+            <span className="nav-group-label">Comunicación y profesión</span>
             <nav className="toc">{blocksOf("pro").map(chapter)}</nav>
+            {pin("culture", "Pragmática y cultura", "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18")}
           </div>
 
           <div className="nav-group">
             <span className="nav-group-label">Pronunciación y escucha</span>
             <nav className="toc">{blocksOf("sound").map(chapter)}</nav>
             {pin("shadowing", "Shadowing", "M3 12h2l2-6 4 12 3-9 2 3h5")}
+            {pin("listening", "Comprensión oral", "M4 14v-2a8 8 0 0 1 16 0v2 M4 14h3v6H4z M17 14h3v6h-3z")}
           </div>
 
           <div className="nav-group">
-            <span className="nav-group-label">Lectura y literatura</span>
+            <span className="nav-group-label">Lectura y escritura</span>
+            {pin("reading", "Lectura graduada", "M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z M20 5h-7 M20 5v13h-6")}
             <nav className="toc">{blocksOf("reading").map(chapter)}</nav>
+            {pin("writing", "Taller de escritura", "M4 20l4-1 11-11-3-3L5 16z M14 6l3 3")}
             {pin("literature", "Literatura anglosajona", "M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z M12 6v13.5")}
           </div>
 

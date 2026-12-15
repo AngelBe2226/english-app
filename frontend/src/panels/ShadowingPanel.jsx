@@ -3,6 +3,7 @@ import { SHADOWING } from "../data/shadowing";
 import { playTexts, stopAll, unlockAudio } from "../audio/player";
 import { useProgress } from "../progress";
 import { SpeakerIcon } from "../components/SpeakButton";
+import SpeechCheck from "../components/SpeechCheck";
 
 // Shadowing: escuchar una frase → pausa del mismo largo → repetirla en voz
 // alta. Modo guiado (todo el pasaje con pausas) o frase a frase. Opcional:
@@ -173,8 +174,10 @@ function Drill({ passage, onBack, done, onDone }) {
               <SpeakerIcon />
             </button>
             <span className="shadow-text">{line}</span>
-            {i === active && phase && (
+            {i === active && phase ? (
               <span className="shadow-cue">{phase === "listen" ? "escucha" : "¡repite!"}</span>
+            ) : (
+              <SpeechCheck text={line} compact />
             )}
           </li>
         ))}

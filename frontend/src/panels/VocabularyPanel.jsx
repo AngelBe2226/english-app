@@ -36,7 +36,7 @@ export default function VocabularyPanel() {
 }
 
 function Themes() {
-  const { getVal, setVal } = useProgress();
+  const { getVal, setVal, delVal } = useProgress();
   const [themeId, setThemeId] = useState(THEMES[0].id);
   const [level, setLevel] = useState("Todos");
   const [hide, setHide] = useState(false);
@@ -98,7 +98,7 @@ function Themes() {
                   {ex} <SpeakButton text={ex} title="Escuchar el ejemplo" className="ex-speak" />
                 </p>
               )}
-              <button className="vocab-mark" onClick={() => setVal("vk:" + en, isKnown ? null : "1")}>
+              <button className="vocab-mark" onClick={() => (isKnown ? delVal("vk:" + en) : setVal("vk:" + en, "1"))}>
                 {isKnown ? "✓ La sé" : "Marcar como sabida"}
               </button>
             </li>

@@ -23,12 +23,33 @@ const { MODALS } = await import(path.join(SRC, "data/modals.js"));
 const { SHADOWING } = await import(path.join(SRC, "data/shadowing.js"));
 const { LITERATURE } = await import(path.join(SRC, "data/literature.js"));
 const { filledQuestion } = await import(path.join(SRC, "quizText.js"));
+const { LISTENING } = await import(path.join(SRC, "data/listening.js"));
+const { READING } = await import(path.join(SRC, "data/reading.js"));
+const V = await import(path.join(SRC, "data/vocabulary.js"));
+const GUIDES = [
+  (await import(path.join(SRC, "data/writing.js"))).WRITING,
+  (await import(path.join(SRC, "data/tenses.js"))).TENSES,
+  (await import(path.join(SRC, "data/culture.js"))).CULTURE,
+];
+
+// Textos en inglés que suenan dentro de unos apuntes (Lesson.jsx).
+function lessonTexts(lesson) {
+  const out = [];
+  for (const it of lesson || []) {
+    if (it.scene) out.push(...it.scene.lines.map((l) => l.en));
+    if (it.uses) for (const u of it.uses) out.push(...(u.ex || []));
+    if (it.model) out.push(...it.model.parts.map((p) => p.text.replace(/<[^>]*>/g, "")));
+    if (it.cards) for (const c of it.cards) if (c.ex) out.push(c.ex);
+    if (it.phrases) out.push(...it.phrases.items.map(([en]) => en));
+  }
+  return out;
+}
 
 // Archivos de los que sale el audio: si no cambian, no hay nada nuevo.
 export function inputFiles() {
   const list = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".json")).map((f) => path.join(CONTENT, f));
   for (const f of fs.readdirSync(LEX)) list.push(path.join(LEX, f));
-  for (const f of ["data/vocab.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
+  for (const f of ["data/vocab.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "data/listening.js", "data/reading.js", "data/vocabulary.js", "data/writing.js", "data/tenses.js", "data/culture.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
   return list.sort();
 }
 
@@ -60,6 +81,7 @@ export function collect() {
       for (const t of s.translate || []) add(t.en, 1, "sentence"), wordSources.push(t.en);
       for (const it of s.analysis?.items || []) wordSources.push((it.parts || []).map((p) => p.t).join(" "));
       if (s.produce?.model) wordSources.push(s.produce.model);
+      for (const t of lessonTexts(s.lesson)) add(t, 1, "sentence"), wordSources.push(t);
       // Ejercicio respondido: la frase completa con la respuesta en su hueco.
       for (const q of s.quiz || []) {
         const sp = filledQuestion(q).speech;
@@ -68,6 +90,19 @@ export function collect() {
     }
   }
   for (const v of VOCAB) add(v.en, 1, "sentence");
+  for (const it of [...LISTENING, ...READING]) {
+    for (const l of it.lines) add(l.en, 1, "sentence"), wordSources.push(l.en);
+    for (const q of it.quiz) { const sp = filledQuestion(q).speech; if (sp) add(sp, 1, "sentence"); }
+  }
+  for (const g of GUIDES)
+    for (const t of g.topics) {
+      for (const x of lessonTexts(t.lesson)) add(x, 1, "sentence"), wordSources.push(x);
+      for (const q of t.quiz || []) { const sp = filledQuestion(q).speech; if (sp) add(sp, 1, "sentence"); }
+    }
+  for (const th of V.THEMES)
+    for (const [en, , , ex] of th.words) add(en.replace(/\s*\/\s*/g, ", "), 1, "sentence"), ex && (add(ex, 1, "sentence"), wordSources.push(ex));
+  for (const c of V.COLLOCATIONS) for (const [en] of c.items) add(en, 1, "sentence");
+  for (const g of V.PHRASAL) for (const [, , ex] of g.items) add(ex, 1, "sentence"), wordSources.push(ex);
   for (const p of SHADOWING) for (const l of p.lines) add(l, 1, "sentence"), wordSources.push(l);
   for (const w of LITERATURE)
     for (const t of w.text) if (t !== "…") add(t.replace(/^[A-Z]+:\s*/, ""), 1, "sentence"), wordSources.push(t);

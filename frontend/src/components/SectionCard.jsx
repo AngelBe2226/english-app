@@ -10,6 +10,7 @@ import Analysis from "./Analysis";
 import SpeakButton from "./SpeakButton";
 import HighlightButton from "./HighlightButton";
 import Lesson from "./Lesson";
+import SpeechCheck from "./SpeechCheck";
 import { useProgress } from "../progress";
 
 // Etiqueta que se muestra en cada tipo de nota (excepción / énfasis / truco).
@@ -93,6 +94,7 @@ export default function SectionCard({ section }) {
               <HighlightButton id={`hl:${section.idx}-ex${i}`} label="ejemplo destacado" />
               <EnText className="ex-en" html={ex.en} />
               <SpeakButton text={ex.en} title="Escuchar el ejemplo" className="ex-speak" />
+              {section.idx.startsWith("14.") && <SpeechCheck text={ex.en} compact />}
               {ex.es && <span className="ex-es">{ex.es}</span>}
             </li>
           ))}

@@ -17,11 +17,19 @@ import VerbsPanel from "./panels/VerbsPanel";
 import RoutePanel from "./panels/RoutePanel";
 import ShadowingPanel from "./panels/ShadowingPanel";
 import LiteraturePanel from "./panels/LiteraturePanel";
+import ComprehensionPanel from "./panels/ComprehensionPanel";
+import VocabularyPanel from "./panels/VocabularyPanel";
+import GuidePanel from "./panels/GuidePanel";
+import { LISTENING } from "./data/listening";
+import { READING } from "./data/reading";
+import { WRITING } from "./data/writing";
+import { TENSES } from "./data/tenses";
+import { CULTURE } from "./data/culture";
 import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState } from "./components/StateViews";
 
 // Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature"]);
+const PANELS = new Set(["home", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture"]);
 const PANEL_TITLES = {
   home: "Inicio",
   highlights: "Destacados",
@@ -33,6 +41,12 @@ const PANEL_TITLES = {
   route: "Recorrido",
   shadowing: "Shadowing",
   literature: "Literatura",
+  listening: "Comprensión oral",
+  reading: "Lectura graduada",
+  vocabulary: "Vocabulario",
+  writing: "Taller de escritura",
+  tenses: "Tiempos verbales",
+  culture: "Pragmática y cultura",
 };
 
 // Los capítulos muestran un epígrafe cada vez: se pide a la página del
@@ -252,6 +266,18 @@ export default function App() {
           <ShadowingPanel />
         ) : current === "literature" ? (
           <LiteraturePanel />
+        ) : current === "listening" ? (
+          <ComprehensionPanel items={LISTENING} mode="listen" intro="Diálogos y anuncios en <b>inglés americano</b>, de A1 a C1. Escucha sin leer, responde y solo después mira la transcripción. Si te cuesta, ponlo en <b>lento</b>." />
+        ) : current === "reading" ? (
+          <ComprehensionPanel items={READING} mode="read" intro="Textos graduados de A1 a C1: avisos, emails, reseñas, artículos y opinión. Toca cualquier palabra para ver su significado y responde las preguntas." />
+        ) : current === "vocabulary" ? (
+          <VocabularyPanel />
+        ) : current === "writing" ? (
+          <GuidePanel guide={WRITING} storeKey="writing" />
+        ) : current === "tenses" ? (
+          <GuidePanel guide={TENSES} storeKey="tenses" />
+        ) : current === "culture" ? (
+          <GuidePanel guide={CULTURE} storeKey="culture" />
         ) : current === "route" ? (
           <RoutePanel onSelectBlock={go} onGoToSection={goToSection} />
         ) : current === "verbs" ? (
