@@ -2546,6 +2546,66 @@
             "Las acentuadas tienen vocal plena.",
             "Aparece en cualquier posición átona."
           ]
+        },
+        {
+          "id": "b14-s9q5",
+          "question": "5. ¿Qué palabra se transcribe /ˈkʌmftəbəl/?",
+          "options": [
+            "comfortable",
+            "computer",
+            "countable"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "La /ə/ y la «t» casi muda: com-f-ta-ble.",
+            "computer = /kəmˈpjuːtər/.",
+            "countable = /ˈkaʊntəbəl/."
+          ]
+        },
+        {
+          "id": "b14-s9q6",
+          "question": "6. ¿Qué sonido representa /ʃ/?",
+          "options": [
+            "sh, como en «she»",
+            "ch, como en «chair»",
+            "s, como en «see»"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/ʃ/ = she, shop, sure.",
+            "«ch» es /tʃ/.",
+            "«s» es /s/."
+          ]
+        },
+        {
+          "id": "b14-s9q7",
+          "question": "7. En /dʒɒb/ (job), /dʒ/ suena como…",
+          "options": [
+            "la j inglesa de «job» (como «y» fuerte)",
+            "la j española",
+            "la h de «hotel»"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/dʒ/ = job, age, juice.",
+            "La j española no existe en inglés.",
+            "Eso es /h/."
+          ]
+        },
+        {
+          "id": "b14-s9q8",
+          "question": "8. ¿Qué símbolo corresponde a la vocal de «cat»?",
+          "options": [
+            "/æ/",
+            "/ʌ/",
+            "/ɑː/"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/æ/ = entre a y e, boca abierta.",
+            "/ʌ/ es la de «cup».",
+            "/ɑː/ es la de «car»."
+          ]
         }
       ],
       "produce": {
@@ -2694,6 +2754,81 @@
             "chip /tʃɪp/.",
             "Barco = ship /ʃɪp/.",
             "Oveja = sheep."
+          ]
+        },
+        {
+          "id": "b14-s10q4",
+          "question": "4. ¿Qué par se diferencia en /b/ y /v/?",
+          "options": [
+            "berry – very",
+            "ship – chip",
+            "full – fool"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Labios juntos (b) frente a dientes sobre el labio (v).",
+            "/ʃ/ – /tʃ/.",
+            "Vocal corta y larga."
+          ]
+        },
+        {
+          "id": "b14-s10q5",
+          "question": "5. «I need a new van» con /b/ diría…",
+          "options": [
+            "ban (prohibición)",
+            "fan",
+            "pan"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "ban /bæn/ = prohibición: cambia el sentido.",
+            "fan empieza por /f/.",
+            "pan empieza por /p/."
+          ]
+        },
+        {
+          "id": "b14-s10q6",
+          "question": "6. ¿Qué palabra tiene /ŋ/ al final?",
+          "options": [
+            "thing",
+            "thin",
+            "think"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "thing termina en el sonido nasal /ŋ/, sin «g» fuerte.",
+            "thin termina en /n/.",
+            "think termina en /ŋk/: la /k/ suena."
+          ]
+        },
+        {
+          "id": "b14-s10q7",
+          "question": "7. «Please fill in the form» frente a «I feel fine»: fill tiene…",
+          "options": [
+            "/ɪ/ corta",
+            "/iː/ larga",
+            "la misma vocal que feel"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "fill = /fɪl/.",
+            "Esa es la de feel.",
+            "Son vocales distintas: es un par mínimo."
+          ]
+        },
+        {
+          "id": "b14-s10q8",
+          "question": "8. ¿Qué par se diferencia en /d/ y /ð/?",
+          "options": [
+            "day – they",
+            "dough – go",
+            "dead – bed"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/d/ con la lengua arriba; /ð/ entre los dientes.",
+            "Se diferencian en /d/ y /g/.",
+            "Se diferencian en /d/ y /b/."
           ]
         }
       ],
@@ -2850,6 +2985,66 @@
             "Así es «photograph».",
             "No."
           ]
+        },
+        {
+          "id": "b14-s11q5",
+          "question": "5. ¿Cómo se acentúa «hotel»?",
+          "options": [
+            "ho-TEL",
+            "HO-tel",
+            "Igual en las dos sílabas"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Excepción a la regla de los sustantivos: acento final.",
+            "Error típico.",
+            "Toda palabra tiene una sílaba fuerte."
+          ]
+        },
+        {
+          "id": "b14-s11q6",
+          "question": "6. ¿Cómo se acentúa «employee»?",
+          "options": [
+            "employ-EE",
+            "em-PLOY-ee",
+            "EM-ploy-ee"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "-ee lleva el acento.",
+            "Así se acentúa employ.",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s11q7",
+          "question": "7. ¿Cómo se acentúa «economic»?",
+          "options": [
+            "eco-NOM-ic",
+            "e-CON-o-mic",
+            "E-co-nom-ic"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "-ic acentúa la sílaba anterior.",
+            "Así es «economy».",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s11q8",
+          "question": "8. «to present» (verbo) se acentúa…",
+          "options": [
+            "pre-SENT",
+            "PRE-sent",
+            "Igual que el sustantivo"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Verbo de dos sílabas: segunda.",
+            "Así es el sustantivo (regalo).",
+            "Cambia según la categoría."
+          ]
         }
       ],
       "produce": {
@@ -2998,6 +3193,81 @@
             "Así es el español.",
             "No."
           ]
+        },
+        {
+          "id": "b14-s12q4",
+          "question": "4. ¿Cuál se pronuncia débil en una frase normal?",
+          "options": [
+            "to",
+            "book",
+            "Friday"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Las preposiciones van débiles: /tə/.",
+            "book es palabra de contenido.",
+            "Friday es palabra de contenido."
+          ]
+        },
+        {
+          "id": "b14-s12q5",
+          "question": "5. «I DIDN'T say she stole it»: el acento en DIDN'T expresa…",
+          "options": [
+            "que lo niegas con fuerza",
+            "que fue otra persona",
+            "que fue otra cosa"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Acento contrastivo en la negación.",
+            "Para eso se acentúa I.",
+            "Para eso se acentúa it."
+          ]
+        },
+        {
+          "id": "b14-s12q6",
+          "question": "6. Al hablar en inglés con ritmo silábico (como en español)…",
+          "options": [
+            "suenas robótico y cuesta más entenderte",
+            "suenas más claro",
+            "suenas más formal"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "El inglés espera sílabas fuertes y débiles.",
+            "Ocurre lo contrario.",
+            "No tiene que ver con el registro."
+          ]
+        },
+        {
+          "id": "b14-s12q7",
+          "question": "7. En «Can you SEND me the INVOICE?», can y you suenan…",
+          "options": [
+            "rápidos y débiles",
+            "fuertes",
+            "con pausa"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Son palabras gramaticales: se comprimen.",
+            "Las fuertes son send e invoice.",
+            "No hay pausa entre ellas."
+          ]
+        },
+        {
+          "id": "b14-s12q8",
+          "question": "8. ¿Qué palabra se acentúa en «Where's the LIFT?»",
+          "options": [
+            "lift",
+            "the",
+            "is"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Es la información nueva.",
+            "El artículo es débil.",
+            "Is está contraído y débil."
+          ]
         }
       ],
       "produce": {
@@ -3145,6 +3415,81 @@
           "explain": [
             "Con entonación ascendente pide repetición.",
             "Para disculparse se baja.",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s13q4",
+          "question": "4. «Could you sign here, please?» termina normalmente…",
+          "options": [
+            "subiendo",
+            "bajando",
+            "plana"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Petición cortés: sube.",
+            "Bajar sonaría a orden.",
+            "Plana suena seca."
+          ]
+        },
+        {
+          "id": "b14-s13q5",
+          "question": "5. En «Tea, coffee, or juice?» la melodía es…",
+          "options": [
+            "sube, sube, baja",
+            "baja, baja, sube",
+            "plana"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Los elementos suben y el último baja.",
+            "Al revés.",
+            "Sonaría aburrido."
+          ]
+        },
+        {
+          "id": "b14-s13q6",
+          "question": "6. «It's lovely, isn't it?» bajando significa…",
+          "options": [
+            "buscas confirmación, estás seguro",
+            "haces una pregunta real",
+            "estás enfadado"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Tag bajando = confirmar.",
+            "Subiendo = pregunta real.",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s13q7",
+          "question": "7. «Your room is ready.» termina…",
+          "options": [
+            "bajando",
+            "subiendo",
+            "con tono de pregunta"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Afirmación: baja.",
+            "Sonaría a pregunta.",
+            "No es una pregunta."
+          ]
+        },
+        {
+          "id": "b14-s13q8",
+          "question": "8. Un «Thank you» muy plano puede sonar…",
+          "options": [
+            "seco o irónico",
+            "muy educado",
+            "formal"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "La melodía transmite la amabilidad.",
+            "Sin melodía pierde calidez.",
             "No."
           ]
         }
