@@ -15,6 +15,50 @@
       "title": "do so / do it / do that",
       "level": "B2",
       "rule": "Para no repetir un verbo y su complemento ya mencionados se usa un sustituto: <b>do so</b> (formal, escrito, registro cuidado), <b>do it</b> (una acción concreta y específica ya identificada) o <b>do that</b> (con énfasis, sorpresa o cierta distancia). Los tres sustituyen a <b>toda la frase verbal</b> anterior y evitan la repetición, que en inglés suena torpe.",
+      "lesson": [
+        {
+          "def": "Para no repetir un verbo y su complemento se usa un <b>sustituto</b>. Cada uno tiene su matiz y registro."
+        },
+        {
+          "table": {
+            "head": [
+              "Sustituto",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "do so",
+                "formal, escrito",
+                "Guests may cancel. Those who <b>do so</b> after 6 p.m. will be charged."
+              ],
+              [
+                "do it",
+                "acción concreta ya identificada",
+                "— Can you fix the AC? — I'll <b>do it</b> now."
+              ],
+              [
+                "do that",
+                "acción concreta, con énfasis o contraste",
+                "— I'll call him. — No, don't <b>do that</b>."
+              ],
+              [
+                "do",
+                "solo el auxiliar (informal)",
+                "— Will you call him? — I might <b>do</b>. (R. U.)"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "16.7",
+              "label": "Auxiliares en respuestas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She asked me to sign the contract, and I <b class=\"hl\">did so</b> immediately.",
@@ -229,6 +273,50 @@
       "title": "so do I / neither do I / nor",
       "level": "B1",
       "rule": "Sirven para expresar <b>acuerdo</b> o añadir información sin repetir el verbo. En afirmativo: <b>so + auxiliar + sujeto</b> ('yo también': So do I, So can he). En negativo: <b>neither/nor + auxiliar + sujeto</b> ('yo tampoco': Neither do I). Fíjate en dos cosas: el <b>orden invertido</b> (auxiliar antes del sujeto) y que el auxiliar <b>copia el tiempo</b> de la frase anterior.",
+      "lesson": [
+        {
+          "def": "<b>so / neither / nor + auxiliar + sujeto</b> añaden a alguien a lo dicho sin repetir el verbo."
+        },
+        {
+          "table": {
+            "head": [
+              "Primera frase",
+              "Añadido"
+            ],
+            "rows": [
+              [
+                "Anna speaks French,",
+                "and <b>so does</b> Tom."
+              ],
+              [
+                "The bar is closed,",
+                "and <b>so is</b> the pool."
+              ],
+              [
+                "I can't come,",
+                "and <b>neither can</b> Laura."
+              ],
+              [
+                "We didn't know,",
+                "<b>nor did</b> the manager."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Tras <i>neither / nor</i> el verbo va en <b>afirmativa</b>: <i>Neither <b>can</b> I</i> (✗ <i>Neither can't I</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "7.7",
+              "label": "So do I / Neither do I"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"I love this resort.\" \"<b class=\"hl\">So do I</b>.\"",
@@ -443,6 +531,58 @@
       "title": "I think so / I hope not",
       "level": "B1",
       "rule": "Tras verbos de opinión o expectativa (think, believe, hope, suppose, guess, expect, be afraid) se usa <b>so</b> para no repetir una idea afirmativa ya dicha (Is it available? — I think <b>so</b>) y <b>not</b> para la negativa (I'm afraid <b>not</b>; I hope <b>not</b>). Con think/believe la negativa suele hacerse en el verbo: <b>I don't think so</b>. Nunca se repite la frase entera ni se dice 'I think yes'.",
+      "lesson": [
+        {
+          "def": "Tras verbos de opinión, <b>so</b> sustituye a una frase afirmativa y <b>not</b> a una negativa."
+        },
+        {
+          "table": {
+            "head": [
+              "Pregunta",
+              "Sí",
+              "No"
+            ],
+            "rows": [
+              [
+                "Is it available?",
+                "I <b>think so</b>.",
+                "I <b>don't think so</b>."
+              ],
+              [
+                "Will it rain?",
+                "I <b>hope so</b>.",
+                "I <b>hope not</b>."
+              ],
+              [
+                "Is it too late?",
+                "I'm <b>afraid so</b>.",
+                "I'm <b>afraid not</b>."
+              ],
+              [
+                "Is he coming?",
+                "I <b>suppose so</b>.",
+                "I <b>suppose not</b>. / I don't suppose so."
+              ],
+              [
+                "Did they pay?",
+                "I <b>believe so</b>.",
+                "I <b>don't believe so</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>hope</i> y <i>be afraid</i> forman la negativa con <i>not</i>: <i>I <b>hope not</b></i> (✗ <i>I don't hope so</i>)."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "<i>I'm afraid so / not</i> = lo siento, pero sí / no. Perfecto para dar malas noticias con suavidad."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "\"Is the suite available?\" \"I <b class=\"hl\">think so</b>.\"",
@@ -653,6 +793,48 @@
       "title": "one / ones",
       "level": "A2",
       "rule": "<b>one</b> (singular) y <b>ones</b> (plural) sustituyen a un sustantivo <b>contable</b> ya mencionado para no repetirlo (Which room? — The <b>one</b> with the sea view; the clean <b>ones</b>). Aparecen con this/that, which, the o un adjetivo delante. Con sustantivos <b>incontables</b> no se usan: se omite el nombre o se repite (some water → some).",
+      "lesson": [
+        {
+          "def": "<b>one / ones</b> sustituyen a un sustantivo <b>contable</b> ya mencionado."
+        },
+        {
+          "table": {
+            "head": [
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "the one + descripción",
+                "Which room? — <b>The one</b> with the sea view."
+              ],
+              [
+                "adj. + one(s)",
+                "I'd like a bigger <b>one</b>. · The clean <b>ones</b>."
+              ],
+              [
+                "this / that one",
+                "I'll take <b>this one</b>."
+              ],
+              [
+                "which one(s)?",
+                "<b>Which one</b> do you prefer?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No con incontables: <i>✗ I prefer the white one wine</i> / <i>✗ I'll have the cold one</i> (water) → <i>I'll have cold water / the cold water</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Un adjetivo no puede ir solo: <i>✗ I want the big</i> → <i>I want the big <b>one</b></i>."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "\"Which room do you prefer?\" \"The <b class=\"hl\">one</b> with the sea view.\"",
@@ -863,6 +1045,50 @@
       "title": "Elipsis (omitir lo repetido)",
       "level": "B2",
       "rule": "El inglés <b>omite</b> las palabras que se sobreentienden, sobre todo tras conjunciones (and, but, or) y tras un auxiliar o el <b>to</b>. Se conserva solo la <b>palabra clave</b> (el auxiliar, el 'to') y se elimina el resto (Have you booked? — Yes, I <b>have</b>; if you want <b>to</b>). Abajo, entre paréntesis y resaltado, lo que se <b>omite</b>. Es lo que da agilidad y evita repetir.",
+      "lesson": [
+        {
+          "def": "La <b>elipsis</b> omite lo que ya se entiende. Queda solo la palabra clave: el auxiliar o <i>to</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Tras auxiliar",
+                "I haven't finished, but Tom <b>has</b>."
+              ],
+              [
+                "Tras to",
+                "— Would you like to come? — I'd love <b>to</b>."
+              ],
+              [
+                "Tras modal",
+                "— Can you help? — Of course I <b>can</b>."
+              ],
+              [
+                "Al principio (informal)",
+                "(Do you) Want a coffee? · (I'll) See you later."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No repitas el verbo entero: <i>— Are you coming? — Yes, I'm <b>coming</b></i> suena pesado; lo natural es <i>Yes, I <b>am</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "16.8",
+              "label": "Elipsis tras conjunciones"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I'll help if you want me to <b class=\"hl\">(help)</b>.",
@@ -1073,6 +1299,55 @@
       "title": "Sustitución con 'the same' y 'such'",
       "level": "B2",
       "rule": "Otras formas de evitar repetir. <b>the same</b> = 'lo mismo' (I'll have the same; She said the same). <b>do the same</b> = hacer lo mismo. <b>such</b> retoma una idea ya dicha con el sentido de 'de ese tipo' (We had a delay, and such problems are rare = problemas <i>así</i>). También <b>the former / the latter</b> sustituyen a 'el primero / el segundo' de dos elementos ya mencionados. Son recursos de cohesión que dan fluidez y elegancia al texto.",
+      "lesson": [
+        {
+          "def": "<b>the same</b> y <b>such</b> retoman algo ya dicho sin repetirlo."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "the same",
+                "lo mismo",
+                "I'll have <b>the same</b>, please."
+              ],
+              [
+                "do the same",
+                "hacer lo mismo",
+                "If he leaves early, I'll <b>do the same</b>."
+              ],
+              [
+                "same here (informal)",
+                "yo igual",
+                "— I'm exhausted. — <b>Same here</b>."
+              ],
+              [
+                "such (formal)",
+                "tal, ese tipo de",
+                "<b>Such</b> requests must be made in writing."
+              ],
+              [
+                "as such",
+                "como tal",
+                "It isn't a suite <b>as such</b>, but it's big."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "16.1",
+              "label": "do so / do it"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"I'll have the salmon.\" \"I'll have <b class=\"hl\">the same</b>.\"",
@@ -1258,6 +1533,60 @@
       "title": "Sustitución con auxiliares en respuestas",
       "level": "B1",
       "rule": "Para no repetir todo el verbo, el inglés responde con el <b>auxiliar</b> solo. En respuestas cortas (Yes/No) se repite el auxiliar de la pregunta: 'Do you…?' → 'Yes, I <b>do</b>'; 'Have you…?' → 'No, I <b>haven't</b>'; 'Can she…?' → 'Yes, she <b>can</b>'. También sustituye tras 'I think', 'I hope', 'probably': 'Will it work?' → 'It <b>might</b>'. El auxiliar carga con el tiempo y la persona, evitando repetir el verbo principal.",
+      "lesson": [
+        {
+          "def": "En respuestas cortas se repite <b>solo el auxiliar</b> de la pregunta, no el verbo entero."
+        },
+        {
+          "table": {
+            "head": [
+              "Pregunta",
+              "Sí",
+              "No"
+            ],
+            "rows": [
+              [
+                "Do you have a reservation?",
+                "Yes, I <b>do</b>.",
+                "No, I <b>don't</b>."
+              ],
+              [
+                "Is it included?",
+                "Yes, it <b>is</b>.",
+                "No, it <b>isn't</b>."
+              ],
+              [
+                "Have you checked out?",
+                "Yes, we <b>have</b>.",
+                "No, we <b>haven't</b>."
+              ],
+              [
+                "Can I pay later?",
+                "Yes, you <b>can</b>.",
+                "No, I'm afraid you <b>can't</b>."
+              ],
+              [
+                "Did she call?",
+                "Yes, she <b>did</b>.",
+                "No, she <b>didn't</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Un <i>Yes</i> o <i>No</i> a secas puede sonar seco. La respuesta corta con auxiliar suena más natural y educada."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.8",
+              "label": "Question tags"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"Do you have a reservation?\" \"Yes, I <b class=\"hl\">do</b>.\"",
@@ -1443,6 +1772,53 @@
       "title": "Elipsis tras conjunciones y en comparativas",
       "level": "B2",
       "rule": "Cuando dos partes de la frase comparten elementos, el inglés <b>omite lo repetido</b> tras <b>and</b>, <b>but</b>, <b>or</b> y en comparaciones. Se puede omitir el sujeto ('She smiled and Ø waved'), el auxiliar ('I have finished and Ø gone home' con cuidado), o el verbo en comparativas ('She works harder than he does / than he Ø'). También en respuestas y listas. La clave: solo se omite lo que el oyente puede <b>reconstruir sin ambigüedad</b>.",
+      "lesson": [
+        {
+          "def": "Cuando dos partes comparten elementos, se omite lo repetido tras <b>and / but / or</b> y en comparaciones."
+        },
+        {
+          "table": {
+            "head": [
+              "Completa",
+              "Con elipsis"
+            ],
+            "rows": [
+              [
+                "She smiled and she waved.",
+                "She smiled and Ø waved."
+              ],
+              [
+                "I can come today or I can come tomorrow.",
+                "I can come today or Ø tomorrow."
+              ],
+              [
+                "He earns more than I earn.",
+                "He earns more than I <b>do</b>."
+              ],
+              [
+                "The suite is bigger than the double room is.",
+                "The suite is bigger than the double room."
+              ],
+              [
+                "Some guests prefer tea and some guests prefer coffee.",
+                "Some prefer tea, others Ø coffee."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.11",
+              "label": "Comparativas"
+            },
+            {
+              "idx": "16.5",
+              "label": "Elipsis"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She greeted the guests and <b class=\"hl\">Ø</b> showed them their room.",

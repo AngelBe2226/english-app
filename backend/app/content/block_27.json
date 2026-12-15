@@ -19,6 +19,32 @@
       "title": "Una nota de bienvenida (A2)",
       "level": "A2",
       "rule": "<b class=\"hl\">Estrategia:</b> en textos cortos y prácticos (notas, carteles, emails), busca primero la <b>acción</b> que te piden y los <b>datos clave</b> (horas, lugares, teléfonos). No necesitas entender cada palabra.",
+      "lesson": [
+        {
+          "def": "En textos cortos y prácticos, la estrategia es <b>buscar</b>, no leer todo: la acción que te piden y los datos clave."
+        },
+        {
+          "list": [
+            "<b>Skimming</b>: un vistazo rápido para saber de qué trata (título, primera línea).",
+            "<b>Scanning</b>: buscar un dato concreto (hora, número, lugar) sin leer el resto.",
+            "Subraya los <b>imperativos</b> (please call, don't forget): son lo que tienes que hacer."
+          ]
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "No te detengas en palabras desconocidas si no impiden encontrar la información."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "27.2",
+              "label": "Siguiente lectura"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Welcome note in the room",
         "words": 95,
@@ -138,6 +164,49 @@
       "title": "Una reseña de un huésped (A2–B1)",
       "level": "A2–B1",
       "rule": "<b class=\"hl\">Estrategia:</b> en una reseña, distingue los <b>puntos positivos</b> de los <b>negativos</b> y fíjate en la <b>valoración global</b> (¿recomendaría volver?). Palabras como <i>but</i>, <i>however</i> o <i>although</i> marcan el cambio de tono.",
+      "lesson": [
+        {
+          "def": "En una reseña, separa lo <b>positivo</b> de lo <b>negativo</b> y busca la <b>valoración global</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Señal",
+              "Qué indica"
+            ],
+            "rows": [
+              [
+                "but, however, although",
+                "cambio de tono: viene lo contrario"
+              ],
+              [
+                "absolutely, amazing, spotless",
+                "muy positivo"
+              ],
+              [
+                "a bit, slightly, could be better",
+                "crítica suave"
+              ],
+              [
+                "disappointing, unacceptable",
+                "muy negativo"
+              ],
+              [
+                "would (not) recommend / come back",
+                "valoración final"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.5",
+              "label": "Conectores de contraste"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Online review — ★★★★☆",
         "words": 120,
@@ -261,6 +330,49 @@
       "title": "Un anuncio inmobiliario (B1)",
       "level": "B1",
       "rule": "<b class=\"hl\">Estrategia:</b> los anuncios usan lenguaje <b>persuasivo</b> y abreviado. Separa los <b>hechos</b> (tamaño, planta, precio) de los <b>adjetivos de venta</b> (stunning, cosy). Lee también lo que <i>no</i> dicen.",
+      "lesson": [
+        {
+          "def": "Los anuncios mezclan <b>hechos</b> con lenguaje de <b>venta</b>. Sepáralos y lee lo que no dicen."
+        },
+        {
+          "table": {
+            "head": [
+              "Dice",
+              "Puede significar"
+            ],
+            "rows": [
+              [
+                "cosy",
+                "pequeño"
+              ],
+              [
+                "full of character",
+                "antiguo, puede necesitar reformas"
+              ],
+              [
+                "vibrant area",
+                "zona ruidosa"
+              ],
+              [
+                "up-and-coming",
+                "barrio en transformación"
+              ],
+              [
+                "stunning views",
+                "hecho comprobable: ¿desde dónde?"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.4",
+              "label": "Vocabulario inmobiliario"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Property listing — for sale",
         "words": 130,
@@ -384,6 +496,47 @@
       "title": "Un email de reclamación (B1–B2)",
       "level": "B1–B2",
       "rule": "<b class=\"hl\">Estrategia:</b> en una queja formal, localiza (1) <b>qué pasó</b>, (2) <b>cómo se siente</b> el cliente y (3) <b>qué pide</b>. El tono suele ser cortés pero firme; aprende a leer la molestia 'entre líneas'.",
+      "lesson": [
+        {
+          "def": "En una reclamación, localiza tres cosas: <b>qué pasó</b>, <b>cómo se siente</b> el cliente y <b>qué pide</b>."
+        },
+        {
+          "model": {
+            "title": "Estructura típica de una queja",
+            "parts": [
+              {
+                "label": "Contexto",
+                "text": "I stayed at your hotel from 3 to 7 May…"
+              },
+              {
+                "label": "Problema",
+                "text": "Unfortunately, the air conditioning did not work…"
+              },
+              {
+                "label": "Consecuencia / emoción",
+                "text": "As a result, we were unable to sleep, which was very disappointing."
+              },
+              {
+                "label": "Petición",
+                "text": "I would therefore like a partial refund."
+              }
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "La cortesía no significa que esté contento: <i>I was rather surprised…</i> o <i>I would appreciate…</i> pueden esconder mucha molestia."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "26.3",
+              "label": "Gestión de quejas"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Email — subject: Disappointing stay (Booking #4471)",
         "words": 150,
@@ -513,6 +666,26 @@
       "title": "Tendencias en el turismo (B2)",
       "level": "B2",
       "rule": "<b class=\"hl\">Estrategia:</b> en un texto informativo, identifica la <b>idea principal</b> de cada párrafo y cómo se <b>conectan</b>. No te pierdas en los datos: busca la tesis y los ejemplos que la apoyan.",
+      "lesson": [
+        {
+          "def": "En un texto informativo, busca la <b>idea principal</b> de cada párrafo y cómo se conectan entre sí."
+        },
+        {
+          "list": [
+            "La <b>frase temática</b> suele ser la primera del párrafo.",
+            "Los datos y ejemplos <b>apoyan</b> la idea; no hace falta memorizarlos.",
+            "Fíjate en los conectores: <i>however</i> (giro), <i>as a result</i> (consecuencia), <i>for instance</i> (ejemplo)."
+          ]
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.4",
+              "label": "Conectores discursivos"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Article — The rise of 'slow travel'",
         "words": 165,
@@ -636,6 +809,45 @@
       "title": "El arte de la hospitalidad (B2–C1)",
       "level": "B2–C1",
       "rule": "<b class=\"hl\">Estrategia:</b> en un texto de opinión, separa el <b>hecho</b> de la <b>valoración</b> del autor, y detecta el <b>tono</b> (irónico, admirativo, crítico). Las ideas clave suelen ir al principio y al final de cada párrafo.",
+      "lesson": [
+        {
+          "def": "En un texto de opinión, separa los <b>hechos</b> de la <b>valoración</b> del autor y detecta el <b>tono</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Señal",
+              "Indica"
+            ],
+            "rows": [
+              [
+                "I believe, arguably, it seems to me",
+                "opinión"
+              ],
+              [
+                "admittedly, granted",
+                "concesión antes de contraargumentar"
+              ],
+              [
+                "so-called, supposedly",
+                "ironía o distancia"
+              ],
+              [
+                "remarkably, sadly, surprisingly",
+                "actitud del autor"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.8",
+              "label": "Suavizar (hedging)"
+            }
+          ]
+        }
+      ],
       "reading": {
         "title": "Opinion — What hospitality really means",
         "words": 180,

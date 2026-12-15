@@ -15,6 +15,76 @@
       "title": "Verbos regulares",
       "level": "A1",
       "rule": "Forman el pasado y el participio añadiendo <b>-ed</b> al infinitivo, y ambas formas son <b>iguales</b> (work → worked → worked). Tres ajustes ortográficos: acabado en <b>-e</b> solo añade -d (like → liked); <b>consonante + y</b> cambia a -ied (study → studied); y <b>consonante-vocal-consonante</b> con sílaba tónica final <b>dobla</b> la consonante (stop → stopped). En negativa y pregunta el pasado lo marca <b>did</b>, no el verbo.",
+      "lesson": [
+        {
+          "def": "Los <b>verbos regulares</b> forman el pasado y el participio con <b>-ed</b>. Las dos formas son iguales."
+        },
+        {
+          "table": {
+            "caption": "Ortografía",
+            "head": [
+              "Regla",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "General: + ed",
+                "work → work<b>ed</b> · clean → clean<b>ed</b>"
+              ],
+              [
+                "Acaba en -e: + d",
+                "like → like<b>d</b> · arrive → arrive<b>d</b>"
+              ],
+              [
+                "Consonante + y: -ied",
+                "try → tr<b>ied</b> · carry → carr<b>ied</b>"
+              ],
+              [
+                "Vocal + y: + ed",
+                "stay → stay<b>ed</b> · play → play<b>ed</b>"
+              ],
+              [
+                "CVC acentuada: dobla",
+                "stop → sto<b>pp</b>ed · plan → pla<b>nn</b>ed · (R. U.) travel → trave<b>ll</b>ed"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Pronunciación de -ed",
+            "head": [
+              "/t/",
+              "/d/",
+              "/ɪd/"
+            ],
+            "rows": [
+              [
+                "worked, booked, stopped, washed",
+                "called, arrived, played, cleaned",
+                "wanted, needed, waited, decided"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "-ed solo añade una <b>sílaba</b> tras t o d. <i>worked</i> = una sílaba (/wɜːrkt/), no «wor-ked»."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.2",
+              "label": "Irregulares"
+            },
+            {
+              "idx": "14.5",
+              "label": "Consonantes finales"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">confirmed</span> the booking yesterday.",
@@ -272,6 +342,63 @@
       "title": "Verbos irregulares — por grupos",
       "level": "A1",
       "rule": "No siguen la regla -ed y hay que <b>memorizarlos</b>, pero se agrupan por <b>patrón</b> para reducir el esfuerzo: las <b>tres formas iguales</b> (cut-cut-cut, put-put-put), <b>pasado y participio iguales</b> (buy-bought-bought, make-made-made), o las <b>tres distintas</b> (go-went-gone, drink-drank-drunk). La lista completa (74 verbos) está en el <b>Glosario §17.1</b>.",
+      "lesson": [
+        {
+          "def": "Los <b>irregulares</b> se memorizan, pero agruparlos por <b>patrón</b> reduce mucho el esfuerzo."
+        },
+        {
+          "table": {
+            "head": [
+              "Patrón",
+              "Ejemplos"
+            ],
+            "rows": [
+              [
+                "A-A-A (las tres iguales)",
+                "cut, put, let, set, cost, hit, shut, hurt"
+              ],
+              [
+                "A-B-B (pasado = participio)",
+                "buy-bought-bought · bring-brought · think-thought · pay-paid · say-said · sell-sold · tell-told · leave-left · send-sent · make-made"
+              ],
+              [
+                "A-B-A (participio = infinitivo)",
+                "come-came-come · become-became-become · run-ran-run"
+              ],
+              [
+                "A-B-C (las tres distintas)",
+                "go-went-gone · take-took-taken · write-wrote-written · see-saw-seen · eat-ate-eaten"
+              ],
+              [
+                "i-a-u",
+                "begin-began-begun · drink-drank-drunk · swim-swam-swum · ring-rang-rung"
+              ],
+              [
+                "-ew / -own",
+                "know-knew-known · fly-flew-flown · grow-grew-grown · throw-threw-thrown"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Aprende primero los 30 más frecuentes (be, have, do, go, get, make, say, take, come, see, know, give, find, think, tell…): cubren la mayoría de lo que oirás."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.1",
+              "label": "Regulares"
+            },
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b>Sin cambio:</b> hit-hit-hit, hurt-hurt-hurt, set-set-set, cost-cost-cost, let-let-let",
@@ -519,6 +646,82 @@
       "title": "Verbos auxiliares",
       "level": "A1",
       "rule": "<b>be, do, have</b> tienen doble vida: como <b>verbos principales</b> con significado propio (I have a car) y como <b>auxiliares</b> que forman tiempos, negativas y preguntas (I have finished; Do you know?). Los <b>modales</b> (can, will, must…) son siempre auxiliares. El auxiliar es el que 'carga' con la negación y con la inversión de la pregunta, no el verbo léxico.",
+      "lesson": [
+        {
+          "def": "<b>be, do, have</b> tienen doble vida: verbos principales con significado propio y <b>auxiliares</b> que forman tiempos, negativas y preguntas."
+        },
+        {
+          "table": {
+            "head": [
+              "Auxiliar",
+              "Forma",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "be",
+                "continuos y pasiva",
+                "She <b>is</b> working. · It <b>was</b> built in 1920."
+              ],
+              [
+                "do",
+                "preguntas y negativas en presente/pasado simple",
+                "<b>Do</b> you smoke? · I <b>didn't</b> see it."
+              ],
+              [
+                "have",
+                "tiempos perfectos",
+                "We <b>have</b> finished."
+              ],
+              [
+                "modales",
+                "matices",
+                "You <b>can</b> go. · It <b>might</b> rain."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Doble función",
+            "head": [
+              "Principal",
+              "Auxiliar"
+            ],
+            "rows": [
+              [
+                "I <b>have</b> a car. (tener)",
+                "I <b>have</b> seen it."
+              ],
+              [
+                "I <b>do</b> the dishes. (hacer)",
+                "<b>Do</b> you agree?"
+              ],
+              [
+                "She <b>is</b> a manager. (ser)",
+                "She <b>is</b> waiting."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "El auxiliar lleva el tiempo y la persona; el verbo principal no: <i>✗ Does she works?</i> → <i>Does she <b>work</b>?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.6",
+              "label": "Preguntas"
+            },
+            {
+              "idx": "5.7",
+              "label": "Negativas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <span class=\"r-verb\">am</span> working. (auxiliar, presente continuo) vs. I <span class=\"r-verb\">am</span> a manager. (verbo principal)",
@@ -741,6 +944,104 @@
       "title": "Phrasal verbs por frecuencia de uso",
       "level": "B1",
       "rule": "Son combinaciones de <b>verbo + partícula</b> (adverbio o preposición) con significado propio, a menudo distinto de sus partes (look after = cuidar; call off = cancelar). Pueden ser <b>separables</b> (el objeto va entre verbo y partícula, y si es pronombre es <b>obligatorio</b> ponerlo en medio: turn <b>it</b> off) o <b>inseparables</b> (el objeto va siempre después: look after them). Se aprenden mejor en contexto que por lógica.",
+      "lesson": [
+        {
+          "def": "Los <b>phrasal verbs</b> (verbo + partícula) tienen un significado propio, a menudo no deducible. Empieza por los más frecuentes."
+        },
+        {
+          "table": {
+            "head": [
+              "Phrasal verb",
+              "Significado",
+              "¿Separable?",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "pick up",
+                "recoger",
+                "sí",
+                "I'll <b>pick</b> you <b>up</b> at 8."
+              ],
+              [
+                "find out",
+                "averiguar",
+                "sí",
+                "Let me <b>find out</b>."
+              ],
+              [
+                "look for",
+                "buscar",
+                "no",
+                "I'm <b>looking for</b> the lift."
+              ],
+              [
+                "look after",
+                "cuidar",
+                "no",
+                "Who <b>looks after</b> the kids?"
+              ],
+              [
+                "turn on / off",
+                "encender / apagar",
+                "sí",
+                "<b>Turn</b> it <b>off</b>."
+              ],
+              [
+                "fill in",
+                "rellenar",
+                "sí",
+                "<b>Fill in</b> this form."
+              ],
+              [
+                "call off",
+                "cancelar",
+                "sí",
+                "They <b>called off</b> the meeting."
+              ],
+              [
+                "check in / out",
+                "registrarse / salir",
+                "intransitivo",
+                "Guests <b>check out</b> at 11."
+              ],
+              [
+                "get on (with)",
+                "llevarse bien",
+                "no",
+                "We <b>get on</b> well."
+              ],
+              [
+                "give up",
+                "dejar, rendirse",
+                "sí",
+                "Don't <b>give up</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Si el objeto es un <b>pronombre</b> y el verbo es separable, va en medio: <i>turn <b>it</b> off</i> (✗ turn off it)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.9",
+              "label": "Por partícula"
+            },
+            {
+              "idx": "5.10",
+              "label": "Separables"
+            },
+            {
+              "idx": "2.13",
+              "label": "De tres palabras"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Can you <span class=\"r-verb\">set up</span> a meeting for Thursday? / <span class=\"r-verb\">Set</span> it <span class=\"r-verb\">up</span> for 3pm. (separable)",
@@ -994,6 +1295,66 @@
       "title": "Gerundio vs. infinitivo",
       "level": "B1",
       "rule": "Cuando un verbo va seguido de otro, la segunda forma no es libre: unos exigen <b>-ing</b> (enjoy, avoid, suggest, finish, mind), otros <b>to + infinitivo</b> (want, decide, promise, agree, hope), y tras <b>preposición</b> siempre va -ing. Un grupo <b>cambia de significado</b> según cuál uses: stop <b>to do</b> (parar para hacer) ≠ stop <b>doing</b> (dejar de hacer); remember <b>to do</b> ≠ remember <b>doing</b>.",
+      "lesson": [
+        {
+          "def": "Cuando un verbo va seguido de otro, la segunda forma la decide el <b>primer verbo</b>: -ing, to + infinitivo o infinitivo sin to."
+        },
+        {
+          "table": {
+            "head": [
+              "+ -ing",
+              "+ to + infinitivo",
+              "+ objeto + to"
+            ],
+            "rows": [
+              [
+                "enjoy, avoid, finish",
+                "want, need, decide",
+                "ask, tell, want"
+              ],
+              [
+                "mind, suggest, recommend",
+                "hope, plan, promise",
+                "allow, advise, remind"
+              ],
+              [
+                "keep, consider, miss",
+                "agree, offer, refuse",
+                "expect, encourage, invite"
+              ],
+              [
+                "can't stand, don't mind",
+                "would like, afford, manage",
+                "help (+ to opcional)"
+              ]
+            ]
+          }
+        },
+        {
+          "list": [
+            "Tras <b>preposición</b>, siempre <b>-ing</b>: <i>interested in <b>working</b>, before <b>leaving</b></i>.",
+            "Como <b>sujeto</b>, -ing: <i><b>Smoking</b> is not allowed.</i>",
+            "<b>like, love, hate, prefer, start, begin</b> aceptan las dos sin gran cambio."
+          ]
+        },
+        {
+          "tip": {
+            "html": "<i>✗ I suggest you to book</i> → <i>I suggest <b>booking</b></i> / <i>I suggest (that) you <b>book</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.7",
+              "label": "Con cambio de significado"
+            },
+            {
+              "idx": "11.8",
+              "label": "Causativos y percepción"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">enjoys negotiating</span> with difficult clients. (+ -ing)",
@@ -1220,6 +1581,78 @@
       "title": "Verbos de estado vs. de acción",
       "level": "B1",
       "rule": "Los <b>state verbs</b> describen estados, no acciones, y normalmente <b>no se usan en continuo</b>: emoción (love, hate, want, prefer), pensamiento (know, believe, understand, mean), sentidos (see, hear, smell, taste), pertenencia (have, own, belong). Se dice 'I <b>know</b>' (no 'I am knowing'). Algunos cambian de significado: 'I'm <b>having</b> lunch' (acción = comer) vs 'I <b>have</b> a car' (estado = poseer); 'I'm <b>thinking</b> about it' (proceso) vs 'I <b>think</b> so' (opinión).",
+      "lesson": [
+        {
+          "def": "Los <b>verbos de estado</b> describen estados, no acciones, y normalmente <b>no</b> van en continuo."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Verbos"
+            ],
+            "rows": [
+              [
+                "Emoción y deseo",
+                "love, like, hate, want, need, prefer"
+              ],
+              [
+                "Mente",
+                "know, believe, understand, mean, remember, think (= opinar)"
+              ],
+              [
+                "Sentidos",
+                "see, hear, smell, taste, sound, seem"
+              ],
+              [
+                "Posesión y medida",
+                "have (= poseer), own, belong, cost, weigh, contain"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Algunos cambian de sentido en continuo",
+            "head": [
+              "Estado",
+              "Acción"
+            ],
+            "rows": [
+              [
+                "I <b>think</b> it's good. (opino)",
+                "I'm <b>thinking</b> about it. (pienso, reflexiono)"
+              ],
+              [
+                "She <b>has</b> a car. (posee)",
+                "She's <b>having</b> lunch. (come)"
+              ],
+              [
+                "It <b>tastes</b> great. (sabe)",
+                "He's <b>tasting</b> the wine. (prueba)"
+              ],
+              [
+                "I <b>see</b> what you mean. (entiendo)",
+                "I'm <b>seeing</b> a client at 5. (me reúno)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "El famoso <i>I'm lovin' it</i> es publicidad: rompe la regla a propósito."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.2",
+              "label": "Presente continuo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <b class=\"hl\">know</b> the answer. (no 'am knowing')",
@@ -1413,6 +1846,70 @@
       "title": "Gerundio o infinitivo con cambio de significado",
       "level": "B2",
       "rule": "Algunos verbos aceptan gerundio o infinitivo, pero <b>cambia el significado</b>. <b>stop + -ing</b> = dejar de hacer algo / <b>stop + to</b> = pararse para hacer algo. <b>remember + -ing</b> = recordar algo ya hecho / <b>remember + to</b> = acordarse de hacer algo. <b>try + -ing</b> = probar a / <b>try + to</b> = esforzarse por. <b>forget</b>, <b>regret</b> y <b>go on</b> siguen el mismo patrón: -ing mira al pasado, 'to' mira al futuro o al propósito.",
+      "lesson": [
+        {
+          "def": "Algunos verbos aceptan <b>-ing</b> o <b>to + infinitivo</b>, pero el <b>significado cambia</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbo",
+              "+ -ing",
+              "+ to + inf."
+            ],
+            "rows": [
+              [
+                "stop",
+                "dejar de: <i>I stopped <b>smoking</b>.</i>",
+                "parar para: <i>I stopped <b>to smoke</b>.</i>"
+              ],
+              [
+                "remember",
+                "recordar (lo hecho): <i>I remember <b>locking</b> it.</i>",
+                "acordarse de (hacer): <i>Remember <b>to lock</b> it.</i>"
+              ],
+              [
+                "forget",
+                "olvidar (lo hecho): <i>I'll never forget <b>meeting</b> her.</i>",
+                "olvidarse de: <i>Don't forget <b>to call</b>.</i>"
+              ],
+              [
+                "try",
+                "probar (a ver qué pasa): <i>Try <b>restarting</b> it.</i>",
+                "intentar (esfuerzo): <i>I tried <b>to open</b> it.</i>"
+              ],
+              [
+                "regret",
+                "arrepentirse: <i>I regret <b>saying</b> that.</i>",
+                "lamentar (anunciar): <i>We regret <b>to inform</b> you…</i>"
+              ],
+              [
+                "go on",
+                "seguir con lo mismo",
+                "pasar a otra cosa"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Regla de memoria: <b>-ing mira atrás</b> (algo ya hecho); <b>to mira adelante</b> (algo por hacer)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.5",
+              "label": "Gerundio vs infinitivo"
+            },
+            {
+              "idx": "9.13",
+              "label": "used to / be used to"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <b class=\"hl\">stopped taking</b> bookings by phone. (dejó de)",
@@ -1606,6 +2103,70 @@
       "title": "Verbos causativos y de percepción",
       "level": "B2",
       "rule": "Tras ciertos verbos, el segundo verbo va en <b>infinitivo SIN 'to'</b> o en <b>-ing</b>. Causativos: <b>make</b> y <b>let</b> + objeto + <b>infinitivo sin to</b> (make him wait, let her go); pero <b>get</b> + objeto + <b>to</b> (get him to sign). <b>help</b> admite ambas (help me carry / to carry). De percepción (see, hear, watch, feel): + objeto + infinitivo sin to (acción completa: I saw her leave) o + -ing (acción en curso: I saw her leaving). No pongas 'to' tras make/let/see/hear.",
+      "lesson": [
+        {
+          "def": "Tras los verbos <b>causativos</b> y de <b>percepción</b>, el segundo verbo va sin <i>to</i> o en <i>-ing</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbo",
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "make (obligar)",
+                "make + obj. + inf. sin to",
+                "They <b>made</b> us <b>wait</b>."
+              ],
+              [
+                "let (permitir)",
+                "let + obj. + inf. sin to",
+                "<b>Let</b> me <b>help</b> you."
+              ],
+              [
+                "get (conseguir que)",
+                "get + obj. + to + inf.",
+                "I <b>got</b> him <b>to sign</b>."
+              ],
+              [
+                "have (encargar)",
+                "have + obj. + inf. sin to",
+                "I'll <b>have</b> the porter <b>bring</b> it up."
+              ],
+              [
+                "help",
+                "help + obj. + (to) inf.",
+                "I <b>helped</b> her <b>(to) carry</b> it."
+              ],
+              [
+                "see / hear (acción completa)",
+                "+ inf. sin to",
+                "I <b>saw</b> him <b>leave</b>."
+              ],
+              [
+                "see / hear (en curso)",
+                "+ -ing",
+                "I <b>heard</b> someone <b>shouting</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "En pasiva, <i>make</i> recupera el <i>to</i>: <i>We were made <b>to</b> wait.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.7",
+              "label": "Causativa (have something done)"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The manager <b class=\"hl\">made</b> us <b class=\"hl\">wait</b> ten minutes.",
@@ -1799,6 +2360,75 @@
       "title": "Phrasal verbs por partícula (up / off / out / down)",
       "level": "B1",
       "rule": "Agrupar phrasal verbs por su <b>partícula</b> ayuda a intuir el sentido. <b>up</b> a menudo = completar o aumentar (fill up, set up, book up, speak up). <b>off</b> = separación o cancelación (call off, take off, drop off, put off). <b>out</b> = agotar, resolver o salir (run out, sort out, check out, hand out). <b>down</b> = reducir o anotar (write down, turn down, calm down, break down). No es una regla exacta, pero el patrón facilita recordarlos.",
+      "lesson": [
+        {
+          "def": "Cada <b>partícula</b> tiene tendencias de significado. Conocerlas te ayuda a adivinar phrasal verbs nuevos."
+        },
+        {
+          "table": {
+            "head": [
+              "Partícula",
+              "Idea",
+              "Ejemplos"
+            ],
+            "rows": [
+              [
+                "up",
+                "completar, aumentar, aparecer",
+                "fill up, book up, set up, speak up, show up"
+              ],
+              [
+                "off",
+                "separación, cancelar, empezar",
+                "call off, take off, drop off, set off"
+              ],
+              [
+                "out",
+                "fuera, terminar, descubrir",
+                "check out, run out, find out, sort out"
+              ],
+              [
+                "down",
+                "reducir, rechazar, anotar",
+                "cut down, turn down, write down, slow down"
+              ],
+              [
+                "on",
+                "continuar, activar",
+                "carry on, go on, turn on, hold on"
+              ],
+              [
+                "back",
+                "devolver, volver",
+                "call back, pay back, come back"
+              ],
+              [
+                "over",
+                "revisar, de principio a fin",
+                "look over, think over, take over"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "No siempre funciona (<i>make up</i> = inventar / reconciliarse), pero acierta muchas veces y ayuda a memorizar."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.4",
+              "label": "Por frecuencia"
+            },
+            {
+              "idx": "5.10",
+              "label": "Separables"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The hotel is fully <b class=\"hl\">booked up</b> for August.",

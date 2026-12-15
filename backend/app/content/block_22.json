@@ -27,6 +27,70 @@
       "title": "Saludar, presentarse y despedirse",
       "level": "A2–B1",
       "rule": "La función más frecuente y la primera impresión. El <b>registro</b> sube con la formalidad de la situación: de <b class=\"hl\">Hi, I'm…</b> (informal) a <b class=\"hl\">Good morning, my name is… — it's a pleasure to meet you.</b> (formal). Al despedirse, de <b class=\"hl\">Bye!</b> a <b class=\"hl\">It was a pleasure. I look forward to seeing you again.</b>. Elige el nivel según con quién hablas: un compañero, un huésped o un directivo.",
+      "lesson": [
+        {
+          "def": "Saludar y presentarse es la primera impresión. El <b>registro</b> sube con la formalidad."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Informal",
+              "Neutro",
+              "Formal"
+            ],
+            "rows": [
+              [
+                "Saludar",
+                "Hi! / Hey!",
+                "Hello. / Good morning.",
+                "Good morning, sir / madam."
+              ],
+              [
+                "Presentarse",
+                "I'm Ana.",
+                "My name is Ana.",
+                "Allow me to introduce myself…"
+              ],
+              [
+                "Presentar a otro",
+                "This is Tom.",
+                "I'd like you to meet Tom.",
+                "May I introduce Mr. Lee?"
+              ],
+              [
+                "Responder",
+                "Nice to meet you.",
+                "Pleased to meet you.",
+                "It's a pleasure to meet you."
+              ],
+              [
+                "Despedirse",
+                "See you! / Bye!",
+                "Have a nice day.",
+                "It was a pleasure. Have a safe journey."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>How do you do?</i> es muy formal y se responde con lo mismo, no explicando cómo estás. <i>How are you?</i> se responde breve: <i>Fine, thanks. And you?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "18.1",
+              "label": "Bienvenida en recepción"
+            },
+            {
+              "idx": "26.1",
+              "label": "Small talk"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Hi, I'm Ana. Nice to meet you.</b> (A2, informal)",
@@ -191,6 +255,86 @@
       "title": "Pedir y ofrecer (requests & offers)",
       "level": "A2–C1",
       "rule": "Pedir algo sube en cortesía cuanto más indirecto: <b class=\"hl\">Can you…?</b> (A2) → <b class=\"hl\">Could you…?</b> (B1) → <b class=\"hl\">Would you mind…?</b> (B2) → <b class=\"hl\">I was wondering if you might…</b> (C1). Ofrecer también: <b class=\"hl\">Do you want…?</b> → <b class=\"hl\">Would you like…?</b> → <b class=\"hl\">Shall I…?</b> → <b class=\"hl\">Would you care for…?</b>. Cuanto mayor la petición o más formal la persona, más indirecta la fórmula.",
+      "lesson": [
+        {
+          "def": "Pedir y ofrecer: cuanto más <b>indirecto</b>, más <b>cortés</b>."
+        },
+        {
+          "bars": {
+            "caption": "Nivel de cortesía al pedir",
+            "items": [
+              [
+                "Give me… (orden)",
+                5
+              ],
+              [
+                "Can you…?",
+                35
+              ],
+              [
+                "Could you…?",
+                55
+              ],
+              [
+                "Would you mind + -ing…?",
+                75
+              ],
+              [
+                "I was wondering if you could…",
+                92
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Ofrecer",
+              "Aceptar",
+              "Rechazar"
+            ],
+            "rows": [
+              [
+                "Can I help you?",
+                "Yes, please.",
+                "No, thanks, I'm fine."
+              ],
+              [
+                "Would you like some water?",
+                "That would be lovely.",
+                "I'm fine, thank you."
+              ],
+              [
+                "Shall I call a taxi?",
+                "Yes, please, that'd be great.",
+                "No, that's OK, thanks."
+              ],
+              [
+                "Let me carry that for you.",
+                "That's very kind of you.",
+                "Thanks, but I can manage."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>Would you mind…?</i> se responde <b>No</b> para aceptar: <i>— Would you mind waiting? — <b>Not at all.</b></i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.6",
+              "label": "Modales"
+            },
+            {
+              "idx": "18.3",
+              "label": "Peticiones en recepción"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Can you help me?</b> (A2, directo)",
@@ -354,6 +498,59 @@
       "title": "Sugerir y aconsejar",
       "level": "A2–C1",
       "rule": "Para proponer ideas o dar consejo: <b class=\"hl\">Let's…</b> / <b class=\"hl\">Why don't we…?</b> (A2–B1) → <b class=\"hl\">How about…?</b> / <b class=\"hl\">We could…</b> (B1) → <b class=\"hl\">It might be worth + -ing</b> / <b class=\"hl\">I'd suggest…</b> (B2) → <b class=\"hl\">You may want to consider…</b> / <b class=\"hl\">If I were you, I'd…</b> (C1). El consejo directo ('You should') se suaviza en registro alto para no sonar impositivo.",
+      "lesson": [
+        {
+          "def": "Sugerir y aconsejar, de lo más directo a lo más diplomático."
+        },
+        {
+          "table": {
+            "head": [
+              "Nivel",
+              "Sugerir",
+              "Aconsejar"
+            ],
+            "rows": [
+              [
+                "A2",
+                "Let's… / Why don't we…?",
+                "You should…"
+              ],
+              [
+                "B1",
+                "How about + -ing? / We could…",
+                "If I were you, I'd…"
+              ],
+              [
+                "B2",
+                "I'd suggest + -ing / that…",
+                "It might be worth + -ing"
+              ],
+              [
+                "C1",
+                "You might want to consider…",
+                "It may be advisable to…"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Ojo con la gramática: <i>How about <b>going</b>?</i> · <i>Why don't we <b>go</b>?</i> · <i>I suggest <b>going</b></i> / <i>I suggest (that) we <b>go</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.8",
+              "label": "should / had better"
+            },
+            {
+              "idx": "21.1",
+              "label": "Recomendar qué ver"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Let's book early.</b> (A2)",
@@ -512,6 +709,58 @@
       "title": "Acuerdo y desacuerdo",
       "level": "A2–C1",
       "rule": "Mostrar acuerdo: <b class=\"hl\">I agree.</b> → <b class=\"hl\">Absolutely / Exactly.</b> → <b class=\"hl\">That's a good point.</b> → <b class=\"hl\">I couldn't agree more.</b>. Discrepar con educación (clave en negocios): nunca <b class=\"hl\">No, you're wrong</b>; mejor <b class=\"hl\">I see your point, but…</b>, <b class=\"hl\">I'm not sure I agree.</b>, <b class=\"hl\">I take your point, however…</b>. Siempre reconoce antes de rebatir: reconocer + 'but/however' + tu posición.",
+      "lesson": [
+        {
+          "def": "Mostrar acuerdo es fácil; discrepar <b>con tacto</b> es clave en un entorno profesional."
+        },
+        {
+          "table": {
+            "head": [
+              "Grado",
+              "Expresiones"
+            ],
+            "rows": [
+              [
+                "Acuerdo total",
+                "Absolutely. · Exactly. · I couldn't agree more."
+              ],
+              [
+                "Acuerdo",
+                "I agree. · That's a good point. · You're right."
+              ],
+              [
+                "Acuerdo parcial",
+                "I see what you mean, but… · Up to a point."
+              ],
+              [
+                "Desacuerdo suave",
+                "I'm not sure about that. · I see it a bit differently."
+              ],
+              [
+                "Desacuerdo firme",
+                "I'm afraid I disagree. · I don't think that's the case."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Evita <i>You're wrong</i> o <i>No, no</i>: suenan agresivos. Empieza reconociendo la idea del otro y luego matiza."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.8",
+              "label": "Hedging"
+            },
+            {
+              "idx": "19.4",
+              "label": "Manejar objeciones"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">I agree.</b> (A2)",
@@ -675,6 +924,55 @@
       "title": "Pedir permiso y expresar obligación",
       "level": "A2–B2",
       "rule": "Pedir permiso: <b class=\"hl\">Can I…?</b> (A2) → <b class=\"hl\">Could I…?</b> / <b class=\"hl\">Is it OK if I…?</b> (B1) → <b class=\"hl\">Would it be all right if I…?</b> / <b class=\"hl\">Do you mind if I…?</b> (B2). Conceder o denegar: <b class=\"hl\">Sure, go ahead.</b> / <b class=\"hl\">I'm afraid you can't.</b>. Obligación: <b class=\"hl\">have to / must</b> (obligación), <b class=\"hl\">don't have to</b> (no hace falta), <b class=\"hl\">mustn't</b> (prohibido) — ver bloque 10.8.",
+      "lesson": [
+        {
+          "def": "Pedir permiso con cortesía y explicar normas y obligaciones."
+        },
+        {
+          "table": {
+            "head": [
+              "Pedir permiso",
+              "Conceder",
+              "Denegar"
+            ],
+            "rows": [
+              [
+                "Can I…?",
+                "Sure. / Of course.",
+                "I'm sorry, you can't."
+              ],
+              [
+                "Could I / Is it OK if I…?",
+                "Go ahead.",
+                "I'm afraid that's not possible."
+              ],
+              [
+                "Do you mind if I…?",
+                "Not at all. (= sí, adelante)",
+                "I'd rather you didn't."
+              ],
+              [
+                "Would it be all right if I…?",
+                "Certainly.",
+                "Unfortunately, it isn't allowed."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Para explicar normas a clientes, suaviza: <i>Guests <b>are kindly requested to</b>…</i> / <i>I'm afraid smoking <b>isn't permitted</b> inside.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.8",
+              "label": "Obligación y permiso"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Can I use the wifi?</b> (A2)",
@@ -837,6 +1135,77 @@
       "title": "Opinar y argumentar",
       "level": "B1–C1",
       "rule": "Dar tu opinión: <b class=\"hl\">I think…</b> (B1) → <b class=\"hl\">In my opinion / I'd say…</b> (B1–B2) → <b class=\"hl\">As far as I'm concerned / From my point of view…</b> (B2) → <b class=\"hl\">It seems to me that / I would argue that…</b> (C1). Estructura un argumento: opinión + razón (<b class=\"hl\">because / the reason is…</b>) + ejemplo (<b class=\"hl\">for instance</b>) + conclusión. Distingue hecho de opinión y matiza (ver 22.8, hedging).",
+      "lesson": [
+        {
+          "def": "Dar tu opinión y defenderla con argumentos, con el registro adecuado."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "B1",
+              "B2–C1"
+            ],
+            "rows": [
+              [
+                "Opinar",
+                "I think… / In my opinion…",
+                "As far as I'm concerned… / It seems to me that…"
+              ],
+              [
+                "Argumentar",
+                "because… / for example…",
+                "The main reason is… / This is evident from…"
+              ],
+              [
+                "Contraargumentar",
+                "But…",
+                "Admittedly, … However, …"
+              ],
+              [
+                "Concluir",
+                "So, I think…",
+                "All things considered, … / On balance, …"
+              ]
+            ]
+          }
+        },
+        {
+          "model": {
+            "title": "Esquema de un argumento",
+            "parts": [
+              {
+                "label": "Postura",
+                "text": "In my view, we should offer late check-out for free."
+              },
+              {
+                "label": "Razón",
+                "text": "The main reason is that it improves reviews."
+              },
+              {
+                "label": "Ejemplo",
+                "text": "Last summer, guests who got it rated us 0.5 points higher."
+              },
+              {
+                "label": "Concesión",
+                "text": "Admittedly, it complicates housekeeping."
+              },
+              {
+                "label": "Conclusión",
+                "text": "On balance, though, the benefits outweigh the costs."
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.4",
+              "label": "Conectores discursivos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">I think</b> the service is excellent. (B1)",
@@ -1000,6 +1369,72 @@
       "title": "Disculparse y responder a quejas",
       "level": "A2–C1",
       "rule": "Disculparse sube en formalidad y responsabilidad: <b class=\"hl\">Sorry.</b> (A2) → <b class=\"hl\">I'm sorry about that.</b> (B1) → <b class=\"hl\">I'm terribly sorry for the inconvenience.</b> (B2) → <b class=\"hl\">Please accept our sincere apologies.</b> (C1). Ante una queja, aplica LAST (Listen–Apologise–Solve–Thank, ver bloques 18.4 y 20.5): reconoce, discúlpate, ofrece solución con plazo y agradece. Asume la responsabilidad en nombre de la empresa.",
+      "lesson": [
+        {
+          "def": "Disculparse y responder a una queja: la disculpa crece en <b>formalidad</b> y en <b>responsabilidad</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Nivel",
+              "Disculpa"
+            ],
+            "rows": [
+              [
+                "A2",
+                "Sorry. / I'm sorry."
+              ],
+              [
+                "B1",
+                "I'm really sorry about that."
+              ],
+              [
+                "B2",
+                "I'm terribly sorry for the inconvenience."
+              ],
+              [
+                "C1",
+                "Please accept our sincere apologies. We take full responsibility."
+              ]
+            ]
+          }
+        },
+        {
+          "model": {
+            "title": "Responder a una queja (LAST)",
+            "parts": [
+              {
+                "label": "Listen · escuchar",
+                "text": "I see. So the room wasn't ready when you arrived."
+              },
+              {
+                "label": "Apologize · disculparse",
+                "text": "I'm very sorry about that."
+              },
+              {
+                "label": "Solve · resolver",
+                "text": "I'll upgrade you to a suite right away."
+              },
+              {
+                "label": "Thank · agradecer",
+                "text": "Thank you for letting us know."
+              }
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "26.3",
+              "label": "Gestión de quejas"
+            },
+            {
+              "idx": "18.4",
+              "label": "Quejas en recepción"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Sorry about that.</b> (A2)",
@@ -1163,6 +1598,87 @@
       "title": "Suavizar (hedging) y expresar probabilidad",
       "level": "B2–C1",
       "rule": "El <b>hedging</b> es suavizar afirmaciones para sonar diplomático, cauto y profesional — clave en C1. Recursos: modales (<b class=\"hl\">might, may, could, would</b>), adverbios (<b class=\"hl\">perhaps, possibly, apparently, arguably</b>), verbos (<b class=\"hl\">seem, tend to, appear</b>) y atenuadores (<b class=\"hl\">a little, somewhat, in a way, to some extent</b>). Compara: 'This is wrong' → '<b class=\"hl\">This might not be quite right.</b>'. Para probabilidad: from <b class=\"hl\">definitely</b> → <b class=\"hl\">probably</b> → <b class=\"hl\">possibly</b> → <b class=\"hl\">unlikely</b>.",
+      "lesson": [
+        {
+          "def": "El <b>hedging</b> suaviza afirmaciones para sonar diplomático y prudente. Es una marca clara de nivel C1."
+        },
+        {
+          "table": {
+            "head": [
+              "Recurso",
+              "Directo",
+              "Suavizado"
+            ],
+            "rows": [
+              [
+                "Modales",
+                "This is wrong.",
+                "This <b>might</b> not be quite right."
+              ],
+              [
+                "Adverbios",
+                "Prices will rise.",
+                "Prices will <b>probably</b> rise."
+              ],
+              [
+                "Verbos",
+                "It's a mistake.",
+                "It <b>seems / appears</b> to be a mistake."
+              ],
+              [
+                "Cantidad",
+                "Guests complain.",
+                "<b>Some</b> guests <b>tend to</b> complain."
+              ],
+              [
+                "Introductores",
+                "You're late.",
+                "<b>I'm afraid</b> you're <b>a little</b> late."
+              ]
+            ]
+          }
+        },
+        {
+          "bars": {
+            "caption": "Grado de certeza",
+            "unit": "%",
+            "items": [
+              [
+                "will definitely",
+                100
+              ],
+              [
+                "will probably / is likely to",
+                80
+              ],
+              [
+                "may / might",
+                50
+              ],
+              [
+                "is unlikely to",
+                20
+              ],
+              [
+                "definitely won't",
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "10.7",
+              "label": "Modales de deducción"
+            },
+            {
+              "idx": "8.6",
+              "label": "Pasiva impersonal"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "'It's a problem' → '<b class=\"hl\">There may be a slight issue.</b>' (suavizado)",

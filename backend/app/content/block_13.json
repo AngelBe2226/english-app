@@ -15,6 +15,67 @@
       "title": "Colocaciones (collocations)",
       "level": "B2",
       "rule": "Son combinaciones de palabras que van <b>juntas por convención</b>, no por lógica traducible: se dice <b>make</b> a decision (no 'do'), <b>heavy</b> rain (no 'strong'), <b>do</b> business. Un nativo las reconoce al instante y cualquier otra combinación 'suena mal' aunque sea gramaticalmente correcta. La única forma de dominarlas es aprenderlas <b>en bloque</b> (verbo+sustantivo, adjetivo+sustantivo), no palabra por palabra.",
+      "lesson": [
+        {
+          "def": "Las <b>colocaciones</b> son combinaciones que «van juntas» por costumbre, no por lógica. Suenan naturales; cambiarlas suena extranjero."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Natural",
+              "✗ Calco"
+            ],
+            "rows": [
+              [
+                "adj. + sust.",
+                "heavy rain, strong coffee",
+                "strong rain, hard coffee"
+              ],
+              [
+                "verbo + sust.",
+                "make a decision, pay attention",
+                "take a decision*, put attention"
+              ],
+              [
+                "sust. + sust.",
+                "a piece of advice, a round of applause",
+                "an advice"
+              ],
+              [
+                "verbo + adv.",
+                "deeply regret, strongly recommend",
+                "very regret"
+              ],
+              [
+                "adv. + adj.",
+                "fully booked, highly recommended",
+                "totally booked"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "*<i>take a decision</i> se oye en inglés británico, pero <i>make a decision</i> es lo general."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Aprende palabras <b>en bloque</b>, no sueltas: no «decision», sino «make a decision»."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.5",
+              "label": "make / do / take / have / get"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We need to <b class=\"hl\">make a decision</b> today.",
@@ -310,6 +371,91 @@
       "title": "Falsos amigos",
       "level": "B1",
       "rule": "Palabras que se <b>parecen</b> al español pero significan otra cosa, una trampa frecuente incluso en niveles altos: <b>actually</b> = de hecho (no 'actualmente'), <b>assist</b> = ayudar (no 'asistir a'), <b>sensible</b> = sensato (no 'sensible'), <b>embarrassed</b> = avergonzado (no 'embarazada'). El parecido engaña, así que conviene memorizar el <b>significado real</b> junto a una frase de ejemplo.",
+      "lesson": [
+        {
+          "def": "Los <b>falsos amigos</b> se parecen al español y significan otra cosa. Hay que conocer los más frecuentes."
+        },
+        {
+          "table": {
+            "head": [
+              "Inglés",
+              "Significa",
+              "No es…",
+              "Para eso:"
+            ],
+            "rows": [
+              [
+                "actually",
+                "en realidad",
+                "actualmente",
+                "currently"
+              ],
+              [
+                "assist",
+                "ayudar",
+                "asistir",
+                "attend"
+              ],
+              [
+                "sensible",
+                "sensato",
+                "sensible",
+                "sensitive"
+              ],
+              [
+                "realize",
+                "darse cuenta",
+                "realizar",
+                "carry out"
+              ],
+              [
+                "argument",
+                "discusión",
+                "argumento (trama)",
+                "plot"
+              ],
+              [
+                "career",
+                "carrera profesional",
+                "carrera (estudios)",
+                "degree"
+              ],
+              [
+                "fabric",
+                "tela",
+                "fábrica",
+                "factory"
+              ],
+              [
+                "record",
+                "grabar, registro",
+                "recordar",
+                "remember"
+              ],
+              [
+                "casualty",
+                "víctima",
+                "casualidad",
+                "coincidence"
+              ],
+              [
+                "discussion",
+                "conversación, debate",
+                "pelea",
+                "argument"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.1",
+              "label": "Falsos amigos peligrosos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I'm <span class=\"r-verb\">currently</span> working on that proposal. (no \"actually\")",
@@ -634,6 +780,62 @@
       "title": "Vocabulario temático — hostelería/ventas",
       "level": "B1",
       "rule": "Vocabulario clave para tu rol de <b>Sales Advisor en Meliá</b>: check-in, full board, upgrade, waive the fee, non-refundable, loyalty programme, sea view… Son las palabras que más vas a repetir en el examen y en el trabajo real, así que aquí quedan fijadas como <b>referencia rápida</b>. Domínalas hasta que salgan sin pensar.",
+      "lesson": [
+        {
+          "def": "Vocabulario clave de <b>hostelería y ventas</b>. Agrúpalo por momento de la estancia."
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Vocabulario"
+            ],
+            "rows": [
+              [
+                "Reserva",
+                "booking, availability, rate, deposit, non-refundable, fully booked"
+              ],
+              [
+                "Régimen",
+                "room only, B&B, half board, full board, all-inclusive"
+              ],
+              [
+                "Habitación",
+                "single, double, twin, suite, sea view, connecting rooms"
+              ],
+              [
+                "Llegada",
+                "check-in, key card, porter, upgrade, welcome drink"
+              ],
+              [
+                "Estancia",
+                "housekeeping, room service, wake-up call, minibar"
+              ],
+              [
+                "Salida",
+                "check-out, bill, late check-out, extra charge, waive a fee"
+              ],
+              [
+                "Fidelización",
+                "loyalty programme, points, member rate, perks"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>double</i> = una cama grande; <i>twin</i> = dos camas individuales. Confundirlos genera muchas quejas."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "18.2",
+              "label": "Recepción: check-in"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We offered an <span class=\"r-verb\">upgrade</span> to the premium suite.",
@@ -941,6 +1143,58 @@
       "title": "Vocabulario temático — inmobiliario",
       "level": "B1",
       "rule": "Vocabulario clave para tu rol en <b>D-Live Real Estate</b>: property, listing, valuation, lease, mortgage, commission, tenant, viewing, investment… Es el léxico técnico del sector; conocerlo te permite explicar una operación con <b>precisión y confianza</b> ante un cliente, sin recurrir a rodeos.",
+      "lesson": [
+        {
+          "def": "Vocabulario del sector <b>inmobiliario</b>, agrupado por proceso."
+        },
+        {
+          "table": {
+            "head": [
+              "Proceso",
+              "Vocabulario"
+            ],
+            "rows": [
+              [
+                "Producto",
+                "property, flat/apartment, detached house, penthouse, square metres, layout"
+              ],
+              [
+                "Mercado",
+                "listing, asking price, valuation, market value, demand"
+              ],
+              [
+                "Visita",
+                "viewing, open house, features, refurbished, move-in ready"
+              ],
+              [
+                "Compra",
+                "offer, deposit, mortgage, down payment, closing costs, deed"
+              ],
+              [
+                "Alquiler",
+                "lease, tenant, landlord, rent, utilities, notice period"
+              ],
+              [
+                "Agencia",
+                "commission, exclusive mandate, client, investor, return (ROI)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>landlord</i> = casero (propietario); <i>tenant</i> = inquilino; <i>lease</i> = contrato de alquiler."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "25.3",
+              "label": "Describir la propiedad"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We need a professional <span class=\"r-verb\">valuation</span> before listing the property.",
@@ -1248,6 +1502,64 @@
       "title": "Colocaciones con make / do / take / have / get",
       "level": "B1",
       "rule": "Cinco verbos comodín que se combinan con sustantivos fijos y que hay que aprender de memoria porque el español los mezcla. <b>make</b> = crear/producir (make a decision, make progress). <b>do</b> = tareas y actividades (do business, do your best, do the paperwork). <b>take</b> = tomar/ocupar (take a break, take a risk, take notes). <b>have</b> = experimentar (have a meeting, have lunch). <b>get</b> = conseguir/llegar a un estado (get a reply, get ready). Error típico: 'do a decision' en vez de 'make a decision'.",
+      "lesson": [
+        {
+          "def": "Cinco verbos comodín que van con sustantivos fijos. Hay que aprenderlos en bloque."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbo",
+              "Idea",
+              "Colocaciones"
+            ],
+            "rows": [
+              [
+                "make",
+                "crear, producir",
+                "a decision, a mistake, money, a reservation, a complaint, progress"
+              ],
+              [
+                "do",
+                "tareas, actividades",
+                "business, homework, your best, a favour, research"
+              ],
+              [
+                "take",
+                "tomar, aprovechar",
+                "a break, a photo, a seat, a risk, notes, care of"
+              ],
+              [
+                "have",
+                "experiencias, comidas",
+                "a shower, lunch, a meeting, a good time, a look"
+              ],
+              [
+                "get",
+                "conseguir, llegar, volverse",
+                "a job, a taxi, home, tired, ready, better"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>take a seat</i> (siéntese), <i>have a look</i> (eche un vistazo), <i>make yourself at home</i>: frases de atención al cliente."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.4",
+              "label": "do / make · say / tell"
+            },
+            {
+              "idx": "13.1",
+              "label": "Colocaciones"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Let's <b class=\"hl\">make progress</b> before lunch.",
@@ -1462,6 +1774,93 @@
       "title": "Formación de palabras (prefijos y sufijos)",
       "level": "B2",
       "rule": "Conocer los <b>afijos</b> multiplica tu vocabulario. Prefijos de negación: <b>un-</b> (unhappy), <b>in-/im-/ir-/il-</b> (impossible, irregular), <b>dis-</b> (disagree), <b>mis-</b> (misunderstand). Sufijos que forman <b>sustantivos</b>: -tion (reservation), -ment (payment), -ness (kindness), -ity (availability). Que forman <b>adjetivos</b>: -ful (useful), -less (useless), -able (comfortable), -ive (attractive). Reconocerlos te ayuda a deducir palabras nuevas y a escribir con precisión.",
+      "lesson": [
+        {
+          "def": "Prefijos y sufijos permiten <b>construir</b> y <b>entender</b> palabras nuevas a partir de una raíz."
+        },
+        {
+          "table": {
+            "caption": "Prefijos",
+            "head": [
+              "Prefijo",
+              "Idea",
+              "Ejemplos"
+            ],
+            "rows": [
+              [
+                "un-, in-, im-, ir-, il-",
+                "negación",
+                "unhappy, incorrect, impossible, irregular, illegal"
+              ],
+              [
+                "dis-",
+                "contrario",
+                "disagree, dislike, disconnect"
+              ],
+              [
+                "mis-",
+                "mal",
+                "misunderstand, mislead"
+              ],
+              [
+                "re-",
+                "de nuevo",
+                "rebook, reopen, refund"
+              ],
+              [
+                "over- / under-",
+                "demasiado / poco",
+                "overbooked, underpaid"
+              ],
+              [
+                "pre- / post-",
+                "antes / después",
+                "pre-order, postpone"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Sufijos",
+            "head": [
+              "Forman",
+              "Sufijos",
+              "Ejemplos"
+            ],
+            "rows": [
+              [
+                "sustantivos",
+                "-tion, -ment, -ness, -ity, -er/-or",
+                "reservation, payment, kindness, availability, manager"
+              ],
+              [
+                "adjetivos",
+                "-ful, -less, -able, -ous, -ive, -al",
+                "helpful, careless, available, famous, expensive, personal"
+              ],
+              [
+                "verbos",
+                "-ize, -en, -ify",
+                "organize, widen, clarify"
+              ],
+              [
+                "adverbios",
+                "-ly",
+                "quickly, carefully"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.11",
+              "label": "Acento de palabra"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The room was <b class=\"hl\">uncomfortable</b> at first. (un- = no)",
@@ -1707,6 +2106,58 @@
       "title": "Vocabulario temático — negocios y finanzas",
       "level": "B2",
       "rule": "Términos de gestión, ventas y finanzas que aparecen en informes, reuniones y correos profesionales. Muchos tienen una colocación fija (<b>meet a target</b>, <b>cut costs</b>, <b>close a deal</b>). Aprende el término con su verbo habitual, no aislado. Distingue registro: 'revenue' e 'invoice' son formales; 'the bottom line' es más coloquial pero muy usado.",
+      "lesson": [
+        {
+          "def": "Vocabulario de <b>negocios y finanzas</b>, siempre con su colocación."
+        },
+        {
+          "table": {
+            "head": [
+              "Área",
+              "Expresiones"
+            ],
+            "rows": [
+              [
+                "Objetivos",
+                "set / meet / miss a target · hit a goal · KPI"
+              ],
+              [
+                "Ventas",
+                "close a deal · generate leads · follow up · upsell"
+              ],
+              [
+                "Costes",
+                "cut / reduce costs · stay within budget · overheads"
+              ],
+              [
+                "Resultados",
+                "turnover · revenue · profit · loss · break even · margin"
+              ],
+              [
+                "Tendencias",
+                "rise / increase · fall / drop · peak · remain stable"
+              ],
+              [
+                "Reuniones",
+                "set the agenda · take minutes · action points · follow-up"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>revenue</i> / <i>turnover</i> = ingresos; <i>profit</i> = beneficio (ingresos − costes). No son sinónimos."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "19.5",
+              "label": "Negociar y cerrar"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We exceeded our <span class=\"r-verb\">revenue</span> target this quarter.",
@@ -1949,6 +2400,61 @@
       "title": "Palabras que se confunden (confusables)",
       "level": "B1",
       "rule": "Pares de palabras que suenan o se escriben parecido pero significan cosas distintas, y que causan errores frecuentes incluso en nativos. <b>affect</b> (verbo: afectar) vs <b>effect</b> (sustantivo: efecto). <b>its</b> (posesivo) vs <b>it's</b> (it is). <b>your</b> vs <b>you're</b>. <b>there / their / they're</b>. <b>lose</b> (perder) vs <b>loose</b> (suelto). <b>advice</b> (sustantivo) vs <b>advise</b> (verbo). Merece la pena memorizar la diferencia con un ejemplo claro.",
+      "lesson": [
+        {
+          "def": "Pares que se escriben o suenan parecido y se confunden incluso entre nativos."
+        },
+        {
+          "table": {
+            "head": [
+              "Par",
+              "Diferencia"
+            ],
+            "rows": [
+              [
+                "affect / effect",
+                "<i>affect</i> = verbo (afectar); <i>effect</i> = sustantivo (efecto)"
+              ],
+              [
+                "lose / loose",
+                "<i>lose</i> = perder; <i>loose</i> = suelto"
+              ],
+              [
+                "borrow / lend",
+                "<i>borrow</i> = pedir prestado; <i>lend</i> = prestar"
+              ],
+              [
+                "rise / raise",
+                "<i>rise</i> = subir (solo); <i>raise</i> = subir algo"
+              ],
+              [
+                "economic / economical",
+                "económico (de la economía) / ahorrador, barato"
+              ],
+              [
+                "advice / advise",
+                "consejo (sust.) / aconsejar (verbo)"
+              ],
+              [
+                "quiet / quite",
+                "tranquilo / bastante"
+              ],
+              [
+                "then / than",
+                "entonces / que (comparativo)"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.8",
+              "label": "Homófonos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The delay didn't <b class=\"hl\">affect</b> the booking. (verbo)",

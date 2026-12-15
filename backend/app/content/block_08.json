@@ -19,6 +19,106 @@
       "title": "Voz pasiva — todos los tiempos",
       "level": "B1",
       "rule": "Se forma con <b>be</b> (en el tiempo que corresponda) + <b>participio pasado</b> (is cleaned, was signed, has been confirmed, will be sent). Se usa cuando el <b>receptor</b> de la acción importa más que quien la hace, o cuando el agente es desconocido o irrelevante. Si se menciona quién la realiza, va al final con <b>by</b> (signed <b>by the owner</b>). Traslada el foco del 'quién' al 'qué'.",
+      "lesson": [
+        {
+          "def": "La <b>pasiva</b> pone el foco en <b>lo que se hace</b> (o en quién lo recibe), no en quién lo hace. Se forma con <b>be</b> en el tiempo que toque + <b>participio</b>."
+        },
+        {
+          "formula": [
+            "objeto → sujeto",
+            "+",
+            "be",
+            "+",
+            "participio",
+            "+",
+            "(by + agente)"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Tiempo",
+              "Activa",
+              "Pasiva"
+            ],
+            "rows": [
+              [
+                "Presente simple",
+                "They clean the rooms.",
+                "The rooms <b>are cleaned</b>."
+              ],
+              [
+                "Presente continuo",
+                "They are cleaning it.",
+                "It <b>is being cleaned</b>."
+              ],
+              [
+                "Pasado simple",
+                "They built it in 1920.",
+                "It <b>was built</b> in 1920."
+              ],
+              [
+                "Present perfect",
+                "We have confirmed it.",
+                "It <b>has been confirmed</b>."
+              ],
+              [
+                "Futuro",
+                "We will send it.",
+                "It <b>will be sent</b>."
+              ],
+              [
+                "Modal",
+                "You must sign it.",
+                "It <b>must be signed</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "No se sabe o no importa quién",
+              "ex": [
+                "My wallet <b>was stolen</b>."
+              ]
+            },
+            {
+              "title": "Tono impersonal y profesional",
+              "ex": [
+                "Breakfast <b>is served</b> from 7 to 10."
+              ]
+            },
+            {
+              "title": "Suavizar responsabilidad",
+              "ex": [
+                "A mistake <b>was made</b> with your booking."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "La «pasiva refleja» española (<i>se habla inglés</i>) es pasiva en inglés: <i>English <b>is spoken</b> here</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.6",
+              "label": "Pasiva impersonal"
+            },
+            {
+              "idx": "8.9",
+              "label": "Pasiva con dos objetos"
+            },
+            {
+              "idx": "8.7",
+              "label": "Causativa"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The proposal <span class=\"r-verb\">was reviewed</span> <span class=\"r-cd\">by the legal team</span>.",
@@ -280,6 +380,76 @@
       "title": "Reported statements",
       "level": "B2",
       "rule": "Al contar lo que alguien dijo, el verbo suele <b>retroceder un paso</b> (backshift): presente→pasado, pasado→pasado perfecto, <b>will→would</b>, <b>can→could</b>, <b>must→had to</b>. Se introduce con <b>said (that)</b> o <b>told + persona (that)</b>, y el 'that' es opcional. Con verdades atemporales el backshift puede omitirse (She said water boils at 100°C).",
+      "lesson": [
+        {
+          "def": "En el <b>estilo indirecto</b>, si el verbo introductor está en pasado, el verbo de lo dicho suele <b>retroceder un tiempo</b> (backshift)."
+        },
+        {
+          "table": {
+            "head": [
+              "Estilo directo",
+              "Estilo indirecto"
+            ],
+            "rows": [
+              [
+                "\"I <b>work</b> here.\"",
+                "He said he <b>worked</b> there."
+              ],
+              [
+                "\"I'<b>m waiting</b>.\"",
+                "She said she <b>was waiting</b>."
+              ],
+              [
+                "\"I <b>booked</b> it.\"",
+                "He said he <b>had booked</b> it."
+              ],
+              [
+                "\"I'<b>ve seen</b> it.\"",
+                "She said she <b>had seen</b> it."
+              ],
+              [
+                "\"I <b>will</b> call.\"",
+                "He said he <b>would</b> call."
+              ],
+              [
+                "\"I <b>can</b> help.\"",
+                "She said she <b>could</b> help."
+              ],
+              [
+                "\"I <b>must</b> go.\"",
+                "He said he <b>had to</b> go."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>say</i> sin persona; <i>tell</i> con persona: <i>He <b>said</b> (that)… / He <b>told me</b> (that)…</i>"
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Si lo dicho sigue siendo verdad, el backshift es opcional: <i>She said the hotel <b>is</b> near the beach.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.5",
+              "label": "Cambios de tiempo y lugar"
+            },
+            {
+              "idx": "8.8",
+              "label": "Verbos introductores"
+            },
+            {
+              "idx": "24.4",
+              "label": "say / tell"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"I <span class=\"r-verb\">am</span> busy.\" → She said <span class=\"r-verb\">she was</span> busy.",
@@ -506,6 +676,65 @@
       "title": "Reported questions",
       "level": "B2",
       "rule": "Al reportar una pregunta se <b>pierde la estructura interrogativa</b>: no hay auxiliar al principio ni signo de interrogación, y el orden pasa a sujeto + verbo (She asked where I <b>lived</b>). Las preguntas <b>wh-</b> conservan su palabra interrogativa; las de <b>sí/no</b> se introducen con <b>if / whether</b>. También aplica el backshift de tiempos.",
+      "lesson": [
+        {
+          "def": "Al reportar una pregunta, desaparece la estructura interrogativa: <b>sin auxiliar delante</b>, <b>sin interrogación</b>, orden <b>sujeto + verbo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Pregunta directa",
+              "Pregunta reportada"
+            ],
+            "rows": [
+              [
+                "\"Where <b>is the lift</b>?\"",
+                "He asked where <b>the lift was</b>."
+              ],
+              [
+                "\"What time <b>do you</b> close?\"",
+                "She asked what time <b>we closed</b>."
+              ],
+              [
+                "\"<b>Are you</b> full?\"",
+                "They asked <b>if / whether we were</b> full."
+              ],
+              [
+                "\"<b>Can I</b> pay by card?\"",
+                "He asked <b>if he could</b> pay by card."
+              ]
+            ]
+          }
+        },
+        {
+          "formula": [
+            "asked",
+            "+",
+            "wh- / if",
+            "+",
+            "sujeto",
+            "+",
+            "verbo"
+          ]
+        },
+        {
+          "tip": {
+            "html": "<i>✗ She asked where was the lift</i> → <i>She asked where <b>the lift was</b></i>. Lo mismo en preguntas indirectas corteses: <i>Could you tell me where <b>the lift is</b>?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.1",
+              "label": "Sustantivas"
+            },
+            {
+              "idx": "5.6",
+              "label": "Formación de preguntas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"Where do you live?\" → She asked <span class=\"r-verb\">where I lived</span>.",
@@ -732,6 +961,50 @@
       "title": "Reported commands",
       "level": "B1",
       "rule": "Las órdenes y peticiones se reportan con <b>tell / ask + persona + to + infinitivo</b> en afirmativo (She told me to wait) y <b>not to + infinitivo</b> en negativo (He told us not to cancel). No hay backshift porque el infinitivo no cambia. Se suele usar <b>tell</b> para órdenes y <b>ask</b> para peticiones más corteses.",
+      "lesson": [
+        {
+          "def": "Órdenes y peticiones se reportan con <b>tell / ask + persona + (not) to + infinitivo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Directo",
+              "Reportado"
+            ],
+            "rows": [
+              [
+                "\"Wait here.\"",
+                "She <b>told me to wait</b> there."
+              ],
+              [
+                "\"Don't touch it.\"",
+                "He <b>told us not to touch</b> it."
+              ],
+              [
+                "\"Could you sign here, please?\"",
+                "She <b>asked me to sign</b> there."
+              ],
+              [
+                "\"Please don't smoke.\"",
+                "They <b>asked us not to smoke</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "La negación va <b>antes de to</b>: <i>not to wait</i> (✗ <i>to not wait</i> en registro cuidado; ✗ <i>don't to wait</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.8",
+              "label": "Verbos introductores"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"Close the door.\" → She told me <span class=\"r-verb\">to close</span> the door.",
@@ -958,6 +1231,67 @@
       "title": "Cambios de tiempo y lugar",
       "level": "B2",
       "rule": "Al reportar, el contexto ya no es 'aquí y ahora', así que las referencias de <b>tiempo y lugar</b> también se desplazan: <b>now→then</b>, <b>today→that day</b>, <b>tomorrow→the next day</b>, <b>yesterday→the day before</b>, <b>here→there</b>, <b>this→that</b>. Ajustarlas es lo que hace que el reporte suene coherente.",
+      "lesson": [
+        {
+          "def": "Al reportar, el «aquí y ahora» cambia: las referencias de <b>tiempo</b>, <b>lugar</b> y los <b>demostrativos</b> se desplazan."
+        },
+        {
+          "table": {
+            "head": [
+              "Directo",
+              "Reportado"
+            ],
+            "rows": [
+              [
+                "now",
+                "then / at that moment"
+              ],
+              [
+                "today / tonight",
+                "that day / that night"
+              ],
+              [
+                "yesterday",
+                "the day before / the previous day"
+              ],
+              [
+                "tomorrow",
+                "the next day / the following day"
+              ],
+              [
+                "last week",
+                "the week before"
+              ],
+              [
+                "next month",
+                "the following month"
+              ],
+              [
+                "ago",
+                "before / earlier"
+              ],
+              [
+                "here / this / these",
+                "there / that / those"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Solo cambian si el contexto lo exige. Si lo reportas el mismo día y en el mismo lugar, <i>today</i> sigue siendo <i>today</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.2",
+              "label": "Reported statements"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "\"I'll call you tomorrow.\" → He said he'd call me <span class=\"r-verb\">the next day</span>.",
@@ -1221,6 +1555,55 @@
       "title": "Pasiva impersonal (It is said that / He is believed to)",
       "level": "C1",
       "rule": "Sirve para dar información sin identificar la fuente ('se dice que…'), típica de noticias, informes y reseñas. Dos estructuras: <b>It + is/was + participio + that + oración</b> (It is said that the hotel is haunted). O <b>Sujeto + is/was + participio + to + infinitivo</b> (The hotel is said to be haunted; para algo anterior, to have + participio). Verbos habituales: say, believe, think, know, report, expect, consider, claim. Elevan el registro y suenan objetivos.",
+      "lesson": [
+        {
+          "def": "La <b>pasiva impersonal</b> da información sin decir la fuente: «se dice que», «se cree que». Típica de noticias e informes."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "It + is said / believed / reported + that…",
+                "<b>It is said that</b> the hotel is haunted."
+              ],
+              [
+                "Sujeto + is said + to + inf. (presente)",
+                "The hotel <b>is said to be</b> haunted."
+              ],
+              [
+                "Sujeto + is said + to have + p. (pasado)",
+                "The chef <b>is believed to have trained</b> in Paris."
+              ],
+              [
+                "Sujeto + is thought + to be + -ing",
+                "Prices <b>are expected to be rising</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Verbos habituales: <i>say, believe, think, report, expect, know, consider, claim, estimate</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.1",
+              "label": "Pasiva"
+            },
+            {
+              "idx": "22.8",
+              "label": "Hedging"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">It is said that</b> this is the best hotel in town.",
@@ -1414,6 +1797,67 @@
       "title": "Causativa: have / get something done",
       "level": "B2",
       "rule": "Cuando <b>otra persona</b> hace algo por ti (un servicio), se usa <b>have + objeto + participio</b> o, más informal, <b>get + objeto + participio</b>: 'We <b>had the room cleaned</b>' (=alguien la limpió por nosotros). No es lo mismo que 'We cleaned the room' (lo hicimos nosotros). También expresa experiencias negativas sufridas: 'She <b>had her bag stolen</b>' (le robaron el bolso). El orden objeto + participio es fijo.",
+      "lesson": [
+        {
+          "def": "La <b>causativa</b> se usa cuando <b>otra persona</b> hace algo por ti, normalmente un servicio."
+        },
+        {
+          "formula": [
+            "have / get",
+            "+",
+            "objeto",
+            "+",
+            "participio"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Frase",
+              "Significado"
+            ],
+            "rows": [
+              [
+                "I cleaned the car.",
+                "Lo limpié yo."
+              ],
+              [
+                "I <b>had</b> the car <b>cleaned</b>.",
+                "Me lo limpiaron (pagué el servicio)."
+              ],
+              [
+                "We'll <b>have</b> your luggage <b>taken</b> up.",
+                "Haremos que le suban el equipaje."
+              ],
+              [
+                "I need to <b>get</b> my hair <b>cut</b>.",
+                "Tengo que cortarme el pelo (en la peluquería)."
+              ],
+              [
+                "She <b>had</b> her phone <b>stolen</b>.",
+                "Le robaron el móvil (experiencia negativa)."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Me corté el pelo» en la peluquería = <i>I <b>had my hair cut</b></i>. <i>I cut my hair</i> = me lo corté yo mismo."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.8",
+              "label": "Causativos con infinitivo"
+            },
+            {
+              "idx": "8.1",
+              "label": "Pasiva"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We <b class=\"hl\">had the suite redecorated</b> last month.",
@@ -1607,6 +2051,64 @@
       "title": "Verbos introductores del estilo indirecto",
       "level": "B2",
       "rule": "Más allá de 'say' y 'tell', hay verbos que reportan el <b>tipo</b> de acto de habla y exigen una estructura fija: <b>offer/promise/agree/refuse + to</b> + infinitivo (She offered to help); <b>suggest/recommend + -ing</b> o + that (He suggested waiting); <b>warn/remind/advise + persona + to</b> (They warned us not to); <b>apologise for / insist on / admit + -ing</b>. Elegir el verbo correcto resume la intención sin repetir las palabras exactas. Muy útil en atención al cliente y correos.",
+      "lesson": [
+        {
+          "def": "Los <b>verbos introductores</b> dicen qué tipo de acto fue (prometer, negar, sugerir…) y cada uno exige su estructura."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Verbos",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "+ to + inf.",
+                "offer, promise, agree, refuse, threaten",
+                "She <b>offered to</b> help."
+              ],
+              [
+                "+ obj. + to + inf.",
+                "ask, tell, remind, advise, warn, invite",
+                "He <b>reminded me to</b> check out."
+              ],
+              [
+                "+ -ing",
+                "suggest, deny, admit, recommend",
+                "He <b>denied taking</b> it."
+              ],
+              [
+                "+ prep. + -ing",
+                "apologize for, insist on, accuse sb of",
+                "She <b>apologized for</b> being late."
+              ],
+              [
+                "+ that",
+                "explain, complain, admit, claim",
+                "He <b>complained that</b> it was noisy."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ He suggested me to go</i> → <i>He suggested <b>going</b></i> / <i>He suggested <b>that I go</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.5",
+              "label": "Gerundio vs infinitivo"
+            },
+            {
+              "idx": "8.4",
+              "label": "Reported commands"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <b class=\"hl\">offered to</b> upgrade our room.",
@@ -1800,6 +2302,54 @@
       "title": "Pasiva con dos objetos (She was given a gift)",
       "level": "B2",
       "rule": "Los verbos con dos objetos (give, send, offer, tell, show, pay, promise…) admiten <b>dos pasivas</b>. Lo más natural en inglés es hacer sujeto a la <b>persona</b> (el objeto indirecto): 'They gave <b>her</b> a gift' → '<b>She</b> was given a gift'. La otra opción hace sujeto a la <b>cosa</b>: 'A gift was given to her'. La primera es la habitual en el habla. El complemento que no se convierte en sujeto se queda tras el verbo.",
+      "lesson": [
+        {
+          "def": "Con verbos de dos objetos (<i>give, send, offer, show, tell, pay</i>), la pasiva más natural pone a la <b>persona</b> como sujeto."
+        },
+        {
+          "table": {
+            "head": [
+              "Activa",
+              "Pasiva (persona) — más natural",
+              "Pasiva (cosa)"
+            ],
+            "rows": [
+              [
+                "They gave her a gift.",
+                "<b>She was given</b> a gift.",
+                "A gift was given to her."
+              ],
+              [
+                "We offered him an upgrade.",
+                "<b>He was offered</b> an upgrade.",
+                "An upgrade was offered to him."
+              ],
+              [
+                "They sent us the invoice.",
+                "<b>We were sent</b> the invoice.",
+                "The invoice was sent to us."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "En español no existe «ella fue dada». Por eso nos cuesta: <i>I <b>was told</b> to wait</i> = me dijeron que esperara."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.1",
+              "label": "Pasiva"
+            },
+            {
+              "idx": "5.3",
+              "label": "Complemento indirecto"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">She was given</b> a welcome drink.",
