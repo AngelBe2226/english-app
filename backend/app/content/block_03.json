@@ -27,6 +27,82 @@
       "title": "Coordinantes (FANBOYS)",
       "level": "A1",
       "rule": "Unen dos elementos <b>del mismo rango</b> gramatical (dos palabras, dos frases o dos oraciones completas). Se recuerdan con el acrónimo <b>FANBOYS</b>: <b>For</b> (pues/ya que), <b>And</b> (y), <b>Nor</b> (ni), <b>But</b> (pero), <b>Or</b> (o), <b>Yet</b> (pero/aun así), <b>So</b> (así que). Cuando conectan dos oraciones completas, suele escribirse <b>coma</b> antes de la conjunción.",
+      "lesson": [
+        {
+          "def": "Las <b>conjunciones coordinantes</b> unen dos elementos del mismo nivel. Son siete y se recuerdan con <b>FANBOYS</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Letra",
+              "Conjunción",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "F",
+                "for",
+                "pues, ya que (formal)",
+                "We stayed in, <b>for</b> it was raining."
+              ],
+              [
+                "A",
+                "and",
+                "y",
+                "Coffee <b>and</b> tea are free."
+              ],
+              [
+                "N",
+                "nor",
+                "ni (tras negación; invierte)",
+                "He didn't call, <b>nor</b> did he write."
+              ],
+              [
+                "B",
+                "but",
+                "pero",
+                "It's small <b>but</b> comfortable."
+              ],
+              [
+                "O",
+                "or",
+                "o",
+                "Card <b>or</b> cash?"
+              ],
+              [
+                "Y",
+                "yet",
+                "sin embargo",
+                "Expensive, <b>yet</b> worth it."
+              ],
+              [
+                "S",
+                "so",
+                "así que",
+                "It was late, <b>so</b> we left."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Coma antes de la conjunción cuando une <b>dos oraciones completas</b>: <i>The room is ready<b>,</b> so you can go up.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.2",
+              "label": "Subordinantes"
+            },
+            {
+              "idx": "28.5",
+              "label": "Coordinación y subordinación"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I called the client, <span class=\"r-coord\">for</span> I needed to confirm the booking.",
@@ -253,6 +329,82 @@
       "title": "Subordinantes",
       "level": "B1",
       "rule": "Introducen una cláusula <b>dependiente</b> que no funciona sola: necesita la principal. Por función: causa (<b>because, since, as</b>), concesión/contraste (<b>although, though, whereas, while</b>), condición (<b>if, unless</b>) y tiempo (<b>when, before, after, until</b>). La subordinada puede ir <b>delante</b> (con coma) o <b>detrás</b> de la principal sin cambiar el significado.",
+      "lesson": [
+        {
+          "def": "Las <b>subordinantes</b> introducen una oración que depende de la principal. Se agrupan por <b>función</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Conjunciones",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Causa",
+                "because, since, as",
+                "<b>Since</b> you're here, let's start."
+              ],
+              [
+                "Concesión",
+                "although, though, even though",
+                "<b>Although</b> it was late, they stayed."
+              ],
+              [
+                "Contraste",
+                "whereas, while",
+                "I like tea, <b>whereas</b> she prefers coffee."
+              ],
+              [
+                "Condición",
+                "if, unless, provided that, as long as",
+                "<b>Unless</b> you book, there's no table."
+              ],
+              [
+                "Finalidad",
+                "so that, in order that",
+                "Speak slowly <b>so that</b> they understand."
+              ],
+              [
+                "Tiempo",
+                "when, while, as soon as, until, before, after",
+                "Call me <b>when</b> you arrive."
+              ]
+            ]
+          }
+        },
+        {
+          "formula": [
+            "Subordinada",
+            "+",
+            ",",
+            "+",
+            "Principal"
+          ]
+        },
+        {
+          "tip": {
+            "html": "Si la subordinada va <b>primero</b>, lleva coma; si va detrás, normalmente no: <i>If it rains<b>,</b> we'll stay. / We'll stay if it rains.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.5",
+              "label": "Causa"
+            },
+            {
+              "idx": "6.6",
+              "label": "Concesión"
+            },
+            {
+              "idx": "3.9",
+              "label": "Tiempo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-sub\">Because</span> the flight was delayed, they missed the transfer.",
@@ -479,6 +631,70 @@
       "title": "Correlativas",
       "level": "B2",
       "rule": "Trabajan siempre <b>en pareja</b> y conectan dos elementos equilibrados: <b>both…and</b> (tanto…como), <b>either…or</b> (o…o), <b>neither…nor</b> (ni…ni), <b>not only…but also</b> (no solo…sino también). La regla de oro es el <b>paralelismo</b>: lo que sigue a la primera parte debe ser de la misma categoría que lo que sigue a la segunda (both <b>the spa</b> and <b>the pool</b>).",
+      "lesson": [
+        {
+          "def": "Las <b>correlativas</b> van siempre <b>en pareja</b> y unen elementos paralelos (misma categoría gramatical)."
+        },
+        {
+          "table": {
+            "head": [
+              "Pareja",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "both … and",
+                "tanto … como",
+                "<b>Both</b> the bar <b>and</b> the pool are open."
+              ],
+              [
+                "either … or",
+                "o … o",
+                "<b>Either</b> call <b>or</b> email us."
+              ],
+              [
+                "neither … nor",
+                "ni … ni",
+                "<b>Neither</b> the manager <b>nor</b> the staff knew."
+              ],
+              [
+                "not only … but also",
+                "no solo … sino también",
+                "It's <b>not only</b> cheap <b>but also</b> central."
+              ],
+              [
+                "whether … or",
+                "si … o",
+                "I don't know <b>whether</b> to stay <b>or</b> go."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Paralelismo: lo que va tras cada parte debe ser del mismo tipo. <i>✗ Not only is it cheap but also central</i> (verbo / adjetivo) → <i>It is not only cheap but also central</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Con <i>neither … nor / either … or</i>, el verbo concuerda con el <b>segundo</b> elemento: <i>Neither the guests nor <b>the manager was</b> told.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.13",
+              "label": "either / neither"
+            },
+            {
+              "idx": "7.2",
+              "label": "Inversión con not only"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The resort has <span class=\"r-corr\">both</span> a spa <span class=\"r-corr\">and</span> a private beach.",
@@ -705,6 +921,73 @@
       "title": "Conectores discursivos avanzados",
       "level": "C1",
       "rule": "Son los conectores que organizan el <b>discurso</b> a nivel de párrafo, no solo dentro de una frase: añadir (<b>in addition, moreover</b>), contrastar (<b>however, on the other hand</b>), consecuencia (<b>therefore, as a result</b>), ejemplificar (<b>for instance</b>) y concluir (<b>in conclusion, overall</b>). Suelen ir al <b>inicio</b> de la oración y seguidos de coma; dominarlos es lo que más eleva la fluidez en writing y speaking.",
+      "lesson": [
+        {
+          "def": "Los <b>conectores discursivos</b> organizan párrafos enteros: añaden, contrastan, concluyen. Son la diferencia entre un texto B1 y uno C1."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Neutro",
+              "Formal / avanzado"
+            ],
+            "rows": [
+              [
+                "Añadir",
+                "also, plus",
+                "moreover, furthermore, in addition"
+              ],
+              [
+                "Contrastar",
+                "but, however",
+                "nevertheless, nonetheless, conversely"
+              ],
+              [
+                "Consecuencia",
+                "so",
+                "therefore, consequently, hence"
+              ],
+              [
+                "Concretar",
+                "for example",
+                "notably, in particular, namely"
+              ],
+              [
+                "Concluir",
+                "to sum up",
+                "all things considered, in conclusion"
+              ],
+              [
+                "Conceder",
+                "of course",
+                "admittedly, granted"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Van al <b>principio de la frase</b>, tras punto, con coma: <i>Prices rose. <b>Nevertheless,</b> demand held up.</i> No unen dos frases con una coma."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.5",
+              "label": "Contraste"
+            },
+            {
+              "idx": "3.6",
+              "label": "Causa y consecuencia"
+            },
+            {
+              "idx": "3.7",
+              "label": "Adición y secuencia"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The results were positive. <span class=\"r-disc\">However</span>, there's still room for improvement.",
@@ -931,6 +1214,65 @@
       "title": "Conectores de contraste (however, whereas, on the contrary)",
       "level": "B2",
       "rule": "Marcan oposición entre dos ideas. A nivel de párrafo, con punto o punto y coma y coma detrás: <b>however</b>, <b>nevertheless</b>, <b>nonetheless</b>, <b>on the other hand</b>, <b>in contrast</b>. Dentro de la frase, uniendo dos oraciones: <b>whereas</b> y <b>while</b> (mientras que). <b>On the contrary</b> corrige lo anterior ('al contrario'). No confundas <b>however</b> (adverbio, con puntuación) con <b>but</b> (conjunción, sin punto delante).",
+      "lesson": [
+        {
+          "def": "Conectores de <b>contraste</b>: unos funcionan entre frases (con puntuación), otros dentro de la frase (como conjunción o preposición)."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Palabras",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Entre frases (adverbio)",
+                "however, nevertheless, on the other hand",
+                "It's small. <b>However,</b> it's very quiet."
+              ],
+              [
+                "Conjunción (+ frase)",
+                "although, even though, whereas, while",
+                "<b>Although</b> it's small, it's quiet."
+              ],
+              [
+                "Preposición (+ sust. / -ing)",
+                "despite, in spite of",
+                "<b>Despite</b> its size, it's quiet."
+              ],
+              [
+                "Corrección",
+                "on the contrary",
+                "It isn't noisy. <b>On the contrary,</b> it's silent."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>on the other hand</i> = otra cara de la misma cuestión; <i>on the contrary</i> = lo contrario de lo que se acaba de decir. No son sinónimos."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "<i>despite</i> nunca lleva <i>of</i> (✗ despite of). <i>In spite</i> sí: <i>in spite <b>of</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.6",
+              "label": "Concesión"
+            },
+            {
+              "idx": "2.11",
+              "label": "Locuciones prepositivas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The room was ready. <b class=\"hl\">However</b>, the key didn't work.",
@@ -1132,6 +1474,64 @@
       "title": "Conectores de causa y consecuencia (therefore, thus, hence)",
       "level": "B2",
       "rule": "Expresan que una idea es consecuencia lógica de otra: <b>therefore</b>, <b>thus</b>, <b>hence</b>, <b>consequently</b>, <b>as a result</b>, <b>accordingly</b>, <b>so</b>. Van tras punto o punto y coma (formal), o dentro de la frase con 'so'. <b>therefore</b>/<b>thus</b> son formales (informes, correos); <b>so</b> es coloquial. Ojo: no son conjunciones, así que necesitan puntuación fuerte, no una simple coma ('It rained<b>;</b> therefore, we...').",
+      "lesson": [
+        {
+          "def": "Expresan <b>causa</b> (por qué) y <b>consecuencia</b> (qué resulta)."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Conector",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Consecuencia (formal)",
+                "therefore, consequently, as a result",
+                "Demand fell. <b>As a result,</b> prices dropped."
+              ],
+              [
+                "Consecuencia (muy formal)",
+                "thus, hence",
+                "The data is incomplete; <b>hence</b> the delay."
+              ],
+              [
+                "Consecuencia (neutro)",
+                "so",
+                "It was full, <b>so</b> we went elsewhere."
+              ],
+              [
+                "Causa + frase",
+                "because, since, as",
+                "We closed early <b>because</b> it was quiet."
+              ],
+              [
+                "Causa + sustantivo",
+                "because of, due to, owing to",
+                "<b>Due to</b> the strike, …"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>hence</i> puede ir seguido solo de un sustantivo: <i>…hence <b>the name</b></i> (de ahí el nombre)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.5",
+              "label": "Adverbiales de causa"
+            },
+            {
+              "idx": "6.8",
+              "label": "Adverbiales de resultado"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The flight was delayed. <b class=\"hl\">Therefore</b>, we held their room.",
@@ -1325,6 +1725,52 @@
       "title": "Conectores de adición y secuencia (moreover, firstly, finally)",
       "level": "B1",
       "rule": "Suman información o la ordenan en pasos. Adición: <b>moreover</b>, <b>furthermore</b>, <b>in addition</b>, <b>besides</b>, <b>what's more</b>, <b>also</b>, <b>as well</b>. Secuencia: <b>first(ly)</b>, <b>then</b>, <b>next</b>, <b>after that</b>, <b>meanwhile</b>, <b>finally</b>, <b>lastly</b>. Estructuran explicaciones, instrucciones y correos. <b>moreover/furthermore</b> son formales; <b>besides/what's more</b>, más coloquiales. Los de secuencia guían al lector paso a paso.",
+      "lesson": [
+        {
+          "def": "Conectores para <b>sumar</b> información y para <b>ordenar</b> pasos o ideas."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Conectores"
+            ],
+            "rows": [
+              [
+                "Añadir",
+                "also, as well, too, in addition, moreover, furthermore, besides, what's more"
+              ],
+              [
+                "Empezar",
+                "first(ly), first of all, to begin with"
+              ],
+              [
+                "Continuar",
+                "second(ly), then, next, after that"
+              ],
+              [
+                "Al mismo tiempo",
+                "meanwhile, in the meantime"
+              ],
+              [
+                "Terminar",
+                "finally, lastly, last but not least"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Posición: <i>also</i> va antes del verbo principal (<i>We <b>also</b> offer…</i>); <i>too / as well</i>, al final (<i>We offer parking <b>too</b></i>)."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "<i>finally</i> = por último (en una lista) o por fin; <i>at last</i> = por fin (tras esperar). <i>In the end</i> = al final, finalmente."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "The room is spacious. <b class=\"hl\">Moreover</b>, it has a sea view.",
@@ -1518,6 +1964,57 @@
       "title": "Conectores de ejemplo y aclaración (for instance, namely, i.e.)",
       "level": "B2",
       "rule": "Introducen un ejemplo o reformulan lo dicho para aclararlo. Ejemplo: <b>for example</b>, <b>for instance</b>, <b>such as</b>, <b>like</b>. Aclaración/reformulación: <b>in other words</b>, <b>that is (to say)</b>, <b>namely</b>, <b>i.e.</b>, <b>that means</b>. <b>such as</b> va dentro de la frase seguido de sustantivos (rooms such as suites); <b>for example</b> puede abrir frase con coma. <b>namely</b> concreta exactamente a qué te refieres.",
+      "lesson": [
+        {
+          "def": "Conectores para <b>dar ejemplos</b> y para <b>aclarar</b> o reformular lo dicho."
+        },
+        {
+          "table": {
+            "head": [
+              "Conector",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "for example / for instance",
+                "ejemplo (frase o elemento)",
+                "Some rooms, <b>for instance</b> 204, have a balcony."
+              ],
+              [
+                "such as / like",
+                "ejemplo dentro de una lista",
+                "facilities <b>such as</b> a gym and a spa"
+              ],
+              [
+                "in other words",
+                "reformular",
+                "It's fully booked; <b>in other words</b>, no rooms."
+              ],
+              [
+                "that is (to say) / i.e.",
+                "es decir",
+                "late check-out, <b>i.e.</b> until 2 p.m."
+              ],
+              [
+                "namely",
+                "a saber (concretar)",
+                "two options, <b>namely</b> cash or card"
+              ],
+              [
+                "e.g.",
+                "por ejemplo (escrito)",
+                "documents (<b>e.g.</b> a passport)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<b>i.e.</b> = es decir (aclara); <b>e.g.</b> = por ejemplo (da ejemplos). Se confunden muchísimo."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "We offer extras, <b class=\"hl\">for example</b> airport pickup.",
@@ -1711,6 +2208,74 @@
       "title": "Conjunciones de tiempo (as soon as, once, by the time)",
       "level": "B1",
       "rule": "Introducen cuándo ocurre la acción de la principal: <b>when</b>, <b>while</b>, <b>as</b>, <b>as soon as</b> (en cuanto), <b>once</b> (una vez que), <b>by the time</b> (para cuando), <b>until</b>, <b>before</b>, <b>after</b>, <b>the moment</b>, <b>no sooner… than</b>. Regla clave: tras estas conjunciones, para el futuro se usa <b>presente</b>, no 'will' (I'll call you when I <b>arrive</b>, no 'when I will arrive'). Estructuran la secuencia temporal de dos hechos.",
+      "lesson": [
+        {
+          "def": "Las <b>conjunciones de tiempo</b> dicen cuándo ocurre la acción principal. Regla de oro: <b>no llevan will</b> detrás aunque hablen del futuro."
+        },
+        {
+          "table": {
+            "head": [
+              "Conjunción",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "when",
+                "cuando",
+                "Call me <b>when</b> you land."
+              ],
+              [
+                "as soon as",
+                "en cuanto",
+                "<b>As soon as</b> the room is ready, we'll let you know."
+              ],
+              [
+                "once",
+                "una vez que",
+                "<b>Once</b> you've signed, you'll get the key."
+              ],
+              [
+                "until",
+                "hasta que",
+                "Wait here <b>until</b> I come back."
+              ],
+              [
+                "by the time",
+                "para cuando",
+                "<b>By the time</b> you arrive, we'll have closed."
+              ],
+              [
+                "before / after",
+                "antes / después de que",
+                "Check the bill <b>before</b> you pay."
+              ],
+              [
+                "while / as",
+                "mientras",
+                "<b>While</b> you wait, have a drink."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ When I will arrive, I'll call you</i> → <i>When I <b>arrive</b>, I'll call you.</i> El futuro va solo en la principal."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.14",
+              "label": "Presente con valor de futuro"
+            },
+            {
+              "idx": "6.3",
+              "label": "Adverbiales de tiempo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I'll call you <b class=\"hl\">as soon as</b> the room is ready.",

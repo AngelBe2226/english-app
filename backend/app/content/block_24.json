@@ -19,6 +19,80 @@
       "title": "Falsos amigos que cambian el sentido",
       "level": "B1",
       "rule": "Palabras que se parecen al español pero significan otra cosa. Los más peligrosos: <b class=\"hl\">actually</b> = en realidad (no 'actualmente' → currently); <b class=\"hl\">sensible</b> = sensato (no 'sensible' → sensitive); <b class=\"hl\">assist</b> = ayudar/asistir a; <b class=\"hl\">embarrassed</b> = avergonzado (no 'embarazada' → pregnant); <b class=\"hl\">realize</b> = darse cuenta. Un falso amigo puede cambiar por completo el mensaje.",
+      "lesson": [
+        {
+          "def": "Los <b>falsos amigos</b> se parecen al español pero significan otra cosa. Algunos causan malentendidos serios con clientes."
+        },
+        {
+          "table": {
+            "head": [
+              "Inglés",
+              "Significa",
+              "Para decir… usa"
+            ],
+            "rows": [
+              [
+                "actually",
+                "en realidad",
+                "actualmente → <b>currently</b>"
+              ],
+              [
+                "sensible",
+                "sensato",
+                "sensible → <b>sensitive</b>"
+              ],
+              [
+                "embarrassed",
+                "avergonzado",
+                "embarazada → <b>pregnant</b>"
+              ],
+              [
+                "constipated",
+                "estreñido",
+                "constipado → <b>have a cold</b>"
+              ],
+              [
+                "carpet",
+                "alfombra, moqueta",
+                "carpeta → <b>folder</b>"
+              ],
+              [
+                "library",
+                "biblioteca",
+                "librería → <b>bookshop</b>"
+              ],
+              [
+                "assist",
+                "ayudar",
+                "asistir (ir) → <b>attend</b>"
+              ],
+              [
+                "eventually",
+                "finalmente",
+                "eventualmente → <b>possibly</b>"
+              ],
+              [
+                "realize",
+                "darse cuenta",
+                "realizar → <b>carry out</b>"
+              ],
+              [
+                "exit",
+                "salida",
+                "éxito → <b>success</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.2",
+              "label": "Falsos amigos (más)"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ I'm reading a book actually. → ✓ I'm <b class=\"hl\">currently</b> reading a book. (actualmente)",
@@ -233,6 +307,64 @@
       "title": "Orden de palabras",
       "level": "A2–B1",
       "rule": "El inglés es rígido con el orden. Reglas que rompemos por calcar el español: (1) el <b>adjetivo va ANTES</b> del sustantivo (a <b class=\"hl\">red car</b>, no 'a car red'); (2) no se separa <b>verbo y objeto</b> con un adverbio (I speak English <b class=\"hl\">well</b>, no 'I speak well English'); (3) en preguntas se <b>invierte</b> con auxiliar (Where <b class=\"hl\">do you</b> live?, no 'Where you live?'); (4) sujeto explícito siempre (<b class=\"hl\">It's</b> raining, no 'Is raining').",
+      "lesson": [
+        {
+          "def": "El inglés es rígido con el orden. Estas son las reglas que más rompemos al calcar el español."
+        },
+        {
+          "table": {
+            "head": [
+              "Error (calco)",
+              "Correcto",
+              "Regla"
+            ],
+            "rows": [
+              [
+                "a car red",
+                "a <b>red car</b>",
+                "adjetivo antes del sustantivo"
+              ],
+              [
+                "I like very much the beach",
+                "I like the beach <b>very much</b>",
+                "nada entre verbo y objeto"
+              ],
+              [
+                "Always I check the bill",
+                "I <b>always check</b> the bill",
+                "frecuencia antes del verbo"
+              ],
+              [
+                "Is very important",
+                "<b>It is</b> very important",
+                "sujeto obligatorio"
+              ],
+              [
+                "Where is the lift? (indirecta)",
+                "Do you know where <b>the lift is</b>?",
+                "indirectas sin inversión"
+              ],
+              [
+                "Have arrived the guests",
+                "<b>The guests have</b> arrived",
+                "sujeto antes del verbo"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.1",
+              "label": "Sujeto y verbo"
+            },
+            {
+              "idx": "4.9",
+              "label": "Posición de los adverbios"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ a car red → ✓ a <b class=\"hl\">red car</b>",
@@ -433,6 +565,60 @@
       "title": "Doble negación y negativos",
       "level": "A2–B1",
       "rule": "En español encadenamos negativos ('no vi a nadie'); en inglés <b>solo puede haber un negativo</b>. Con un verbo negativo se usa <b class=\"hl\">any-</b>, no 'no-': I <b class=\"hl\">didn't see anyone</b> (no 'didn't see nobody'). Con <b>nobody/nothing/never</b> (ya negativos), el verbo va en <b>afirmativo</b>: <b class=\"hl\">Nobody came</b> (no 'nobody didn't come'). Y cuidado: 'nunca' = never (sin otro 'not').",
+      "lesson": [
+        {
+          "def": "En español se encadenan negativos («no vi <b>a nadie nunca</b>»). En inglés, <b>una sola negación</b> por oración."
+        },
+        {
+          "table": {
+            "head": [
+              "Error",
+              "Correcto (opción 1)",
+              "Correcto (opción 2)"
+            ],
+            "rows": [
+              [
+                "I didn't see nobody.",
+                "I didn't see <b>anybody</b>.",
+                "I saw <b>nobody</b>."
+              ],
+              [
+                "I don't know nothing.",
+                "I don't know <b>anything</b>.",
+                "I know <b>nothing</b>."
+              ],
+              [
+                "We never go nowhere.",
+                "We never go <b>anywhere</b>.",
+                "—"
+              ],
+              [
+                "Nobody didn't call.",
+                "<b>Nobody called</b>.",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Palabras que ya niegan: <i>no, not, never, nobody, nothing, nowhere, neither, none, hardly, rarely</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.7",
+              "label": "Indefinidos"
+            },
+            {
+              "idx": "5.7",
+              "label": "Oraciones negativas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ I don't know nothing. → ✓ I <b class=\"hl\">don't know anything</b>. / I <b class=\"hl\">know nothing</b>.",
@@ -616,6 +802,76 @@
       "title": "do vs make · say vs tell",
       "level": "A2–B1",
       "rule": "Dos pares que el español funde. <b class=\"hl\">make</b> = crear/producir un resultado (make a decision, a mistake, a reservation, money, dinner); <b class=\"hl\">do</b> = tareas y actividades (do your job, homework, the shopping, business, a favour). <b class=\"hl\">say</b> = decir algo (say something, sin destinatario directo: 'say that…'); <b class=\"hl\">tell</b> = decir A ALGUIEN (tell someone, +objeto: tell me the truth). Se dice 'tell a story/lie/joke' pero 'say a word'.",
+      "lesson": [
+        {
+          "def": "Dos pares que en español son un solo verbo. <b>make</b> = crear un resultado; <b>do</b> = realizar una tarea. <b>say</b> = decir algo; <b>tell</b> = decir a alguien."
+        },
+        {
+          "table": {
+            "head": [
+              "make",
+              "do"
+            ],
+            "rows": [
+              [
+                "a decision, a mistake, a reservation",
+                "your job, homework, the dishes"
+              ],
+              [
+                "money, a profit, progress",
+                "business, research, a course"
+              ],
+              [
+                "a complaint, a phone call, an effort",
+                "someone a favor, your best"
+              ],
+              [
+                "breakfast / dinner, coffee",
+                "exercise, the shopping"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "say",
+              "tell"
+            ],
+            "rows": [
+              [
+                "say something (to someone)",
+                "tell <b>someone</b> something"
+              ],
+              [
+                "She <b>said</b> (that) she was tired.",
+                "She <b>told me</b> (that) she was tired."
+              ],
+              [
+                "say hello / sorry / yes",
+                "tell the truth / a lie / a story / the time"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ She said me</i> → <i>She <b>told</b> me</i> / <i>She said <b>to</b> me</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "13.5",
+              "label": "make / do / take / get"
+            },
+            {
+              "idx": "8.2",
+              "label": "Reported statements"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ do a decision → ✓ <b class=\"hl\">make a decision</b>",
@@ -822,6 +1078,81 @@
       "title": "for / since / during / ago",
       "level": "A2–B1",
       "rule": "El grupo temporal que más confundimos. <b class=\"hl\">for</b> + duración (for two hours, for years). <b class=\"hl\">since</b> + punto de inicio (since 2020, since Monday), con presente perfecto. <b class=\"hl\">during</b> + sustantivo, cuándo (during the meeting) — no expresa duración. <b class=\"hl\">ago</b> + tiempo, con pasado simple, va al FINAL (two years ago). Error típico: 'since two hours' (→ for two hours), 'during two hours' (→ for two hours).",
+      "lesson": [
+        {
+          "def": "Cuatro palabras de tiempo que confundimos: <b>for</b> (duración), <b>since</b> (desde), <b>during</b> (durante, cuándo) y <b>ago</b> (hace)."
+        },
+        {
+          "timeline": {
+            "caption": "since 2020 · for 6 years · two years ago",
+            "spans": [
+              {
+                "from": -80,
+                "to": 0,
+                "label": "for 6 years"
+              }
+            ],
+            "points": [
+              {
+                "at": -80,
+                "label": "since 2020"
+              },
+              {
+                "at": -30,
+                "label": "2 years ago"
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Tiempo verbal típico",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "for + duración",
+                "present perfect / cualquiera",
+                "I've lived here <b>for</b> six years."
+              ],
+              [
+                "since + punto",
+                "present perfect",
+                "I've lived here <b>since</b> 2020."
+              ],
+              [
+                "during + sustantivo",
+                "cualquiera",
+                "He called <b>during</b> the meeting."
+              ],
+              [
+                "periodo + ago",
+                "past simple",
+                "I moved here six years <b>ago</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Hace dos años que trabajo aquí» → <i>I've worked here <b>for</b> two years</i>, no <i>✗ I work here since two years</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.8",
+              "label": "for / since / during / while"
+            },
+            {
+              "idx": "9.3",
+              "label": "Present perfect"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ I've worked here since two years. → ✓ I've worked here <b class=\"hl\">for two years</b>.",
@@ -1006,6 +1337,79 @@
       "title": "Preposiciones que no se traducen igual",
       "level": "B1–B2",
       "rule": "Muchas preposiciones no coinciden con el español y hay que memorizarlas con el verbo/adjetivo: <b class=\"hl\">depend on</b> (de), <b class=\"hl\">married to</b> (con), <b class=\"hl\">listen to</b> (—), <b class=\"hl\">arrive at/in</b> (a), <b class=\"hl\">think of/about</b> (en), <b class=\"hl\">dream of</b> (con), <b class=\"hl\">good at</b> (en), <b class=\"hl\">interested in</b> (en). Ver también los bloques 02.5–02.9. Error típico: calcar la preposición española ('depend of', 'married with').",
+      "lesson": [
+        {
+          "def": "Preposiciones que <b>no coinciden</b> con el español. No se deducen: se memorizan con su verbo o adjetivo."
+        },
+        {
+          "table": {
+            "head": [
+              "Español",
+              "✗ Calco",
+              "✓ Inglés"
+            ],
+            "rows": [
+              [
+                "depender de",
+                "depend of",
+                "depend <b>on</b>"
+              ],
+              [
+                "casado con",
+                "married with",
+                "married <b>to</b>"
+              ],
+              [
+                "pensar en",
+                "think in",
+                "think <b>about / of</b>"
+              ],
+              [
+                "llegar a",
+                "arrive to",
+                "arrive <b>at / in</b>"
+              ],
+              [
+                "enamorado de",
+                "in love of",
+                "in love <b>with</b>"
+              ],
+              [
+                "bueno en",
+                "good in",
+                "good <b>at</b>"
+              ],
+              [
+                "escuchar (a alguien)",
+                "listen someone",
+                "listen <b>to</b> someone"
+              ],
+              [
+                "entrar en",
+                "enter in",
+                "enter (sin prep.)"
+              ],
+              [
+                "discutir sobre",
+                "discuss about",
+                "discuss (sin prep.)"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.5",
+              "label": "Verbo + preposición"
+            },
+            {
+              "idx": "2.6",
+              "label": "Adjetivo + preposición"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ It depends of you. → ✓ It <b class=\"hl\">depends on</b> you.",
@@ -1220,6 +1624,94 @@
       "title": "La -s, plurales e incontables",
       "level": "A2–B1",
       "rule": "Tres descuidos frecuentes: (1) la <b>-s de la 3ª persona</b> en presente (he <b class=\"hl\">works</b>, she <b class=\"hl\">has</b>) — se nos olvida; (2) incontables que en español son plurales: <b class=\"hl\">information, advice, news, furniture, money, homework</b> son SINGULARES incontables (the news <b>is</b>…, no 'are'); (3) 'people' ya es plural (people <b class=\"hl\">are</b>, no 'people is'). Concordancia sujeto-verbo cuidada.",
+      "lesson": [
+        {
+          "def": "Tres descuidos muy frecuentes: la <b>-s de 3.ª persona</b>, los <b>incontables</b> y los plurales irregulares."
+        },
+        {
+          "table": {
+            "caption": "Incontables (sin plural, sin a/an)",
+            "head": [
+              "✗",
+              "✓"
+            ],
+            "rows": [
+              [
+                "informations",
+                "information / <b>a piece of</b> information"
+              ],
+              [
+                "advices",
+                "advice / <b>a piece of</b> advice"
+              ],
+              [
+                "luggages",
+                "luggage / <b>a bag</b>"
+              ],
+              [
+                "furnitures",
+                "furniture"
+              ],
+              [
+                "a news",
+                "news (<i>The news <b>is</b> good</i>)"
+              ],
+              [
+                "moneys",
+                "money"
+              ],
+              [
+                "works (trabajo)",
+                "work / <b>a job</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Plurales irregulares",
+            "head": [
+              "Singular",
+              "Plural"
+            ],
+            "rows": [
+              [
+                "person",
+                "people"
+              ],
+              [
+                "child",
+                "children"
+              ],
+              [
+                "man / woman",
+                "men / women"
+              ],
+              [
+                "foot / tooth",
+                "feet / teeth"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>He work</i> es el error más común en todos los niveles. Revisa siempre: <i>he/she/it</i> + <b>-s</b>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.11",
+              "label": "much / many"
+            },
+            {
+              "idx": "23.1",
+              "label": "Partitivos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ He work here. → ✓ He <b class=\"hl\">works</b> here.",
@@ -1425,6 +1917,58 @@
       "title": "Artículos: cuándo 'the' y cuándo nada",
       "level": "B1",
       "rule": "El uso de <b>the</b> difiere del español. NO se usa 'the' con: sustantivos en <b>sentido general</b> (I love <b class=\"hl\">Ø music</b>, no 'the music'), la mayoría de <b>nombres propios/países</b> (<b class=\"hl\">Ø Spain</b>), comidas (<b class=\"hl\">Ø breakfast</b>), y con <b>last/next</b> (<b class=\"hl\">Ø last week</b>). SÍ se usa 'the' para algo <b>específico/único</b> ya conocido (the manager, the sun). Error típico: 'the' de más por calcar el 'el/la' español.",
+      "lesson": [
+        {
+          "def": "El español usa artículo donde el inglés no lo usa. Regla general: <b>en sentido general, sin artículo</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Sin artículo (Ø)",
+              "Con the"
+            ],
+            "rows": [
+              [
+                "Ø Music is important. (en general)",
+                "<b>The</b> music in the bar is loud. (concreta)"
+              ],
+              [
+                "Ø Spain, Ø France, Ø Madrid",
+                "<b>the</b> USA, <b>the</b> UK, <b>the</b> Netherlands"
+              ],
+              [
+                "Ø Mount Everest, Ø Lake Como",
+                "<b>the</b> Alps, <b>the</b> Thames, <b>the</b> Atlantic"
+              ],
+              [
+                "Ø breakfast, Ø lunch",
+                "<b>the</b> breakfast <b>was</b> great (ese desayuno)"
+              ],
+              [
+                "Ø Mr. Smith, Ø Doctor Ruiz",
+                "<b>the</b> Smiths (la familia)"
+              ],
+              [
+                "go to Ø bed / Ø work / Ø school",
+                "go to <b>the</b> office / <b>the</b> bank"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>✗ The people are friendly here</i> (en general) → <i>Ø People are friendly here</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.9",
+              "label": "Artículos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "✗ I love the music. → ✓ I love <b class=\"hl\">music</b>. (en general)",

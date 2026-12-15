@@ -428,6 +428,157 @@
       "title": "Presente continuo",
       "level": "A1",
       "rule": "<b>Estructura:</b> am/is/are + verbo-<b>ing</b>. <b>Usos:</b> una acción <b>en progreso ahora mismo</b> (I'm showing a client the suite) y planes futuros ya <b>concretados</b> (We're meeting them tomorrow). Frente al presente simple (lo habitual), el continuo describe lo <b>temporal o puntual</b>. No se usa con <b>state verbs</b> (know, like, want, believe).",
+      "lesson": [
+        {
+          "def": "El <b>presente continuo</b> habla de lo que está pasando <b>ahora mismo</b> o <b>en esta época</b>, y de planes ya organizados."
+        },
+        {
+          "timeline": {
+            "caption": "En curso alrededor de ahora",
+            "spans": [
+              {
+                "from": -25,
+                "to": 25,
+                "label": "I'm working"
+              }
+            ],
+            "points": [
+              {
+                "at": 0
+              }
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "Ahora mismo",
+              "ex": [
+                "The guests <b>are waiting</b> in the lobby."
+              ]
+            },
+            {
+              "title": "Temporal, en esta época",
+              "ex": [
+                "I<b>'m working</b> nights this month."
+              ],
+              "gloss": "No es lo habitual."
+            },
+            {
+              "title": "Planes ya acordados",
+              "ex": [
+                "We<b>'re meeting</b> the client at ten tomorrow."
+              ]
+            },
+            {
+              "title": "Cambios en curso",
+              "ex": [
+                "Prices <b>are going up</b>."
+              ]
+            },
+            {
+              "title": "Queja con always",
+              "ex": [
+                "He<b>'s always losing</b> his key!"
+              ],
+              "gloss": "always + continuo = algo que molesta."
+            }
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Afirmativa",
+              "Negativa",
+              "Pregunta"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "I",
+                "I'<b>m</b> working",
+                "I'<b>m not</b> working",
+                "<b>Am</b> I working?"
+              ],
+              [
+                "he / she / it",
+                "she'<b>s</b> working",
+                "she <b>isn't</b> working",
+                "<b>Is</b> she working?"
+              ],
+              [
+                "you / we / they",
+                "they'<b>re</b> working",
+                "they <b>aren't</b> working",
+                "<b>Are</b> they working?"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Ortografía de -ing",
+            "head": [
+              "Regla",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "General",
+                "work → working"
+              ],
+              [
+                "-e muda: se quita",
+                "make → making · arrive → arriving"
+              ],
+              [
+                "CVC acentuada: dobla",
+                "sit → sitting · plan → planning"
+              ],
+              [
+                "-ie → -ying",
+                "lie → lying · die → dying"
+              ]
+            ]
+          }
+        },
+        {
+          "signals": {
+            "words": [
+              "now",
+              "right now",
+              "at the moment",
+              "currently",
+              "this week",
+              "today",
+              "Look!",
+              "Listen!"
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Verbos de <b>estado</b> no van en continuo: <i>✗ I'm wanting · ✗ It's costing · ✗ I'm knowing</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.1",
+              "label": "Presente simple"
+            },
+            {
+              "idx": "11.6",
+              "label": "Verbos de estado"
+            },
+            {
+              "idx": "9.14",
+              "label": "Presente con valor de futuro"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">is reviewing</span> the contract <span class=\"r-adv\">right now</span>.",
@@ -1061,6 +1212,84 @@
       "title": "Presente perfecto continuo",
       "level": "B1",
       "rule": "<b>Estructura:</b> have/has been + verbo-<b>ing</b>. Pone el énfasis en la <b>duración del proceso</b> hasta ahora, no en el resultado final (I've been working since 9 → subrayo cuánto llevo). Muy usado con <b>for / since</b> para decir cuánto tiempo lleva ocurriendo algo. Frente al perfecto simple, importa el 'cuánto tiempo', no el 'cuántas veces'.",
+      "lesson": [
+        {
+          "def": "El <b>present perfect continuous</b> destaca una <b>actividad</b> que empezó en el pasado y sigue hasta ahora (o acaba de terminar y se notan sus efectos)."
+        },
+        {
+          "timeline": {
+            "caption": "Actividad continuada hasta ahora",
+            "spans": [
+              {
+                "from": -75,
+                "to": 0,
+                "label": "I've been waiting for an hour"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "have/has been",
+            "+",
+            "-ing"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Duración hasta ahora (how long)",
+              "ex": [
+                "We<b>'ve been waiting</b> for forty minutes."
+              ]
+            },
+            {
+              "title": "Efecto visible de una actividad reciente",
+              "ex": [
+                "Your eyes are red. <b>Have</b> you <b>been crying</b>?"
+              ]
+            },
+            {
+              "title": "Actividad repetida en un periodo",
+              "ex": [
+                "She<b>'s been calling</b> all morning."
+              ]
+            }
+          ]
+        },
+        {
+          "signals": {
+            "words": [
+              "for",
+              "since",
+              "all day",
+              "all morning",
+              "lately",
+              "recently",
+              "How long…?"
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Llevo dos años trabajando aquí» → <i>I<b>'ve been working</b> here for two years</i> (✗ <i>I'm working here since two years</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.3",
+              "label": "Present perfect simple"
+            },
+            {
+              "idx": "2.8",
+              "label": "for / since"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <span class=\"r-verb\">have been working</span> on this deal <span class=\"r-adv\">for</span> three weeks.",
@@ -1645,6 +1874,80 @@
       "title": "Pasado continuo",
       "level": "A2",
       "rule": "<b>Estructura:</b> was/were + verbo-<b>ing</b>. <b>Usos:</b> una acción <b>en progreso</b> en un punto del pasado, a menudo <b>interrumpida</b> por otra en pasado simple (I was checking in when the alarm went off), o dos acciones <b>simultáneas</b>. Suele hacer de 'fondo' sobre el que ocurre la acción principal.",
+      "lesson": [
+        {
+          "def": "El <b>pasado continuo</b> describe una acción <b>en curso</b> en un momento del pasado, a menudo como <b>fondo</b> de otra acción."
+        },
+        {
+          "timeline": {
+            "caption": "I was cooking when the phone rang",
+            "spans": [
+              {
+                "from": -85,
+                "to": -20,
+                "label": "was cooking"
+              }
+            ],
+            "points": [
+              {
+                "at": -50,
+                "label": "rang"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "was / were",
+            "+",
+            "-ing"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "En curso en un momento concreto",
+              "ex": [
+                "At 9 p.m. I <b>was working</b> at the bar."
+              ]
+            },
+            {
+              "title": "Fondo interrumpido (con when)",
+              "ex": [
+                "We <b>were having</b> dinner when the alarm went off."
+              ]
+            },
+            {
+              "title": "Dos acciones simultáneas (con while)",
+              "ex": [
+                "While I <b>was cleaning</b>, she <b>was cooking</b>."
+              ]
+            },
+            {
+              "title": "Ambiente en una historia",
+              "ex": [
+                "It <b>was raining</b> and people <b>were running</b> for shelter."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "<b>while</b> + continuo (lo largo); <b>when</b> + simple (lo corto)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <span class=\"r-verb\">was reviewing</span> the contract when she called.",
@@ -1855,6 +2158,92 @@
       "title": "Pasado perfecto simple",
       "level": "B1",
       "rule": "<b>Estructura:</b> had + <b>participio pasado</b> (igual para todas las personas). Expresa el <b>'pasado del pasado'</b>: una acción anterior a otra ya pasada (By the time we arrived, they had already left). Ordena dos momentos pasados dejando claro cuál fue primero. Común con <b>by the time, already, just, before, after</b>.",
+      "lesson": [
+        {
+          "def": "El <b>past perfect</b> (<i>had + participio</i>) marca una acción <b>anterior</b> a otro momento del pasado: el «pasado del pasado»."
+        },
+        {
+          "timeline": {
+            "caption": "Cuando llegamos, el tren ya se había ido",
+            "points": [
+              {
+                "at": -80,
+                "label": "had left"
+              },
+              {
+                "at": -35,
+                "label": "arrived"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "had",
+            "+",
+            "participio"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Anterioridad clara",
+              "ex": [
+                "When we got to the station, the train <b>had</b> already <b>left</b>."
+              ]
+            },
+            {
+              "title": "Experiencia hasta un momento pasado",
+              "ex": [
+                "I <b>had</b> never <b>seen</b> the sea before I was twenty."
+              ]
+            },
+            {
+              "title": "Estilo indirecto (present perfect / past → past perfect)",
+              "ex": [
+                "She said she <b>had booked</b> online."
+              ]
+            },
+            {
+              "title": "Condicional 3",
+              "ex": [
+                "If we <b>had known</b>, we would have called."
+              ]
+            }
+          ]
+        },
+        {
+          "signals": {
+            "words": [
+              "already",
+              "just",
+              "never… before",
+              "by the time",
+              "after",
+              "before",
+              "when"
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            },
+            {
+              "idx": "10.4",
+              "label": "Condicional 3"
+            },
+            {
+              "idx": "8.5",
+              "label": "Cambios en estilo indirecto"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "By the time I arrived, she <span class=\"r-verb\">had</span> already <span class=\"r-verb\">left</span>.",
@@ -2069,6 +2458,71 @@
       "title": "Pasado perfecto continuo",
       "level": "B2",
       "rule": "<b>Estructura:</b> had been + verbo-<b>ing</b>. Enfatiza la <b>duración</b> de una acción que <b>venía ocurriendo</b> antes de otro momento del pasado (She had been working there for years before her promotion). Es al pasado perfecto lo que el presente perfecto continuo es al presente: subraya el proceso, no el resultado.",
+      "lesson": [
+        {
+          "def": "El <b>past perfect continuous</b> destaca una actividad que <b>duraba</b> hasta un momento del pasado."
+        },
+        {
+          "timeline": {
+            "caption": "Llevaba una hora esperando cuando llegó",
+            "spans": [
+              {
+                "from": -90,
+                "to": -35,
+                "label": "had been waiting"
+              }
+            ],
+            "points": [
+              {
+                "at": -35,
+                "label": "arrived"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "had been",
+            "+",
+            "-ing"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Duración hasta un momento pasado",
+              "ex": [
+                "We <b>had been waiting</b> for an hour when the bus finally came."
+              ]
+            },
+            {
+              "title": "Causa de una situación pasada",
+              "ex": [
+                "He was tired because he <b>had been working</b> all night."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "«Llevaba… cuando…» es exactamente este tiempo: <i>I'd been living there for two years when I met her.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.4",
+              "label": "Present perfect continuous"
+            },
+            {
+              "idx": "9.7",
+              "label": "Past perfect"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-verb\">had been working</span> there for years before she got promoted.",
@@ -2283,6 +2737,92 @@
       "title": "Futuro: will / going to",
       "level": "A1",
       "rule": "Dos maneras de hablar del futuro con matices distintos. <b>will</b> + infinitivo: decisiones <b>espontáneas</b> (tomadas al hablar), predicciones sin evidencia clara, promesas y ofrecimientos (I'll help you). <b>going to</b> + infinitivo: planes e intenciones <b>ya decididos</b> de antemano y predicciones con <b>evidencia visible</b> ahora (Look at those clouds — it's going to rain).",
+      "lesson": [
+        {
+          "def": "El futuro en inglés no tiene un solo tiempo: se elige según si es <b>decisión</b>, <b>plan</b>, <b>predicción</b> u <b>horario</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "will",
+                "decisión en el momento",
+                "I<b>'ll</b> call a taxi for you."
+              ],
+              [
+                "will",
+                "promesa, ofrecimiento",
+                "I<b>'ll</b> send it today, I promise."
+              ],
+              [
+                "will",
+                "predicción u opinión",
+                "I think it<b>'ll</b> be busy."
+              ],
+              [
+                "going to",
+                "intención ya decidida",
+                "We<b>'re going to</b> open a new restaurant."
+              ],
+              [
+                "going to",
+                "predicción con evidencia",
+                "Look at the sky. It<b>'s going to</b> rain."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Forma",
+            "head": [
+              "",
+              "will",
+              "going to"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Afirmativa",
+                "I'll go",
+                "I'm going to go"
+              ],
+              [
+                "Negativa",
+                "I won't go",
+                "I'm not going to go"
+              ],
+              [
+                "Pregunta",
+                "Will you go?",
+                "Are you going to go?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No uses presente simple para decisiones espontáneas: <i>✗ I call you later</i> → <i>I<b>'ll</b> call you later</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.14",
+              "label": "Presente con valor de futuro"
+            },
+            {
+              "idx": "9.10",
+              "label": "Futuro continuo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The phone is ringing — I <span class=\"r-verb\">'ll answer</span> it. (decisión espontánea)",
@@ -2497,6 +3037,73 @@
       "title": "Futuro continuo",
       "level": "B1",
       "rule": "<b>Estructura:</b> will be + verbo-<b>ing</b>. Describe una acción que estará <b>en progreso</b> en un momento concreto del futuro (This time tomorrow I'll be flying) o un plan asumido con naturalidad, sin énfasis en la decisión (I'll be seeing her next week). Proyecta al futuro la idea de 'estar haciendo algo'.",
+      "lesson": [
+        {
+          "def": "El <b>futuro continuo</b> describe una acción que <b>estará en curso</b> en un momento del futuro. También sirve para preguntar planes con mucha cortesía."
+        },
+        {
+          "timeline": {
+            "caption": "A las nueve estaré trabajando",
+            "spans": [
+              {
+                "from": 30,
+                "to": 75,
+                "label": "will be working"
+              }
+            ],
+            "points": [
+              {
+                "at": 50,
+                "label": "at 9"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "will be",
+            "+",
+            "-ing"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "En curso en un momento futuro",
+              "ex": [
+                "This time tomorrow I<b>'ll be flying</b> to New York."
+              ]
+            },
+            {
+              "title": "Pregunta cortés sobre planes",
+              "ex": [
+                "<b>Will</b> you <b>be needing</b> a taxi tomorrow?"
+              ],
+              "gloss": "Más suave que «Do you need…?». Perfecto para clientes."
+            },
+            {
+              "title": "Algo que pasará en el curso normal",
+              "ex": [
+                "The crew <b>will be serving</b> drinks shortly."
+              ]
+            }
+          ]
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.9",
+              "label": "will / going to"
+            },
+            {
+              "idx": "9.11",
+              "label": "Futuro perfecto"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "This time tomorrow, I <span class=\"r-verb\">'ll be flying</span> to Madrid.",
@@ -2707,6 +3314,75 @@
       "title": "Futuro perfecto simple",
       "level": "B2",
       "rule": "<b>Estructura:</b> will have + <b>participio pasado</b>. Expresa una acción que estará <b>completada antes</b> de un momento futuro determinado (By Friday I'll have finished the report). Mira desde un punto del futuro hacia atrás, hacia algo ya terminado. Muy común con <b>by</b> y <b>by the time</b>.",
+      "lesson": [
+        {
+          "def": "El <b>futuro perfecto</b> dice que algo <b>estará terminado</b> antes de un momento futuro."
+        },
+        {
+          "timeline": {
+            "caption": "Para el viernes habremos terminado",
+            "points": [
+              {
+                "at": 35,
+                "label": "finished"
+              },
+              {
+                "at": 75,
+                "label": "Friday"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "will have",
+            "+",
+            "participio"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Terminado antes de un plazo",
+              "ex": [
+                "We<b>'ll have finished</b> the renovation by June."
+              ]
+            },
+            {
+              "title": "Cálculo o balance",
+              "ex": [
+                "By the end of the year, we<b>'ll have welcomed</b> 50,000 guests."
+              ]
+            }
+          ]
+        },
+        {
+          "signals": {
+            "words": [
+              "by + fecha",
+              "by the time…",
+              "before",
+              "by then",
+              "in two weeks' time"
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Con <i>by the time</i> + presente simple (no futuro): <i>By the time you <b>arrive</b>, we'll have left.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.12",
+              "label": "Futuro perfecto continuo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-adv\">By</span> Friday, I <span class=\"r-verb\">will have finished</span> the report.",
@@ -2921,6 +3597,54 @@
       "title": "Futuro perfecto continuo",
       "level": "C1",
       "rule": "<b>Estructura:</b> will have been + verbo-<b>ing</b>. El tiempo más avanzado del sistema: enfatiza la <b>duración</b> de una acción que <b>seguirá en curso</b> hasta un punto futuro (aún sin terminar en ese momento): By December I'll have been working here for five years. Combina futuro + duración + 'aún en marcha'.",
+      "lesson": [
+        {
+          "def": "El <b>futuro perfecto continuo</b> mide cuánto tiempo <b>habrá durado</b> una actividad al llegar un momento futuro."
+        },
+        {
+          "timeline": {
+            "caption": "En junio llevaré un año trabajando aquí",
+            "spans": [
+              {
+                "from": -40,
+                "to": 70,
+                "label": "will have been working"
+              }
+            ],
+            "points": [
+              {
+                "at": 70,
+                "label": "June"
+              }
+            ]
+          }
+        },
+        {
+          "formula": [
+            "sujeto",
+            "+",
+            "will have been",
+            "+",
+            "-ing"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Duración hasta un momento futuro",
+              "ex": [
+                "In June I<b>'ll have been working</b> here for ten years."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Es poco frecuente, pero aparece en exámenes B2–C1. Casi siempre con <i>for</i> + periodo y <i>by / in</i> + momento."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "By December, I <span class=\"r-verb\">will have been working</span> here for five years.",
@@ -3135,6 +3859,60 @@
       "title": "used to / would (hábitos y estados pasados)",
       "level": "A2",
       "rule": "Para hablar de hábitos o estados del pasado que <b>ya no ocurren</b>. <b>used to + infinitivo</b> vale para <b>acciones repetidas</b> y <b>estados</b> pasados (I <b>used to work</b> nights; The hotel <b>used to be</b> a palace). <b>would + infinitivo</b> solo sirve para <b>acciones repetidas</b>, no para estados (Every summer we <b>would open</b> the terrace; pero NO 'would be'). No confundir con <b>be used to + -ing</b> = 'estar acostumbrado a'. En negativa/pregunta: 'didn't use to', 'did you use to?'.",
+      "lesson": [
+        {
+          "def": "<b>used to</b> y <b>would</b> hablan de <b>hábitos del pasado</b> que ya no existen. <b>used to</b> además sirve para estados pasados."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "used to",
+              "would"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Hábitos pasados",
+                "✓ I <b>used to</b> work nights.",
+                "✓ Every summer we <b>would</b> go to the beach."
+              ],
+              [
+                "Estados pasados",
+                "✓ I <b>used to</b> live in Paris.",
+                "✗ I would live in Paris."
+              ],
+              [
+                "Negativa",
+                "I <b>didn't use to</b> like coffee.",
+                "—"
+              ],
+              [
+                "Pregunta",
+                "<b>Did</b> you <b>use to</b> smoke?",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No confundir con <b>be/get used to + -ing</b> = estar/acostumbrarse a: <i>I'm used to <b>working</b> nights</i> (estoy acostumbrado)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            },
+            {
+              "idx": "11.7",
+              "label": "Gerundio o infinitivo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <b class=\"hl\">used to work</b> at a small guesthouse.",
@@ -3328,6 +4106,54 @@
       "title": "El presente para hablar del futuro",
       "level": "B1",
       "rule": "El inglés usa a menudo tiempos <b>presentes</b> para el futuro. El <b>presente simple</b> se usa para <b>horarios</b> fijos (transporte, cines, agendas): 'The train <b>leaves</b> at six'. El <b>presente continuo</b> expresa <b>planes ya concertados</b> con hora/lugar: 'We <b>'re meeting</b> the client at ten'. Tras conjunciones de tiempo/condición (when, if, as soon as, before, until), el futuro va SIEMPRE en presente: 'I'll call when I <b>arrive</b>'. No uses 'will' en estos tres casos.",
+      "lesson": [
+        {
+          "def": "El <b>presente</b> también habla del futuro: el <b>continuo</b> para planes acordados y el <b>simple</b> para horarios fijos."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "present continuous",
+                "cita o plan acordado (con otros, hora, lugar)",
+                "I<b>'m having</b> lunch with a client tomorrow."
+              ],
+              [
+                "present simple",
+                "horario oficial, calendario",
+                "The museum <b>opens</b> at nine on Sunday."
+              ],
+              [
+                "present simple tras when, if, as soon as, before, after",
+                "futuro en oraciones de tiempo",
+                "I'll call you when I <b>arrive</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Tras <i>when, as soon as, until, before, after, if</i> no va <i>will</i>: <i>✗ when I will arrive</i> → <i>when I <b>arrive</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.9",
+              "label": "will / going to"
+            },
+            {
+              "idx": "3.9",
+              "label": "Conjunciones de tiempo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The shuttle <b class=\"hl\">leaves</b> at eight sharp.",
@@ -3521,6 +4347,54 @@
       "title": "Futuro en el pasado (was going to / would)",
       "level": "B2",
       "rule": "Para hablar, desde el pasado, de algo que <b>iba a ocurrir después</b>. <b>was/were going to</b> + infinitivo = un plan o intención pasada, a menudo que no se cumplió (We <b>were going to</b> open in May, but we delayed it). <b>would</b> + infinitivo = futuro visto desde el pasado, típico en narración y estilo indirecto (She said she <b>would call</b>). También <b>was about to</b> = a punto de. Es el 'condicional' del español en muchos casos: 'dijo que vendría' → he said he <b>would come</b>.",
+      "lesson": [
+        {
+          "def": "El <b>futuro en el pasado</b> cuenta lo que, en un momento pasado, todavía iba a ocurrir: <i>was/were going to</i>, <i>would</i>, <i>was about to</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "was / were going to",
+                "plan pasado (a menudo no cumplido)",
+                "I <b>was going to</b> call you, but I forgot."
+              ],
+              [
+                "would",
+                "futuro visto desde el pasado (estilo indirecto)",
+                "She said she <b>would</b> be late."
+              ],
+              [
+                "was about to",
+                "a punto de",
+                "We <b>were about to</b> leave when he arrived."
+              ],
+              [
+                "was to / were to",
+                "destino, algo programado (formal)",
+                "It <b>was to</b> be his last visit."
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "8.2",
+              "label": "Reported statements"
+            },
+            {
+              "idx": "9.9",
+              "label": "will / going to"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We <b class=\"hl\">were going to</b> upgrade her, but the suite was taken.",
