@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { useProgress } from "../progress";
 import { VOCAB } from "../data/vocab";
+import { DECK } from "../data/deck";
 import { ROUTES } from "../data/placement";
 import { srsFromProgress, stats, earnedBadges } from "../srs";
 import { K_LAST_BLOCK, K_PLACEMENT } from "../keys";
@@ -46,7 +47,7 @@ export default function HomePage({ index, onSelectBlock }) {
   const totalAnswered = Object.values(answeredByBlock).reduce((a, b) => a + b, 0);
   const blocksStarted = Object.keys(answeredByBlock).length;
 
-  const srs = stats(VOCAB, srsFromProgress(progress));
+  const srs = stats(DECK, srsFromProgress(progress));
   const badgesEarned = earnedBadges(srs).filter((b) => b.earned).length;
   const placement = parse(getVal(K_PLACEMENT));
 

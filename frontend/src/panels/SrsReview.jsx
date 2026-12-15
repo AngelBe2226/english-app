@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from "react";
-import { VOCAB } from "../data/vocab";
+import { DECK, DECK_GROUPS, deckFor } from "../data/deck";
 import { srsFromProgress, srsDiff, buildSession, rate, stats, earnedBadges } from "../srs";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
@@ -10,25 +10,33 @@ import SpeakButton from "../components/SpeakButton";
 export default function SrsReview() {
   const byId = useMemo(() => {
     const m = {};
-    for (const c of VOCAB) m[c.id] = c;
+    for (const c of DECK) m[c.id] = c;
     return m;
   }, []);
+
+  // Tema elegido (preferencia de este dispositivo).
+  const [group, setGroup] = useState(() => {
+    const g = localStorage.getItem("srs:group");
+    return DECK_GROUPS.includes(g) ? g : "Todo";
+  });
+  const deck = useMemo(() => deckFor(group), [group]);
 
   // El estado sale del almacén de progreso: si llega un repaso hecho en otro
   // dispositivo, las cifras se actualizan solas.
   const { progress, importAll } = useProgress();
   const srs = useMemo(() => srsFromProgress(progress), [progress]);
-  const [queue, setQueue] = useState(() => buildSession(VOCAB, srsFromProgress(progress)));
+  const [queue, setQueue] = useState(() => buildSession(deckFor(group), srsFromProgress(progress)));
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0); // repasos en esta sesión
 
-  const st = stats(VOCAB, srs);
+  const st = stats(deck, srs);
+  const stAll = group === "Todo" ? st : stats(DECK, srs);
   const current = queue[0];
   const card = current ? byId[current] : null;
 
   // Logros: los ya desbloqueados al abrir el panel se recuerdan para poder
   // animar solo los que se desbloqueen durante esta sesión.
-  const badges = earnedBadges(st);
+  const badges = earnedBadges(stAll);
   const initialEarned = useRef(null);
   if (initialEarned.current === null) {
     initialEarned.current = new Set(badges.filter((b) => b.earned).map((b) => b.id));
@@ -44,7 +52,7 @@ export default function SrsReview() {
 
   // Estudiar aunque no haya tarjetas vencidas: coge hasta 10 no dominadas.
   function studyAhead() {
-    const ids = VOCAB.filter((c) => {
+    const ids = deck.filter((c) => {
       const s = srs.cards[c.id];
       return !s || s.interval < 21;
     })
@@ -54,8 +62,15 @@ export default function SrsReview() {
     setFlipped(false);
   }
 
+  function chooseGroup(g) {
+    setGroup(g);
+    localStorage.setItem("srs:group", g);
+    setQueue(buildSession(deckFor(g), srsFromProgress(progress)));
+    setFlipped(false);
+  }
+
   function restartSession() {
-    setQueue(buildSession(VOCAB, srsFromProgress(progress)));
+    setQueue(buildSession(deck, srsFromProgress(progress)));
     setDone(0);
     setFlipped(false);
   }
@@ -91,6 +106,21 @@ export default function SrsReview() {
         </div>
       </div>
 
+      <div className="srs-groups" role="tablist" aria-label="Tema del repaso">
+        {DECK_GROUPS.map((g) => (
+          <button
+            key={g}
+            role="tab"
+            aria-selected={g === group}
+            className={"srs-group" + (g === group ? " active" : "")}
+            onClick={() => chooseGroup(g)}
+          >
+            {g}
+            <span className="srs-group-n">{deckFor(g).length}</span>
+          </button>
+        ))}
+      </div>
+
       <div className="srs-counts">
         <span className="srs-count"><b>{st.due}</b> para repasar</span>
         <span className="srs-count"><b>{st.newAvail}</b> nuevas hoy</span>
@@ -100,7 +130,7 @@ export default function SrsReview() {
 
       {card ? (
         <div className="srs-card">
-          <div className="srs-theme">{card.theme}</div>
+          <div className="srs-theme">{card.group !== "Frases clave" && card.group + " · "}{card.theme}</div>
           <div className="srs-front">{card.es}</div>
 
           {flipped ? (

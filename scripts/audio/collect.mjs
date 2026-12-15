@@ -18,6 +18,7 @@ const { normText, audioKey } = await import(path.join(SRC, "audio/key.js"));
 const { buildLexicon, lookupWord } = await import(path.join(LEX, "build.js"));
 const C = await import(path.join(LEX, "conjugate.js"));
 const { VOCAB } = await import(path.join(SRC, "data/vocab.js"));
+const { DECK } = await import(path.join(SRC, "data/deck.js"));
 const { IDIOMS } = await import(path.join(SRC, "data/idioms.js"));
 const { MODALS } = await import(path.join(SRC, "data/modals.js"));
 const { SHADOWING } = await import(path.join(SRC, "data/shadowing.js"));
@@ -49,7 +50,7 @@ function lessonTexts(lesson) {
 export function inputFiles() {
   const list = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".json")).map((f) => path.join(CONTENT, f));
   for (const f of fs.readdirSync(LEX)) list.push(path.join(LEX, f));
-  for (const f of ["data/vocab.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "data/listening.js", "data/reading.js", "data/vocabulary.js", "data/writing.js", "data/tenses.js", "data/culture.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
+  for (const f of ["data/vocab.js", "data/deck.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "data/listening.js", "data/reading.js", "data/vocabulary.js", "data/writing.js", "data/tenses.js", "data/culture.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
   return list.sort();
 }
 
@@ -90,6 +91,7 @@ export function collect() {
     }
   }
   for (const v of VOCAB) add(v.en, 1, "sentence");
+  for (const v of DECK) add(v.en, 1, "sentence");
   for (const it of [...LISTENING, ...READING]) {
     for (const l of it.lines) add(l.en, 1, "sentence"), wordSources.push(l.en);
     for (const q of it.quiz) { const sp = filledQuestion(q).speech; if (sp) add(sp, 1, "sentence"); }

@@ -2702,3 +2702,22 @@ b.hl,
 @media (max-width: 560px) {
   .rd-item { grid-template-columns: 1fr; }
 }
+
+/* Repaso diario: selector de tema del mazo */
+.srs-groups { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.8rem; }
+.srs-group {
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+}
+.srs-group:hover { border-color: var(--iris); color: var(--iris); }
+.srs-group.active { background: var(--iris); border-color: var(--iris); color: #fff; }
+.srs-group-n { font-family: var(--mono); font-size: 0.7rem; opacity: 0.75; }
