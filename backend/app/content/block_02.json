@@ -27,6 +27,97 @@
       "title": "De lugar",
       "level": "A1",
       "rule": "Las tres básicas se eligen por el <b>tipo</b> de lugar: <b>in</b> = dentro de un espacio con volumen (in the room, in Madrid), <b>on</b> = sobre una superficie o línea (on the table, on the wall), <b>at</b> = un punto concreto sin volumen (at the door, at reception). A partir de ahí, la posición relativa: <b>under/over</b>, <b>between</b> (entre dos) / <b>among</b> (entre varios), <b>behind / in front of</b>, <b>next to / beside / near</b>.",
+      "lesson": [
+        {
+          "def": "Las tres preposiciones básicas de lugar se eligen por la <b>forma</b> del sitio: <b>at</b> = un punto, <b>on</b> = una superficie, <b>in</b> = un espacio con volumen."
+        },
+        {
+          "cards": [
+            {
+              "title": "AT · punto",
+              "sub": "un lugar como punto de encuentro o función",
+              "html": "at reception · at the door · at the airport · at work · at home",
+              "ex": "I'll meet you at the entrance."
+            },
+            {
+              "title": "ON · superficie o línea",
+              "sub": "encima, pegado, en una línea",
+              "html": "on the table · on the wall · on the 3rd floor · on Main Street",
+              "ex": "Your room is on the fifth floor."
+            },
+            {
+              "title": "IN · dentro",
+              "sub": "espacio cerrado, ciudad, país",
+              "html": "in the room · in the car · in Madrid · in Spain · in the photo",
+              "ex": "The keys are in the drawer."
+            }
+          ]
+        },
+        {
+          "table": {
+            "caption": "Otras de lugar",
+            "head": [
+              "Preposición",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "next to / beside",
+                "al lado de",
+                "The gym is <b>next to</b> the pool."
+              ],
+              [
+                "between",
+                "entre (dos)",
+                "<b>between</b> the bank and the café"
+              ],
+              [
+                "opposite",
+                "enfrente de",
+                "<b>opposite</b> the station"
+              ],
+              [
+                "in front of / behind",
+                "delante de / detrás de",
+                "<b>in front of</b> the hotel"
+              ],
+              [
+                "above / below",
+                "por encima / por debajo (sin tocar)",
+                "<b>above</b> the bed"
+              ],
+              [
+                "under",
+                "debajo de",
+                "<b>under</b> the seat"
+              ],
+              [
+                "near",
+                "cerca de",
+                "<b>near</b> the beach"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>in front of</i> = delante; <i>opposite</i> = enfrente (al otro lado). «Enfrente del hotel» casi siempre es <i>opposite the hotel</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.7",
+              "label": "at / in / on (contraste)"
+            },
+            {
+              "idx": "2.3",
+              "label": "Movimiento"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The keys are <span class=\"r-place\">in</span> the drawer.",
@@ -273,6 +364,77 @@
       "title": "De tiempo",
       "level": "A1",
       "rule": "El mismo trío in/on/at, ahora por <b>amplitud</b> del periodo: <b>in</b> = periodos largos (in July, in 2025, in summer), <b>on</b> = días y fechas (on Monday, on 3rd May), <b>at</b> = horas y momentos puntuales (at 9am, at night). Para duración y límites: <b>since</b> (desde un inicio) y <b>for</b> (cuánto tiempo), <b>during</b> (mientras dura algo), <b>by</b> (fecha tope, 'para') y <b>until</b> (hasta un punto).",
+      "lesson": [
+        {
+          "def": "Para el tiempo, el mismo trío funciona como un <b>embudo</b>: <b>in</b> para periodos largos, <b>on</b> para días, <b>at</b> para momentos exactos."
+        },
+        {
+          "bars": {
+            "caption": "Del periodo más amplio al más preciso",
+            "items": [
+              [
+                "<b>in</b> 2026 · in summer · in July",
+                100
+              ],
+              [
+                "<b>in</b> the morning / afternoon",
+                70
+              ],
+              [
+                "<b>on</b> Monday · on 3rd May · on my birthday",
+                45
+              ],
+              [
+                "<b>at</b> 9 a.m. · at noon · at night",
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "in",
+              "on",
+              "at"
+            ],
+            "rows": [
+              [
+                "meses, años, estaciones",
+                "días de la semana, fechas",
+                "horas"
+              ],
+              [
+                "in the morning / evening",
+                "on Monday morning",
+                "at night, at noon"
+              ],
+              [
+                "in two weeks (dentro de)",
+                "on Christmas Day",
+                "at Christmas, at the weekend (R. U.)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Sin preposición con <i>this, next, last, every, tomorrow, yesterday</i>: <i>✗ on next Monday</i> → <i>next Monday</i>; <i>✗ in this week</i> → <i>this week</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.8",
+              "label": "for / since / during…"
+            },
+            {
+              "idx": "2.7",
+              "label": "at / in / on"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The meeting is <span class=\"r-time\">in</span> July, <span class=\"r-time\">on</span> Monday, <span class=\"r-time\">at</span> 9am.",
@@ -519,6 +681,80 @@
       "title": "De movimiento / dirección",
       "level": "A2",
       "rule": "Marcan <b>dirección</b>, no posición, y acompañan a verbos de desplazamiento (go, walk, drive, run). <b>to</b> = destino, <b>into / onto</b> = entrar a un espacio o subir a una superficie, <b>from</b> = origen, <b>out of</b> = salir de, <b>through</b> = atravesar por dentro, <b>across</b> = cruzar de un lado a otro, <b>along</b> = a lo largo de, <b>towards</b> = en dirección a (sin llegar), <b>past</b> = pasar por delante de.",
+      "lesson": [
+        {
+          "def": "Las preposiciones de <b>movimiento</b> indican dirección y van con verbos como <i>go, walk, drive, get</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Preposición",
+              "Movimiento",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "to",
+                "hacia un destino",
+                "Go <b>to</b> the second floor."
+              ],
+              [
+                "from",
+                "desde un origen",
+                "The bus <b>from</b> the airport"
+              ],
+              [
+                "into / out of",
+                "entrar / salir de un espacio",
+                "Get <b>into</b> the taxi. · Get <b>out of</b> the car."
+              ],
+              [
+                "onto / off",
+                "subir a / bajar de una superficie",
+                "Step <b>onto</b> the platform."
+              ],
+              [
+                "up / down",
+                "subir / bajar",
+                "Walk <b>up</b> the stairs."
+              ],
+              [
+                "along",
+                "a lo largo de",
+                "Walk <b>along</b> the beach."
+              ],
+              [
+                "across",
+                "de un lado a otro",
+                "Go <b>across</b> the street."
+              ],
+              [
+                "through",
+                "a través (por dentro)",
+                "Go <b>through</b> the lobby."
+              ],
+              [
+                "past",
+                "por delante de, pasando",
+                "Walk <b>past</b> the bank."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>home</i> no lleva <i>to</i>: <i>✗ go to home</i> → <i>go home</i>. Y <i>arrive</i> no lleva <i>to</i>: <i>arrive <b>at</b></i> (lugar pequeño) / <i>arrive <b>in</b></i> (ciudad, país)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "21.2",
+              "label": "Direcciones y cómo llegar"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We drove <span class=\"r-move\">from</span> Madrid <span class=\"r-move\">to</span> Barcelona.",
@@ -765,6 +1001,64 @@
       "title": "De causa, propósito y modo",
       "level": "B1",
       "rule": "Un grupo que cubre el 'porqué' y el 'cómo'. Causa: <b>because of / due to</b> (+ sustantivo). Propósito: <b>for</b> (+ sustantivo o -ing). Medio o modo: <b>by</b> (by car, by email). Compañía o instrumento: <b>with / without</b>. Concesión ('a pesar de'): <b>despite / in spite of</b> (+ sustantivo o -ing). La clave es qué categoría (nombre, gerundio u oración) exige cada una.",
+      "lesson": [
+        {
+          "def": "Preposiciones que explican el <b>porqué</b> y el <b>cómo</b>: causa, finalidad, medio, instrumento y compañía."
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Preposición",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Causa",
+                "because of / due to + sust.",
+                "The flight was delayed <b>due to</b> fog."
+              ],
+              [
+                "Finalidad",
+                "for + sust. / -ing",
+                "a cream <b>for</b> sunburn · a tool <b>for</b> cutting"
+              ],
+              [
+                "Medio de transporte o comunicación",
+                "by",
+                "<b>by</b> car · <b>by</b> email · <b>by</b> phone"
+              ],
+              [
+                "Instrumento",
+                "with",
+                "Pay <b>with</b> your phone."
+              ],
+              [
+                "Compañía / sin",
+                "with / without",
+                "coffee <b>with</b> milk · <b>without</b> sugar"
+              ],
+              [
+                "Modo, como",
+                "like / as",
+                "She works <b>as</b> a manager. It looks <b>like</b> rain."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Finalidad de una persona con verbo: <b>to + infinitivo</b>, no <i>for</i>: <i>✗ I came for see you</i> → <i>I came <b>to see</b> you</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "as / like",
+            "html": "<i>as</i> = en calidad de (es real): <i>He works <b>as</b> a waiter</i>. <i>like</i> = parecido a: <i>He talks <b>like</b> a waiter</i>."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "The flight was delayed <span class=\"r-dep\">because of</span> the storm.",
@@ -1011,6 +1305,95 @@
       "title": "Dependientes: verbo + preposición",
       "level": "B2",
       "rule": "Muchos verbos ingleses van 'pegados' a una <b>preposición fija</b> que no se traduce por lógica sino de memoria (depend <b>on</b>, apologize <b>for</b>, insist <b>on</b>, succeed <b>in</b>, look forward <b>to</b>). Aprende el bloque verbo+preposición como una <b>sola unidad</b>. Si detrás va otro verbo, este va en <b>gerundio (-ing)</b>, porque la palabra anterior es preposición (succeed in <b>closing</b>).",
+      "lesson": [
+        {
+          "def": "Muchos verbos van pegados a una preposición que <b>no se deduce</b>: se aprende como un bloque."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbo + prep.",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "depend on",
+                "depender de",
+                "It <b>depends on</b> the season."
+              ],
+              [
+                "apologize for",
+                "disculparse por",
+                "We <b>apologize for</b> the delay."
+              ],
+              [
+                "insist on + -ing",
+                "insistir en",
+                "He <b>insisted on</b> paying."
+              ],
+              [
+                "succeed in + -ing",
+                "lograr",
+                "She <b>succeeded in</b> closing the deal."
+              ],
+              [
+                "look forward to + -ing",
+                "tener ganas de",
+                "I <b>look forward to</b> meeting you."
+              ],
+              [
+                "agree with / on",
+                "estar de acuerdo con (alguien) / sobre (algo)",
+                "I <b>agree with</b> you."
+              ],
+              [
+                "pay for",
+                "pagar algo",
+                "Who <b>paid for</b> the drinks?"
+              ],
+              [
+                "wait for",
+                "esperar a",
+                "<b>Wait for</b> me here."
+              ],
+              [
+                "listen to",
+                "escuchar",
+                "<b>Listen to</b> the guest."
+              ],
+              [
+                "consist of",
+                "consistir en",
+                "The menu <b>consists of</b> five courses."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Tras preposición, el verbo va en <b>-ing</b>: <i>look forward to <b>seeing</b></i> (✗ <i>to see</i>)."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Verbos que en inglés <b>no</b> llevan preposición: <i>discuss</i> (✗ discuss about), <i>enter</i> (✗ enter in), <i>marry</i> (✗ marry with), <i>call</i> (✗ call to)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.6",
+              "label": "Adjetivo + preposición"
+            },
+            {
+              "idx": "2.13",
+              "label": "Verbos de tres palabras"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "It <span class=\"r-dep\">depends on</span> your budget.",
@@ -1274,6 +1657,78 @@
       "title": "Dependientes: adjetivo + preposición",
       "level": "B2",
       "rule": "Igual que los verbos, muchos adjetivos exigen una <b>preposición concreta</b> que rara vez coincide con el español (good <b>at</b>, interested <b>in</b>, afraid <b>of</b>, responsible <b>for</b>, married <b>to</b>, proud <b>of</b>). Memoriza el par adjetivo+preposición como un todo; traducir la preposición desde el español es la fuente de error más común en niveles altos.",
+      "lesson": [
+        {
+          "def": "Muchos <b>adjetivos</b> exigen una preposición concreta. Memoriza el bloque entero."
+        },
+        {
+          "table": {
+            "head": [
+              "Adjetivo + prep.",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "good / bad at",
+                "She's <b>good at</b> languages."
+              ],
+              [
+                "interested in",
+                "Are you <b>interested in</b> a tour?"
+              ],
+              [
+                "afraid / scared of",
+                "I'm <b>afraid of</b> flying."
+              ],
+              [
+                "responsible for",
+                "Who is <b>responsible for</b> the bar?"
+              ],
+              [
+                "married to",
+                "He's <b>married to</b> a chef."
+              ],
+              [
+                "proud of",
+                "We're <b>proud of</b> our team."
+              ],
+              [
+                "famous for",
+                "The city is <b>famous for</b> its food."
+              ],
+              [
+                "similar to / different from",
+                "It's <b>similar to</b> the old one."
+              ],
+              [
+                "worried about",
+                "Don't be <b>worried about</b> it."
+              ],
+              [
+                "aware of",
+                "Are you <b>aware of</b> the policy?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Calcos típicos: <i>✗ married with</i> → <i>married <b>to</b></i>; <i>✗ interested on</i> → <i>interested <b>in</b></i>; <i>✗ depend of</i> → <i>depend <b>on</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "2.5",
+              "label": "Verbo + preposición"
+            },
+            {
+              "idx": "2.9",
+              "label": "Sustantivo + preposición"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She's <span class=\"r-dep\">good at</span> negotiating.",
@@ -1537,6 +1992,59 @@
       "title": "at / in / on: los tres grandes (contraste)",
       "level": "A2",
       "rule": "Las tres preposiciones que más se confunden. Pauta de <b>lugar</b>: <b>at</b> = punto o dirección (at the door, at reception), <b>in</b> = dentro de un espacio con volumen (in the room, in the city), <b>on</b> = sobre una superficie o línea (on the table, on the wall, on the 3rd floor). Pauta de <b>tiempo</b>: <b>at</b> = hora/momento puntual (at 9am, at night), <b>in</b> = periodos largos (in July, in the morning), <b>on</b> = días y fechas (on Monday, on 5 May). Aprende los tres a la vez porque compiten por los mismos huecos.",
+      "lesson": [
+        {
+          "def": "Comparativa directa de las tres grandes en <b>lugar</b> y en <b>tiempo</b>: la lógica es la misma (punto → superficie / día → espacio / periodo)."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "AT",
+              "ON",
+              "IN"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Lugar",
+                "punto: at the bus stop",
+                "superficie: on the beach",
+                "dentro: in the pool"
+              ],
+              [
+                "Tiempo",
+                "hora: at 8:30",
+                "día: on Friday",
+                "periodo: in March"
+              ],
+              [
+                "Transporte",
+                "—",
+                "on the bus / train / plane",
+                "in the car / taxi"
+              ],
+              [
+                "Direcciones",
+                "at 25 Oak Street",
+                "on Oak Street",
+                "in London"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Transporte: si puedes <b>ponerte de pie y caminar</b> dentro → <i>on</i> (on the bus, on the plane). Si no → <i>in</i> (in the car, in a taxi)."
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>at the hotel</i> (como punto, servicio) vs <i>in the hotel</i> (dentro del edificio). Las dos son correctas con matiz distinto."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "I'll wait for you <b class=\"hl\">at</b> the gate.",
@@ -1738,6 +2246,87 @@
       "title": "for / since / during / while / by / until (tiempo)",
       "level": "B1",
       "rule": "El grupo temporal más resbaladizo. <b>for</b> + <b>duración</b> (for two hours). <b>since</b> + <b>punto de inicio</b> (since 2020, since Monday). <b>during</b> + sustantivo, cuándo ocurre algo (during the meeting). <b>while</b> + oración con verbo (while we were talking). <b>by</b> = 'no más tarde de' un límite (by Friday). <b>until/till</b> = 'hasta' que algo continúa (open until midnight). Confusión típica: 'by' marca el plazo tope; 'until' marca hasta cuándo dura la acción.",
+      "lesson": [
+        {
+          "def": "El grupo temporal más resbaladizo. La clave: ¿hablas de una <b>duración</b>, de un <b>punto de inicio</b>, de <b>cuándo</b> o de un <b>límite</b>?"
+        },
+        {
+          "timeline": {
+            "caption": "for = cuánto dura · since = desde cuándo",
+            "spans": [
+              {
+                "from": -70,
+                "to": 0,
+                "label": "for 3 years"
+              }
+            ],
+            "points": [
+              {
+                "at": -70,
+                "label": "since 2023"
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Va con",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "for",
+                "duración",
+                "I've worked here <b>for</b> three years."
+              ],
+              [
+                "since",
+                "punto de inicio",
+                "I've worked here <b>since</b> 2023."
+              ],
+              [
+                "during",
+                "sustantivo (cuándo pasa)",
+                "Phones off <b>during</b> the meeting."
+              ],
+              [
+                "while",
+                "oración (sujeto + verbo)",
+                "<b>While</b> you wait, have a coffee."
+              ],
+              [
+                "by",
+                "fecha límite (no más tarde de)",
+                "Pay <b>by</b> Friday."
+              ],
+              [
+                "until / till",
+                "hasta (continúa hasta ese momento)",
+                "The bar is open <b>until</b> 2 a.m."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Durante dos horas» = <i><b>for</b> two hours</i> (✗ <i>during two hours</i>). <i>during</i> dice cuándo, no cuánto."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.5",
+              "label": "for / since / during / ago"
+            },
+            {
+              "idx": "9.3",
+              "label": "Present perfect"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We've been open <b class=\"hl\">for</b> ten years.",
@@ -1931,6 +2520,66 @@
       "title": "Sustantivo + preposición (dependientes)",
       "level": "B2",
       "rule": "Igual que verbos y adjetivos, muchos <b>sustantivos</b> arrastran una preposición fija que hay que memorizar: <b>reason for</b>, <b>increase in</b>, <b>solution to</b>, <b>demand for</b>, <b>reply to</b>, <b>interest in</b>. Rara vez coincide con el español ('razón <i>de</i>' → reason <b>for</b>; 'solución <i>a</i>' → solution <b>to</b>). Aprenderlos en bloque (sustantivo + preposición + ejemplo) evita el error de calcar la preposición española.",
+      "lesson": [
+        {
+          "def": "Los <b>sustantivos</b> también arrastran preposición fija. Muy frecuentes en informes y negocios."
+        },
+        {
+          "table": {
+            "head": [
+              "Sustantivo + prep.",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "reason for",
+                "The <b>reason for</b> the delay…"
+              ],
+              [
+                "increase / decrease in",
+                "an <b>increase in</b> bookings"
+              ],
+              [
+                "solution to",
+                "a <b>solution to</b> the problem"
+              ],
+              [
+                "demand for",
+                "high <b>demand for</b> rooms"
+              ],
+              [
+                "reply / answer to",
+                "a <b>reply to</b> your email"
+              ],
+              [
+                "interest in",
+                "<b>interest in</b> our offer"
+              ],
+              [
+                "access to",
+                "<b>access to</b> the gym"
+              ],
+              [
+                "advantage of",
+                "the <b>advantage of</b> booking early"
+              ],
+              [
+                "experience in / of",
+                "<b>experience in</b> sales"
+              ],
+              [
+                "damage to",
+                "<b>damage to</b> the room"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Aumento de precios» = <i>an increase <b>in</b> prices</i> (✗ <i>of prices</i>). Con cifras sí va <i>of</i>: <i>an increase <b>of</b> 10%</i>."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "What's the <b class=\"hl\">reason for</b> the delay?",
@@ -2173,6 +2822,52 @@
       "title": "Expresiones fijas con preposición",
       "level": "A2",
       "rule": "Muchas frases hechas de uso diario llevan una preposición <b>fija</b> que no se razona, se memoriza: medios de transporte (<b>by</b> car, <b>by</b> train, pero <b>on</b> foot), forma de pago (<b>in</b> cash, <b>by</b> card), estados (<b>on</b> time, <b>in</b> a hurry, <b>at</b> risk, <b>in</b> charge, <b>on</b> holiday). Suelen ir sin artículo (by car, not 'by the car'). Son oro puro en atención al cliente porque aparecen constantemente.",
+      "lesson": [
+        {
+          "def": "Expresiones de todos los días con una preposición fija que <b>no se razona</b>: se memoriza."
+        },
+        {
+          "table": {
+            "head": [
+              "Tema",
+              "Expresiones"
+            ],
+            "rows": [
+              [
+                "Transporte",
+                "by car / bus / plane · <b>on</b> foot"
+              ],
+              [
+                "Pago",
+                "<b>in</b> cash · <b>by</b> card · <b>by</b> bank transfer"
+              ],
+              [
+                "Puntualidad",
+                "<b>on</b> time (puntual) · <b>in</b> time (a tiempo, con margen)"
+              ],
+              [
+                "Estado",
+                "<b>on</b> duty · <b>on</b> holiday · <b>on</b> sale · <b>in</b> stock"
+              ],
+              [
+                "Comunicación",
+                "<b>on</b> the phone · <b>by</b> email · <b>in</b> writing"
+              ],
+              [
+                "Otros",
+                "<b>at</b> first · <b>in</b> the end · <b>by</b> mistake · <b>on</b> purpose · <b>in</b> advance"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "on time / in time",
+            "html": "<i>The train left <b>on time</b></i> = a la hora exacta. <i>We arrived <b>in time</b> for dinner</i> = con tiempo suficiente."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "Most guests arrive <b class=\"hl\">by</b> car.",
@@ -2366,6 +3061,79 @@
       "title": "Locuciones prepositivas (because of, instead of, due to...)",
       "level": "B1",
       "rule": "Son grupos de dos o tres palabras que funcionan como una sola preposición y van seguidos de <b>sustantivo o -ing</b>: <b>because of</b>, <b>due to</b>, <b>instead of</b>, <b>in spite of</b> / <b>despite</b>, <b>in addition to</b>, <b>on behalf of</b>, <b>ahead of</b>, <b>apart from</b>, <b>thanks to</b>. No confundas <b>because of</b> (+ sustantivo) con <b>because</b> (+ oración), ni <b>despite</b> (+ sustantivo) con <b>although</b> (+ oración). Dan un registro más formal y preciso.",
+      "lesson": [
+        {
+          "def": "Grupos de varias palabras que funcionan como <b>una preposición</b>: van seguidos de <b>sustantivo</b> o <b>-ing</b>, nunca de una frase con verbo conjugado."
+        },
+        {
+          "table": {
+            "head": [
+              "Locución",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "because of / due to",
+                "debido a",
+                "<b>Due to</b> high demand, …"
+              ],
+              [
+                "instead of",
+                "en lugar de",
+                "<b>Instead of</b> wait<b>ing</b>, call us."
+              ],
+              [
+                "in spite of / despite",
+                "a pesar de",
+                "<b>Despite</b> the rain, we went out."
+              ],
+              [
+                "in addition to",
+                "además de",
+                "<b>In addition to</b> breakfast, …"
+              ],
+              [
+                "on behalf of",
+                "en nombre de",
+                "<b>On behalf of</b> the team, thank you."
+              ],
+              [
+                "ahead of",
+                "antes de, por delante de",
+                "<b>ahead of</b> schedule"
+              ],
+              [
+                "according to",
+                "según",
+                "<b>According to</b> the forecast, …"
+              ],
+              [
+                "in case of",
+                "en caso de",
+                "<b>In case of</b> fire, use the stairs."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>because of</i> + sustantivo; <i>because</i> + frase: <i>because <b>of the rain</b></i> / <i>because <b>it was raining</b></i>. Igual: <i>despite</i> vs <i>although</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "3.5",
+              "label": "Conectores de contraste"
+            },
+            {
+              "idx": "3.6",
+              "label": "Causa y consecuencia"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The tour was cancelled <b class=\"hl\">because of</b> the weather.",
@@ -2559,6 +3327,54 @@
       "title": "La preposición al final de la frase",
       "level": "B1",
       "rule": "En inglés es normal (y en registro neutro, preferible) dejar la preposición <b>al final</b> en preguntas con wh- y en oraciones de relativo: 'Who are you waiting <b>for</b>?', 'the hotel we told you <b>about</b>'. En español la preposición va delante ('¿Para quién…?'), pero en inglés informal/estándar se pospone. La versión con preposición delante ('For whom are you waiting?') existe pero suena muy formal o anticuada. Con phrasal verbs, la partícula va obligatoriamente al final.",
+      "lesson": [
+        {
+          "def": "En inglés es normal (y lo más natural) dejar la preposición <b>al final</b> en preguntas y relativas."
+        },
+        {
+          "table": {
+            "head": [
+              "Natural (neutro)",
+              "Formal"
+            ],
+            "rows": [
+              [
+                "Who are you waiting <b>for</b>?",
+                "<b>For whom</b> are you waiting?"
+              ],
+              [
+                "Where are you <b>from</b>?",
+                "—"
+              ],
+              [
+                "the hotel we told you <b>about</b>",
+                "the hotel <b>about which</b> we told you"
+              ],
+              [
+                "What is this <b>for</b>?",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "No traduzcas el orden español: <i>✗ With who did you speak?</i> → <i>Who did you speak <b>with</b>?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.3",
+              "label": "Interrogativos"
+            },
+            {
+              "idx": "1.5",
+              "label": "Relativos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Who are you looking <b class=\"hl\">for</b>?",
@@ -2752,6 +3568,79 @@
       "title": "Verbos con dos partículas (phrasal-prepositional)",
       "level": "B2",
       "rule": "Algunos verbos combinan un adverbio y una preposición en un bloque fijo de <b>tres palabras</b>: <b>look forward to</b>, <b>put up with</b>, <b>run out of</b>, <b>get on with</b>, <b>come up with</b>, <b>catch up on</b>, <b>keep up with</b>. El significado no se deduce de las partes: 'put up with' = tolerar, 'run out of' = quedarse sin. Van seguidos de objeto (o -ing tras 'to' en 'look forward to'). Son muy frecuentes en el inglés hablado profesional.",
+      "lesson": [
+        {
+          "def": "Verbos de <b>tres palabras</b> (verbo + adverbio + preposición). Funcionan como un bloque fijo y <b>no se separan</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Verbo",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "look forward to",
+                "tener ganas de",
+                "I <b>look forward to</b> hearing from you."
+              ],
+              [
+                "put up with",
+                "aguantar",
+                "I can't <b>put up with</b> the noise."
+              ],
+              [
+                "run out of",
+                "quedarse sin",
+                "We've <b>run out of</b> towels."
+              ],
+              [
+                "get on with",
+                "llevarse bien con; seguir con",
+                "She <b>gets on with</b> everyone."
+              ],
+              [
+                "come up with",
+                "idear",
+                "He <b>came up with</b> a solution."
+              ],
+              [
+                "catch up on / with",
+                "ponerse al día",
+                "I need to <b>catch up on</b> emails."
+              ],
+              [
+                "keep up with",
+                "seguir el ritmo",
+                "It's hard to <b>keep up with</b> demand."
+              ],
+              [
+                "cut down on",
+                "reducir",
+                "<b>Cut down on</b> sugar."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "El objeto (también el pronombre) va <b>al final</b>: <i>put up <b>with it</b></i> (✗ <i>put it up with</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.10",
+              "label": "Phrasal verbs separables"
+            },
+            {
+              "idx": "11.9",
+              "label": "Phrasal verbs por partícula"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We <b class=\"hl\">look forward to</b> welcoming you again.",

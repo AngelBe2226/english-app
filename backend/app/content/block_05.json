@@ -31,6 +31,68 @@
       "title": "Sujeto y verbo (SV)",
       "level": "A1",
       "rule": "El inglés tiene un orden <b>fijo y explícito</b>: <b>Sujeto + Verbo</b> (+ complementos). A diferencia del español, el sujeto <b>casi nunca se omite</b> (It's raining, no 'Is raining') y para expresar existencia ('hay') se usa <b>there is / there are</b>. El verbo <b>concuerda</b> con el sujeto; en 3ª persona del singular del presente simple (he/she/it) añade <b>-s/-es</b> (she works).",
+      "lesson": [
+        {
+          "def": "La frase inglesa tiene un <b>orden fijo</b>: <b>Sujeto + Verbo</b> (+ complementos). El sujeto <b>siempre</b> aparece, y el verbo concuerda con él."
+        },
+        {
+          "formula": [
+            "Sujeto",
+            "+",
+            "Verbo",
+            "+",
+            "Complementos"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Español",
+              "Inglés",
+              "Por qué"
+            ],
+            "rows": [
+              [
+                "Trabajo aquí.",
+                "<b>I</b> work here.",
+                "El sujeto no se omite."
+              ],
+              [
+                "Llueve.",
+                "<b>It</b>'s raining.",
+                "Sujeto vacío it."
+              ],
+              [
+                "Hay un problema.",
+                "<b>There</b> is a problem.",
+                "Sujeto vacío there."
+              ],
+              [
+                "Es tarde.",
+                "<b>It</b>'s late.",
+                "it impersonal."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Concordancia: <i>The guest <b>wants</b></i> (3.ª persona: -s) · <i>The guests <b>want</b></i>. Y con <i>everyone, nobody, each</i>: singular."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.16",
+              "label": "it y there"
+            },
+            {
+              "idx": "28.1",
+              "label": "Sujeto y predicado"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The manager <span class=\"r-verb\">approves</span> every booking.",
@@ -257,6 +319,54 @@
       "title": "Complemento directo (CD)",
       "level": "A2",
       "rule": "Es lo que <b>recibe directamente</b> la acción del verbo y responde a '¿qué?' o '¿a quién?' (I booked <b>the suite</b>). Va justo <b>después del verbo</b> y puede sustituirse por un pronombre de objeto (it, them, him, her): 'I booked <b>it</b>'. Los verbos que lo exigen se llaman <b>transitivos</b>; sin CD la frase queda incompleta.",
+      "lesson": [
+        {
+          "def": "El <b>complemento directo</b> recibe la acción y responde a <b>¿qué?</b> o <b>¿a quién?</b>: <i>I booked <b>the suite</b>.</i>"
+        },
+        {
+          "formula": [
+            "Sujeto",
+            "+",
+            "Verbo",
+            "+",
+            "CD"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Va justo detrás del verbo",
+              "ex": [
+                "She speaks English <b>very well</b>."
+              ],
+              "gloss": "Nunca entre verbo y CD: ✗ She speaks very well English."
+            },
+            {
+              "title": "Se sustituye por pronombre de objeto",
+              "ex": [
+                "I booked the suite. → I booked <b>it</b>."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "En español el CD de persona lleva «a» (<i>llamé <b>a</b> María</i>); en inglés no: <i>I called <b>Maria</b></i> (✗ <i>I called to Maria</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.3",
+              "label": "Complemento indirecto"
+            },
+            {
+              "idx": "28.2",
+              "label": "CD y CI"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I bought <span class=\"r-cd\">a new car</span>. → I bought <span class=\"r-cd\">it</span>.",
@@ -483,6 +593,59 @@
       "title": "Complemento indirecto (CI)",
       "level": "B1",
       "rule": "Es normalmente la <b>persona que se beneficia</b> de la acción y responde a '¿a quién?' o '¿para quién?' (I gave <b>the client</b> a discount). Tiene dos posiciones equivalentes: <b>sin preposición</b>, entre el verbo y el CD (give <b>me</b> the key), o <b>con to/for</b> tras el CD (give the key <b>to me</b>). Aparece con verbos de transferencia: give, send, offer, show, tell.",
+      "lesson": [
+        {
+          "def": "El <b>complemento indirecto</b> suele ser la persona que recibe o se beneficia: <i>I gave <b>the client</b> a discount.</i> Tiene <b>dos posiciones</b> posibles."
+        },
+        {
+          "table": {
+            "head": [
+              "Orden",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "V + CI + CD",
+                "Give <b>me</b> the key."
+              ],
+              [
+                "V + CD + to/for + CI",
+                "Give the key <b>to me</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "¿to o for?",
+            "head": [
+              "to (transferencia)",
+              "for (beneficio)"
+            ],
+            "rows": [
+              [
+                "give, send, show, offer, lend, pay, tell",
+                "book, buy, make, get, find, cook"
+              ],
+              [
+                "Send the invoice <b>to</b> the client.",
+                "Book a table <b>for</b> us."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Con <b>explain, describe, suggest, say</b> el CI siempre lleva <i>to</i>: <i>✗ Explain me the problem</i> → <i>Explain the problem <b>to me</b></i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Si el CD es un pronombre, va primero: <i>Give <b>it</b> to me</i> (no <i>✗ Give me it</i> en registro cuidado)."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "I gave <span class=\"r-ci\">her</span> a book. = I gave a book <span class=\"r-ci\">to her</span>.",
@@ -709,6 +872,55 @@
       "title": "Complemento circunstancial (CC)",
       "level": "B1",
       "rule": "Añade <b>circunstancias</b> — de lugar, tiempo, modo o causa — y, a diferencia del CD/CI, <b>no es imprescindible</b> para que la frase sea gramatical: solo aporta contexto. Cuando hay varios, el orden habitual en inglés es <b>modo → lugar → tiempo</b> (She worked hard at the office yesterday). El circunstancial de tiempo también puede ir al <b>principio</b> para dar énfasis.",
+      "lesson": [
+        {
+          "def": "El <b>complemento circunstancial</b> añade lugar, tiempo, modo o causa. No es obligatorio, pero tiene un <b>orden preferido</b>."
+        },
+        {
+          "formula": [
+            "Verbo + CD",
+            "+",
+            "MODO",
+            "+",
+            "LUGAR",
+            "+",
+            "TIEMPO"
+          ]
+        },
+        {
+          "uses": [
+            {
+              "title": "Modo → lugar → tiempo",
+              "ex": [
+                "She worked <b>hard</b> <b>at the office</b> <b>yesterday</b>."
+              ]
+            },
+            {
+              "title": "El tiempo puede ir al principio para enmarcar",
+              "ex": [
+                "<b>Last summer</b>, we hired ten new staff."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Con verbos de movimiento (go, come, arrive) el <b>lugar</b> va antes del modo: <i>She went <b>home</b> quickly</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "4.9",
+              "label": "Posición de los adverbios"
+            },
+            {
+              "idx": "28.3",
+              "label": "Complementos circunstanciales"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She works <span class=\"r-cc\">carefully</span> <span class=\"r-cc\">at the front desk</span> <span class=\"r-cc\">every day</span>. (modo-lugar-tiempo)",
@@ -935,6 +1147,45 @@
       "title": "Complemento predicativo",
       "level": "B2",
       "rule": "Describe una cualidad o estado, no una acción recibida. Con <b>verbos copulativos</b> (be, seem, look, become, feel, sound) se refiere al <b>sujeto</b> (The service <b>is excellent</b>). Con verbos como elect, name, consider o make, se refiere al <b>complemento directo</b> (They elected her <b>president</b>). Punto clave: tras un copulativo se usa <b>adjetivo</b>, no adverbio (It looks <b>good</b>).",
+      "lesson": [
+        {
+          "def": "El <b>predicativo</b> describe una cualidad o estado. Puede referirse al <b>sujeto</b> (con verbos copulativos) o al <b>objeto</b> (con verbos como make, consider, elect)."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Verbos",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Del sujeto",
+                "be, seem, look, become, get, feel, sound, taste",
+                "The service <b>is excellent</b>. You <b>look tired</b>."
+              ],
+              [
+                "Del objeto",
+                "make, consider, find, keep, elect, name",
+                "The news made her <b>happy</b>. They elected him <b>president</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Tras verbos copulativos va un <b>adjetivo</b>, no un adverbio: <i>It sounds <b>good</b></i> (✗ <i>sounds well</i>), <i>I feel <b>bad</b></i> (✗ <i>feel badly</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "28.4",
+              "label": "Oraciones copulativas"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "She <span class=\"r-pred\">seems</span> <span class=\"r-pred\">tired</span> today. (describe al sujeto)",
@@ -1161,6 +1412,65 @@
       "title": "Formación de preguntas (orden de palabras)",
       "level": "A2",
       "rule": "El inglés invierte el orden para preguntar. Sí/No: <b>auxiliar + sujeto + verbo</b> (Do you have…? Are you…? Have they…?). Preguntas de información: <b>wh-word + auxiliar + sujeto + verbo</b> (Where do you work?). Con el verbo <b>be</b> no hace falta 'do' (Where are you?). Excepción importante: cuando el <b>wh- es el sujeto</b>, no hay inversión ni 'do' (Who called? / What happened?). Nunca uses el orden del español ('¿Dónde tú trabajas?').",
+      "lesson": [
+        {
+          "def": "Para preguntar, el inglés <b>invierte</b> sujeto y auxiliar. Si no hay auxiliar, aparece <b>do / does / did</b>."
+        },
+        {
+          "formula": [
+            "(Wh-)",
+            "+",
+            "Auxiliar",
+            "+",
+            "Sujeto",
+            "+",
+            "Verbo"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Con be",
+                "<b>Are</b> you ready? · Where <b>is</b> the lift?"
+              ],
+              [
+                "Con auxiliar o modal",
+                "<b>Have</b> they arrived? · <b>Can</b> I pay by card?"
+              ],
+              [
+                "Sin auxiliar → do",
+                "<b>Do</b> you work here? · What time <b>did</b> she leave?"
+              ],
+              [
+                "Pregunta de sujeto (sin do)",
+                "Who <b>called</b>? · What <b>happened</b>?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Las <b>preguntas indirectas</b> no invierten: <i>Do you know where <b>the lift is</b>?</i> (✗ <i>where is the lift</i>). Son más corteses."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.3",
+              "label": "Interrogativos"
+            },
+            {
+              "idx": "8.3",
+              "label": "Reported questions"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Do</b> you have a reservation?",
@@ -1354,6 +1664,67 @@
       "title": "Oraciones negativas",
       "level": "A1",
       "rule": "Para negar se añade <b>not</b> al auxiliar. Sin auxiliar propio, se usa <b>do/does/did + not</b> + verbo base (I <b>don't</b> know, She <b>doesn't</b> work, They <b>didn't</b> call). Con <b>be</b> y con modales, 'not' va directo (I'm <b>not</b> ready, You <b>can't</b> park here). En 3ª persona la -s va al auxiliar, no al verbo (doesn't <b>work</b>, no 'doesn't works'). Doble negación NO se usa: 'I don't know <b>anything</b>' (no 'I don't know nothing').",
+      "lesson": [
+        {
+          "def": "Se niega con <b>not</b> detrás del auxiliar. Si no hay auxiliar, se usa <b>don't / doesn't / didn't</b> + verbo base."
+        },
+        {
+          "table": {
+            "head": [
+              "Caso",
+              "Afirmativa",
+              "Negativa"
+            ],
+            "rows": [
+              [
+                "be",
+                "I'm ready.",
+                "I'<b>m not</b> ready."
+              ],
+              [
+                "Modal",
+                "You can park here.",
+                "You <b>can't</b> park here."
+              ],
+              [
+                "Presente",
+                "She works on Sundays.",
+                "She <b>doesn't work</b> on Sundays."
+              ],
+              [
+                "Pasado",
+                "They called.",
+                "They <b>didn't call</b>."
+              ],
+              [
+                "Perfect",
+                "We've finished.",
+                "We <b>haven't</b> finished."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "La -s y el pasado se van al auxiliar: <i>✗ She doesn't works · ✗ They didn't called</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "contracciones",
+            "html": "isn't, aren't, wasn't, weren't, don't, doesn't, didn't, haven't, hasn't, won't (will not), can't, shouldn't. En hablado se usan siempre; en escritura formal, la forma larga."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.3",
+              "label": "Doble negación"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I <b class=\"hl\">don't</b> have your reservation here.",
@@ -1547,6 +1918,62 @@
       "title": "Question tags (isn't it?, do you?)",
       "level": "B1",
       "rule": "Son coletillas breves al final de una afirmación para pedir confirmación ('¿verdad?', '¿no?'). Regla: si la frase es <b>afirmativa</b>, la coletilla es <b>negativa</b>, y viceversa. Se repite el <b>auxiliar</b> (o be) y el <b>pronombre</b> sujeto: 'You're new here, <b>aren't you</b>?', 'She didn't call, <b>did she</b>?'. Si no hay auxiliar, se usa do/does/did: 'You know him, <b>don't you</b>?'. La entonación baja pide confirmación; la que sube, es una pregunta real.",
+      "lesson": [
+        {
+          "def": "Las <b>question tags</b> son coletillas («¿verdad?», «¿no?»): repiten el auxiliar con el sujeto y <b>invierten la polaridad</b>."
+        },
+        {
+          "formula": [
+            "Afirmativa",
+            "→",
+            "tag negativa",
+            "/",
+            "Negativa",
+            "→",
+            "tag afirmativa"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Frase",
+              "Tag"
+            ],
+            "rows": [
+              [
+                "You're new here,",
+                "<b>aren't you</b>?"
+              ],
+              [
+                "She works nights,",
+                "<b>doesn't she</b>?"
+              ],
+              [
+                "They didn't pay,",
+                "<b>did they</b>?"
+              ],
+              [
+                "You can swim,",
+                "<b>can't you</b>?"
+              ],
+              [
+                "I'm late,",
+                "<b>aren't I</b>? (excepción)"
+              ],
+              [
+                "Let's go,",
+                "<b>shall we</b>?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Entonación: <b>baja</b> = esperas que te den la razón; <b>sube</b> = preguntas de verdad."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "You have a reservation, <b class=\"hl\">don't you</b>?",
@@ -1740,6 +2167,60 @@
       "title": "Imperativo y sugerencias (Let's, Why don't we)",
       "level": "A2",
       "rule": "El <b>imperativo</b> da órdenes, instrucciones o invitaciones usando el verbo en <b>base</b>, sin sujeto (Sign here. Please wait.). En negativa: <b>Don't</b> + verbo (Don't worry). Para <b>sugerencias</b> y propuestas conjuntas: <b>Let's</b> + verbo (Let's start), <b>Why don't we/you…?</b>, <b>How about</b> + -ing?, <b>Shall we…?</b>, <b>Let me</b> + verbo (para ofrecerte a hacer algo). Añadir <b>please</b> suaviza el imperativo, clave en atención al cliente.",
+      "lesson": [
+        {
+          "def": "El <b>imperativo</b> usa el verbo en base sin sujeto. Para proponer algo juntos: <b>Let's</b>, <b>Why don't we…?</b>, <b>How about…?</b>"
+        },
+        {
+          "table": {
+            "head": [
+              "Función",
+              "Estructura",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Instrucción",
+                "verbo base",
+                "<b>Sign</b> here, please."
+              ],
+              [
+                "Prohibición",
+                "Don't + verbo",
+                "<b>Don't</b> leave valuables in the car."
+              ],
+              [
+                "Propuesta conjunta",
+                "Let's + verbo",
+                "<b>Let's</b> start the meeting."
+              ],
+              [
+                "Sugerencia",
+                "Why don't we/you + verbo?",
+                "<b>Why don't you</b> try the spa?"
+              ],
+              [
+                "Sugerencia",
+                "How about / What about + -ing?",
+                "<b>How about</b> meet<b>ing</b> at six?"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Un imperativo seco puede sonar brusco a un cliente: añade <i>please</i>, o mejor usa <i>Could you…?</i> / <i>Would you mind…?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "22.3",
+              "label": "Sugerir y aconsejar"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Please sign</b> here to confirm.",
@@ -1933,6 +2414,65 @@
       "title": "Orden con phrasal verbs separables (turn it off)",
       "level": "B1",
       "rule": "Muchos phrasal verbs son <b>separables</b>: el objeto puede ir entre el verbo y la partícula, o después (turn <b>off</b> the light = turn the light <b>off</b>). Pero si el objeto es un <b>pronombre</b>, va OBLIGATORIAMENTE en medio (turn <b>it</b> off, nunca 'turn off it'). Otros son <b>inseparables</b>: el objeto siempre va después (look after <b>the baby</b>, no 'look the baby after'). Es un error clásico colocar el pronombre al final con los separables.",
+      "lesson": [
+        {
+          "def": "Muchos <b>phrasal verbs</b> son <b>separables</b>: el objeto puede ir en medio o detrás. Pero si el objeto es un <b>pronombre</b>, va <b>siempre en medio</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Objeto",
+              "Posición",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Sustantivo",
+                "en medio o detrás",
+                "Turn <b>the lights</b> off. · Turn off <b>the lights</b>."
+              ],
+              [
+                "Pronombre",
+                "solo en medio",
+                "Turn <b>them</b> off. (✗ turn off them)"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Ejemplos",
+            "head": [
+              "Separables",
+              "Inseparables"
+            ],
+            "rows": [
+              [
+                "turn on/off, pick up, fill in, put on, give back, call back",
+                "look after, get on, deal with, look for, run into"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Los <b>inseparables</b> nunca se parten: <i>I'll look <b>after it</b></i> (✗ <i>look it after</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "11.4",
+              "label": "Phrasal verbs por frecuencia"
+            },
+            {
+              "idx": "11.9",
+              "label": "Phrasal verbs por partícula"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "Please <b class=\"hl\">turn off</b> the lights when you leave.",

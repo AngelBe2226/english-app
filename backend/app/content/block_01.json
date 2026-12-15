@@ -1187,6 +1187,96 @@
       "title": "Relativos",
       "level": "B1",
       "rule": "Unen dos ideas en una sola frase, describiendo a un sustantivo ya mencionado (como un adjetivo largo). <b>who/whom</b> para personas, <b>which</b> para cosas, <b>that</b> para ambos (solo en restrictivas), <b>whose</b> para posesión, y <b>where/when/why</b> para lugar, tiempo y razón. En las cláusulas <b>restrictivas</b> (esenciales, sin comas) el relativo puede <b>omitirse</b> si es el objeto (the offer (that) I sent).",
+      "lesson": [
+        {
+          "def": "Un <b>pronombre relativo</b> une dos frases describiendo a un sustantivo que ya ha salido: <i>The guest <b>who</b> called is here.</i> Funciona como un adjetivo largo pegado al sustantivo."
+        },
+        {
+          "table": {
+            "head": [
+              "Relativo",
+              "Se refiere a",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "<b>who</b>",
+                "personas",
+                "The guest <b>who</b> complained…"
+              ],
+              [
+                "<b>which</b>",
+                "cosas, animales",
+                "The room <b>which</b> I booked…"
+              ],
+              [
+                "<b>that</b>",
+                "personas o cosas (solo restrictivas)",
+                "The key <b>that</b> you lost…"
+              ],
+              [
+                "<b>whose</b>",
+                "posesión («cuyo»)",
+                "The man <b>whose</b> wallet was stolen…"
+              ],
+              [
+                "<b>where / when / why</b>",
+                "lugar / tiempo / razón",
+                "The hotel <b>where</b> we stayed…"
+              ],
+              [
+                "<b>whom</b>",
+                "persona objeto (formal)",
+                "The client <b>whom</b> we met…"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Restrictivas y explicativas"
+        },
+        {
+          "uses": [
+            {
+              "title": "Restrictiva (sin comas): dice CUÁL",
+              "ex": [
+                "The guests <b>who arrived late</b> missed dinner."
+              ],
+              "gloss": "Solo los que llegaron tarde. Puede ir con that y, si el relativo es objeto, puede omitirse: The room (that) I booked."
+            },
+            {
+              "title": "Explicativa (entre comas): añade un dato",
+              "ex": [
+                "Our chef, <b>who trained in Lyon</b>, is excellent."
+              ],
+              "gloss": "La información sobra para identificar. Nunca con that ni se omite."
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "No repitas el pronombre: <i>✗ The room which I booked <b>it</b></i> → <i>The room which I booked</i>. El relativo ya ocupa ese lugar."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Preposición al final en el habla: <i>the hotel (that) I stayed <b>at</b></i>. Formal: <i>the hotel <b>at which</b> I stayed</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "6.2",
+              "label": "Oraciones de relativo"
+            },
+            {
+              "idx": "1.3",
+              "label": "Interrogativos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "The woman <b class=\"hl\">who</b> called is my boss.",
@@ -1413,6 +1503,82 @@
       "title": "Reflexivos y enfáticos",
       "level": "A2",
       "rule": "La misma palabra (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) tiene <b>dos usos</b>. <b>Reflexivo</b>: cuando el sujeto y el objeto son <b>la misma persona</b> (She hurt herself). <b>Enfático</b>: para <b>recalcar</b> que fue esa persona y no otra (I'll do it myself). Se distinguen por la posición: el reflexivo es objeto del verbo; el enfático es opcional y solo refuerza.",
+      "lesson": [
+        {
+          "def": "<i>myself, yourself, himself…</i> tienen <b>dos usos</b>: <b>reflexivo</b> (la acción vuelve al sujeto) y <b>enfático</b> (fue esa persona y no otra)."
+        },
+        {
+          "table": {
+            "head": [
+              "Sujeto",
+              "Reflexivo / enfático"
+            ],
+            "rows": [
+              [
+                "I",
+                "myself"
+              ],
+              [
+                "you (sing.)",
+                "yourself"
+              ],
+              [
+                "he / she / it",
+                "himself / herself / itself"
+              ],
+              [
+                "we",
+                "ourselves"
+              ],
+              [
+                "you (pl.)",
+                "yourselves"
+              ],
+              [
+                "they",
+                "themselves"
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "Reflexivo: sujeto = objeto",
+              "ex": [
+                "She cut <b>herself</b> in the kitchen.",
+                "Help <b>yourself</b> to coffee."
+              ],
+              "gloss": "Help yourself = sírvete tú mismo."
+            },
+            {
+              "title": "Enfático: «yo mismo»",
+              "ex": [
+                "The manager <b>himself</b> apologized.",
+                "I'll do it <b>myself</b>."
+              ]
+            },
+            {
+              "title": "by + reflexivo = solo, sin ayuda",
+              "ex": [
+                "She runs the bar <b>by herself</b>."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Muchos verbos reflexivos en español <b>no lo son</b> en inglés: <i>levantarse = get up, ducharse = shower, sentarse = sit down, relajarse = relax</i>. <i>✗ I shower myself</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "each other",
+            "html": "Acción mutua: <i>They help <b>each other</b></i> (se ayudan mutuamente) ≠ <i>They help <b>themselves</b></i> (cada uno a sí mismo)."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "I taught <span class=\"r-refl\">myself</span> English.",
@@ -1639,6 +1805,102 @@
       "title": "Indefinidos",
       "level": "A2",
       "rule": "Se construyen combinando <b>some / any / no / every</b> con <b>-body/-one</b> (personas), <b>-thing</b> (cosas) o <b>-where</b> (lugares). Criterio: <b>some-</b> en afirmativas y ofrecimientos (Someone called; Would you like something?); <b>any-</b> en negativas y preguntas (Is there anything?); <b>no-</b> ya es negativo, así que el verbo va en afirmativo (Nobody came); <b>every-</b> = la totalidad (Everyone knows). Todos llevan el verbo en <b>singular</b>.",
+      "lesson": [
+        {
+          "def": "Los <b>indefinidos</b> combinan <b>some / any / no / every</b> con <b>-body / -one</b> (personas), <b>-thing</b> (cosas) y <b>-where</b> (lugares)."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "-body / -one",
+              "-thing",
+              "-where"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "some-",
+                "someone",
+                "something",
+                "somewhere"
+              ],
+              [
+                "any-",
+                "anyone",
+                "anything",
+                "anywhere"
+              ],
+              [
+                "no-",
+                "no one / nobody",
+                "nothing",
+                "nowhere"
+              ],
+              [
+                "every-",
+                "everyone",
+                "everything",
+                "everywhere"
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "some-: afirmativas y ofrecimientos",
+              "ex": [
+                "<b>Someone</b> left a bag here.",
+                "Would you like <b>something</b> to drink?"
+              ]
+            },
+            {
+              "title": "any-: negativas y preguntas",
+              "ex": [
+                "Is there <b>anything</b> I can do?",
+                "I didn't see <b>anyone</b>."
+              ]
+            },
+            {
+              "title": "any- en afirmativa = cualquiera",
+              "ex": [
+                "Sit <b>anywhere</b> you like."
+              ]
+            },
+            {
+              "title": "no-: negación con verbo afirmativo",
+              "ex": [
+                "<b>Nobody</b> answered.",
+                "There's <b>nothing</b> in the safe."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Una sola negación por frase: <i>✗ I didn't see nobody</i> → <i>I didn't see <b>anybody</b></i> o <i>I saw <b>nobody</b></i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Van con verbo en <b>singular</b>: <i>Everyone <b>is</b> here.</i> Pero el posesivo suele ser <i>their</i>: <i>Everyone has <b>their</b> key.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.10",
+              "label": "some / any / no"
+            },
+            {
+              "idx": "24.3",
+              "label": "Doble negación"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Someone</b> called you.",
@@ -1865,6 +2127,58 @@
       "title": "De lugar (adverbios pronominales)",
       "level": "A1",
       "rule": "Son adverbios pronominales que responden a '¿dónde?' sin nombrar el lugar: <b>here</b> (aquí), <b>there</b> (ahí/allí), <b>somewhere</b> (en algún sitio), <b>anywhere</b> (en cualquier sitio; en preguntas/negativas = algún/ningún sitio), <b>nowhere</b> (en ningún sitio) y <b>everywhere</b> (en todas partes). Siguen la misma lógica some/any/no/every de los indefinidos, y por ser adverbios <b>no llevan preposición</b> (go there, no 'go to there').",
+      "lesson": [
+        {
+          "def": "Responden a <b>«¿dónde?»</b> sin nombrar el lugar. Siguen la misma lógica que <i>some / any / no / every</i>."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "here / there",
+                "aquí / ahí, allí",
+                "Please wait <b>here</b>. Your table is over <b>there</b>."
+              ],
+              [
+                "somewhere",
+                "en algún sitio",
+                "I left my phone <b>somewhere</b>."
+              ],
+              [
+                "anywhere",
+                "algún sitio (preg.) / ningún sitio (neg.) / cualquier sitio",
+                "Can I park <b>anywhere</b>?"
+              ],
+              [
+                "nowhere",
+                "en ningún sitio",
+                "There's <b>nowhere</b> to sit."
+              ],
+              [
+                "everywhere",
+                "en todas partes",
+                "We looked <b>everywhere</b>."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "<i>Here you are / Here you go</i> = «aquí tiene» al entregar algo. <i>There you go</i> = «ya está». Muy útiles en hostelería."
+          }
+        },
+        {
+          "tip": {
+            "html": "Sin preposición delante: <i>✗ in here / ✗ to there</i> en la mayoría de casos: <i>Come <b>here</b>. Go <b>there</b>.</i> (sí se dice <i>in here</i> = aquí dentro)."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "Come <b class=\"hl\">here</b>, please.",
@@ -2091,6 +2405,96 @@
       "title": "Artículos: a / an / the / Ø",
       "level": "A1",
       "rule": "Los artículos son determinantes que preceden al sustantivo. <b>a/an</b> (indefinido) presenta algo <b>por primera vez</b> o no específico: <b>a</b> ante sonido consonántico (a hotel, a university) y <b>an</b> ante sonido vocálico (an hour, an email). <b>the</b> (definido) se usa cuando emisor y receptor <b>saben cuál</b> es (ya mencionado, único, o por contexto). El <b>artículo cero (Ø)</b> aparece con plurales o incontables en sentido general (Ø prices rose) y con la mayoría de nombres propios. Regla de oro: primera mención <b>a/an</b>, mención posterior <b>the</b>.",
+      "lesson": [
+        {
+          "def": "Los artículos acompañan al sustantivo. <b>a / an</b> presenta algo nuevo o no concreto; <b>the</b> señala algo que los dos conocemos; <b>Ø</b> (sin artículo) habla en general."
+        },
+        {
+          "scene": {
+            "title": "En recepción",
+            "lines": [
+              {
+                "en": "I'd like <b>a</b> room for tonight.",
+                "es": "Una habitación cualquiera."
+              },
+              {
+                "en": "<b>The</b> room on the fifth floor has <b>a</b> view.",
+                "es": "Ya sabemos cuál."
+              },
+              {
+                "en": "Guests love <b>Ø</b> views like that.",
+                "es": "En general."
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": [
+              "Artículo",
+              "Cuándo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "<b>a</b>",
+                "ante sonido consonántico",
+                "a hotel · <b>a</b> university (/juː/)"
+              ],
+              [
+                "<b>an</b>",
+                "ante sonido vocálico",
+                "an email · <b>an</b> hour (h muda)"
+              ],
+              [
+                "<b>the</b>",
+                "algo concreto, único o ya mencionado",
+                "the manager · the sun · the bill"
+              ],
+              [
+                "<b>Ø</b>",
+                "plurales e incontables en general",
+                "Ø Breakfast is important. I love Ø dogs."
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "Profesiones llevan a/an",
+              "ex": [
+                "She's <b>a</b> receptionist."
+              ],
+              "gloss": "En español: «es recepcionista»."
+            },
+            {
+              "title": "Sin artículo: comidas, idiomas, días, muchos lugares",
+              "ex": [
+                "We have <b>Ø</b> lunch at two.",
+                "I go to <b>Ø</b> work by bus."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Generalizar en inglés = <b>sin artículo</b>: <i>✗ The life is beautiful</i> → <i>Life is beautiful</i>. <i>✗ The tourists spend a lot</i> (si hablas de todos) → <i>Tourists spend a lot</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.8",
+              "label": "Errores con artículos"
+            },
+            {
+              "idx": "1.10",
+              "label": "some / any"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "We booked <b class=\"hl\">a</b> room with <b class=\"hl\">a</b> sea view.",
@@ -2317,6 +2721,77 @@
       "title": "Cuantificadores: some / any / no",
       "level": "A1",
       "rule": "Indican una cantidad indefinida. <b>some</b> (algo de, algunos) se usa en <b>afirmativas</b> y en <b>ofertas o peticiones</b> (Would you like some tea?). <b>any</b> (algo, nada, cualquiera) aparece en <b>negativas</b> y <b>preguntas</b> (Is there any milk?), y en afirmativas significa 'cualquiera' (any room will do). <b>no</b> (ningún) es negativo por sí mismo, así que el verbo va en <b>afirmativo</b> (There's no time). Sirven con incontables (some water) y con contables en plural (some rooms).",
+      "lesson": [
+        {
+          "def": "<b>some / any / no</b> indican una cantidad indeterminada, con contables en plural o incontables."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Afirmativa",
+              "Negativa",
+              "Pregunta"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Uso típico",
+                "We have <b>some</b> rooms.",
+                "We don't have <b>any</b> rooms.",
+                "Do you have <b>any</b> rooms?"
+              ],
+              [
+                "Con no",
+                "We have <b>no</b> rooms.",
+                "—",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "some en preguntas que son ofrecimiento o petición",
+              "ex": [
+                "Would you like <b>some</b> water?",
+                "Can I have <b>some</b> towels?"
+              ],
+              "gloss": "Esperas un sí."
+            },
+            {
+              "title": "any en afirmativa = cualquiera",
+              "ex": [
+                "Take <b>any</b> seat."
+              ]
+            },
+            {
+              "title": "no = not any (más enfático)",
+              "ex": [
+                "There's <b>no</b> hot water."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "<i>no</i> + verbo afirmativo; <i>any</i> + verbo negativo. Nunca los dos: <i>✗ There isn't no milk</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.7",
+              "label": "Indefinidos"
+            },
+            {
+              "idx": "1.11",
+              "label": "much / many"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "There are <b class=\"hl\">some</b> rooms available tonight.",
@@ -2543,6 +3018,103 @@
       "title": "much / many / a lot of / (a) few / (a) little",
       "level": "A2",
       "rule": "La cantidad cambia según el sustantivo sea <b>contable</b> o <b>incontable</b>. <b>many</b> + contables (many rooms); <b>much</b> + incontables (much time), casi siempre en negativas/preguntas. <b>a lot of / lots of</b> valen para ambos y dominan en afirmativas (a lot of guests, a lot of money). Poca cantidad: <b>(a) few</b> + contables, <b>(a) little</b> + incontables. Ojo al matiz: <b>a few / a little</b> = 'algo, suficiente' (positivo); <b>few / little</b> (sin 'a') = 'casi nada' (negativo).",
+      "lesson": [
+        {
+          "def": "Para hablar de <b>cuánto</b>, primero mira si el sustantivo es <b>contable</b> (rooms, guests) o <b>incontable</b> (time, money, information)."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Contables",
+              "Incontables"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Mucho",
+                "many (neg./preg.) · a lot of",
+                "much (neg./preg.) · a lot of"
+              ],
+              [
+                "Poco (positivo)",
+                "a few = algunos",
+                "a little = un poco"
+              ],
+              [
+                "Poco (negativo)",
+                "few = pocos, casi ninguno",
+                "little = poco, casi nada"
+              ],
+              [
+                "¿Cuánto?",
+                "How many…?",
+                "How much…?"
+              ]
+            ]
+          }
+        },
+        {
+          "bars": {
+            "caption": "De más a menos",
+            "items": [
+              [
+                "a lot of",
+                90
+              ],
+              [
+                "many / much",
+                75
+              ],
+              [
+                "some",
+                50
+              ],
+              [
+                "a few / a little",
+                30
+              ],
+              [
+                "few / little",
+                12
+              ],
+              [
+                "no / none",
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "a few / a little: suficiente, visión positiva",
+              "ex": [
+                "We have <b>a few</b> rooms left. Don't worry."
+              ]
+            },
+            {
+              "title": "few / little: insuficiente, visión negativa",
+              "ex": [
+                "<b>Few</b> guests came. It was a disaster."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Incontables en inglés que en español se cuentan: <i>information, advice, luggage, furniture, news, money</i>. <i>✗ many informations</i> → <i>much information / a lot of information</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "24.7",
+              "label": "Plurales e incontables"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "How <b class=\"hl\">many</b> guests are checking in today?",
@@ -2769,6 +3341,66 @@
       "title": "all / both / every / each",
       "level": "A2",
       "rule": "Cuantifican grupos, pero con matices. <b>all</b> = el total (3+), va con plural o incontable (all guests, all day). <b>both</b> = los dos (exactamente 2) + plural (both rooms). <b>every</b> = cada uno visto como el conjunto completo, + singular (every guest matters). <b>each</b> = cada uno visto de forma individual, + singular (each room has a key). Every/each se parecen: usa <b>each</b> para grupos pequeños o cuando resaltas lo individual; <b>every</b> para generalizar o con grupos grandes.",
+      "lesson": [
+        {
+          "def": "Cuantificadores de grupo: <b>all</b> (todos), <b>both</b> (los dos), <b>every</b> (cada, todos vistos como conjunto) y <b>each</b> (cada uno por separado)."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Cuántos",
+              "Va con",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "all",
+                "3 o más / todo",
+                "plural o incontable",
+                "<b>All</b> guests must check out by 11."
+              ],
+              [
+                "both",
+                "exactamente 2",
+                "plural",
+                "<b>Both</b> rooms have a balcony."
+              ],
+              [
+                "every",
+                "todos (3+), como grupo",
+                "singular",
+                "<b>Every</b> room has Wi-Fi."
+              ],
+              [
+                "each",
+                "cada uno, individual (2+)",
+                "singular",
+                "<b>Each</b> guest gets a welcome drink."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<b>every</b> + singular aunque signifique «todos»: <i>✗ every rooms</i> → <i>every room</i>. Y <i>every day</i> (todos los días) ≠ <i>everyday</i> (adjetivo: cotidiano)."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Con pronombre se usa <b>of</b>: <i>all <b>of</b> them, both <b>of</b> us, each <b>of</b> you</i> (nunca <i>✗ every of</i> → <i>every one of</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.13",
+              "label": "either / neither"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">All</b> guests must check out by noon.",
@@ -2995,6 +3627,76 @@
       "title": "either / neither / none",
       "level": "B1",
       "rule": "Sirven para hablar de opciones en negativo o de elección entre dos. <b>either</b> = 'cualquiera de los dos' o 'uno u otro' (either date works); en negativas, 'ninguno de los dos' (I don't like either). <b>neither</b> = 'ninguno de los dos', ya es negativo, así que el verbo va en <b>afirmativo</b> y en <b>singular</b> (neither option is good). <b>none</b> = 'ninguno' de un grupo de tres o más (none of the rooms are ready). Construcciones típicas: <b>either… or</b> (uno u otro) y <b>neither… nor</b> (ni uno ni otro).",
+      "lesson": [
+        {
+          "def": "Para elegir <b>entre dos</b>: <b>either</b> (cualquiera de los dos / uno u otro), <b>neither</b> (ninguno de los dos). Para más de dos en negativo: <b>none</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Significado",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "either",
+                "cualquiera de los dos",
+                "<b>Either</b> date works for us."
+              ],
+              [
+                "not … either",
+                "ninguno de los dos",
+                "I don't like <b>either</b> option."
+              ],
+              [
+                "neither",
+                "ninguno (ya es negativo)",
+                "<b>Neither</b> room is ready."
+              ],
+              [
+                "either … or",
+                "o … o",
+                "Pay <b>either</b> by card <b>or</b> in cash."
+              ],
+              [
+                "neither … nor",
+                "ni … ni",
+                "<b>Neither</b> the bar <b>nor</b> the pool is open."
+              ],
+              [
+                "none (of)",
+                "ninguno (de 3+)",
+                "<b>None of</b> the rooms are free."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>neither</i> ya niega: el verbo va en afirmativo. <i>✗ Neither room isn't ready</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "title": "me neither / me too",
+            "html": "<i>I'm tired. — Me too.</i> · <i>I'm not tired. — <b>Me neither.</b></i> (formal: <i>Neither am I</i>)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.12",
+              "label": "all / both / every / each"
+            },
+            {
+              "idx": "7.7",
+              "label": "So do I / Neither do I"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">Either</b> Monday or Tuesday works for me.",
@@ -3221,6 +3923,88 @@
       "title": "Genitivo sajón vs 'of' (posesión)",
       "level": "A2",
       "rule": "Para expresar pertenencia hay dos vías. El <b>genitivo sajón</b> ('s / s') se usa sobre todo con <b>personas, animales y tiempo</b>: <b>-'s</b> en singular y plurales irregulares (the guest's key, the children's menu) y solo <b>apóstrofo</b> tras plural en -s (the guests' keys). La estructura con <b>of</b> se prefiere para <b>cosas e ideas</b> (the price of the room, the end of the day). Con dos poseedores: 's en el segundo si comparten (Ann and Tom's office) o en ambos si no (Ann's and Tom's offices).",
+      "lesson": [
+        {
+          "def": "Dos formas de expresar <b>posesión</b>: el <b>genitivo sajón</b> (<i>the guest's room</i>) y la estructura con <b>of</b> (<i>the door of the room</i>)."
+        },
+        {
+          "formula": [
+            "poseedor",
+            "+",
+            "'s",
+            "+",
+            "cosa poseída"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Caso",
+              "Forma",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Singular",
+                "+ 's",
+                "the manager<b>'s</b> office"
+              ],
+              [
+                "Plural en -s",
+                "+ '",
+                "the guests<b>'</b> luggage"
+              ],
+              [
+                "Plural irregular",
+                "+ 's",
+                "the children<b>'s</b> menu"
+              ],
+              [
+                "Dos poseedores",
+                "'s solo al final",
+                "Tom and Ana<b>'s</b> wedding"
+              ],
+              [
+                "Lugares (casa, tienda)",
+                "'s sin sustantivo",
+                "at the doctor<b>'s</b>, at Mary<b>'s</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "uses": [
+            {
+              "title": "'s: personas, animales, organizaciones y tiempo",
+              "ex": [
+                "the company<b>'s</b> profits",
+                "a week<b>'s</b> holiday",
+                "today<b>'s</b> menu"
+              ]
+            },
+            {
+              "title": "of: cosas y partes",
+              "ex": [
+                "the end <b>of</b> the corridor",
+                "the name <b>of</b> the hotel"
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "No traduzcas «el coche de mi jefe» como <i>✗ the car of my boss</i>: con personas, <i>my boss's car</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.2",
+              "label": "Posesivos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "This is the <b class=\"hl\">manager's</b> office.",
@@ -3447,6 +4231,40 @@
       "title": "'one' / 'ones' (pro-forma)",
       "level": "A2",
       "rule": "<b>one</b> (singular) y <b>ones</b> (plural) sustituyen a un sustantivo <b>contable</b> ya mencionado para no repetirlo (I'll take the red one). Se usan tras un adjetivo (a cheaper one), tras this/that/these/those (I prefer these ones) y en preguntas de elección (Which one?). No sustituyen incontables: para 'agua', 'dinero' o 'información' se omite o se usa 'some', nunca 'one'. Con posesivos o números suele bastar el adjetivo solo (I like yours), pero 'one/ones' aclara cuando hay ambigüedad.",
+      "lesson": [
+        {
+          "def": "<b>one / ones</b> sustituyen a un sustantivo contable ya mencionado para no repetirlo: <i>I don't like this room. Can I see another <b>one</b>?</i>"
+        },
+        {
+          "uses": [
+            {
+              "title": "Tras adjetivo",
+              "ex": [
+                "The blue towel or the white <b>one</b>?",
+                "We have cheaper <b>ones</b>."
+              ]
+            },
+            {
+              "title": "Tras which / this / that / the",
+              "ex": [
+                "<b>Which one</b> would you like?",
+                "<b>The one</b> by the window."
+              ]
+            },
+            {
+              "title": "the one(s) + relativo o preposición",
+              "ex": [
+                "The guests are <b>the ones</b> who booked online."
+              ]
+            }
+          ]
+        },
+        {
+          "tip": {
+            "html": "Con <b>incontables</b> no se usa: <i>✗ I prefer the hot one (water)</i> → <i>I prefer hot water</i> / <i>the hot <b>kind</b></i>. Tras un posesivo solo, usa el posesivo pronombre: <i>my car or <b>yours</b></i> (no <i>✗ your one</i> en registro cuidado)."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "I'll take the blue <b class=\"hl\">one</b>.",
@@ -3673,6 +4491,75 @@
       "title": "'it' y 'there' como sujetos (impersonal / existencial)",
       "level": "A2",
       "rule": "En inglés el sujeto casi nunca se omite, así que se usan sujetos 'vacíos'. <b>there + be</b> introduce la <b>existencia</b> de algo ('hay'): concuerda con lo que sigue (there <b>is</b> a problem / there <b>are</b> two rooms). <b>it</b> es el sujeto <b>impersonal</b> para el tiempo atmosférico, la hora, la distancia, la temperatura y valoraciones (it's raining, it's five o'clock, it's easy to book). No confundas: 'hay' = <b>there is/are</b>, nunca 'it has' ni 'have'. En español ambos suelen no traducirse, pero en inglés son obligatorios.",
+      "lesson": [
+        {
+          "def": "En inglés la frase necesita sujeto, aunque esté «vacío». <b>there + be</b> = «hay» (existencia). <b>it</b> = sujeto impersonal (tiempo, hora, distancia, opiniones)."
+        },
+        {
+          "table": {
+            "head": [
+              "Estructura",
+              "Uso",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "there is + singular / incontable",
+                "hay (uno)",
+                "<b>There is</b> a problem with the safe."
+              ],
+              [
+                "there are + plural",
+                "hay (varios)",
+                "<b>There are</b> two rooms left."
+              ],
+              [
+                "there was / were / will be / has been",
+                "había, habrá…",
+                "<b>There was</b> a delay."
+              ],
+              [
+                "it + be + tiempo / hora",
+                "impersonal",
+                "<b>It's</b> raining. <b>It's</b> ten o'clock."
+              ],
+              [
+                "it + be + distancia",
+                "impersonal",
+                "<b>It's</b> five minutes from here."
+              ],
+              [
+                "it + be + adj + to…",
+                "sujeto anticipado",
+                "<b>It's</b> easy to find."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "«Es importante llegar pronto» → <i><b>It</b> is important to arrive early</i> (nunca <i>✗ Is important…</i>). «Hay que…» → <i>You have to…</i>, no <i>✗ There is to…</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Para presentar algo nuevo: <i>there</i>. Para hablar de algo ya presentado: <i>it</i>. <i>There's a pool on the roof. <b>It</b> opens at nine.</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.1",
+              "label": "Pronombres personales"
+            },
+            {
+              "idx": "24.2",
+              "label": "Orden de palabras"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<b class=\"hl\">There is</b> a message for you at reception.",

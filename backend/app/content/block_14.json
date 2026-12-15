@@ -15,6 +15,82 @@
       "title": "Sonidos difíciles para hispanohablantes",
       "level": "A2",
       "rule": "Cinco sonidos que <b>no existen o son distintos</b> en español y que, mal pronunciados, cambian el significado de la palabra: la <b>TH</b> (think, this) con la lengua entre los dientes; la <b>V</b> (very) mordiendo el labio, distinta de la B; la <b>H</b> aspirada (house); la <b>SH</b> (ship); y la <b>Z</b> sonora (houses). No son un detalle estético: confundir very/berry o think/sink cambia lo que dices.",
+      "lesson": [
+        {
+          "def": "Cinco sonidos que el español no tiene y que, mal pronunciados, <b>cambian la palabra</b>. Practícalos despacio y con «Dilo tú»."
+        },
+        {
+          "table": {
+            "head": [
+              "Sonido",
+              "Cómo se hace",
+              "Ejemplos",
+              "Error típico"
+            ],
+            "rows": [
+              [
+                "/θ/ <b>th</b> sorda",
+                "lengua entre los dientes, soplar (como la z de Castilla)",
+                "think, thanks, three",
+                "«tink», «sanks»"
+              ],
+              [
+                "/ð/ <b>th</b> sonora",
+                "igual, pero vibrando la garganta",
+                "this, the, mother",
+                "«dis», «de»"
+              ],
+              [
+                "/v/",
+                "dientes de arriba sobre el labio de abajo, vibrando",
+                "very, van, have",
+                "«bery» (= berry)"
+              ],
+              [
+                "/h/",
+                "aire suave desde la garganta, sin raspar",
+                "hotel, how, house",
+                "«jotel» (j española)"
+              ],
+              [
+                "/ʃ/ vs /tʃ/",
+                "sh = sin golpe · ch = con golpe",
+                "ship / chip · wash / watch",
+                "confundirlos"
+              ],
+              [
+                "/z/",
+                "s vibrante (como una abeja)",
+                "is, was, easy, please",
+                "«is» con s sorda"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Pon la mano en la garganta: en <b>/v/, /ð/, /z/</b> tiene que vibrar. En /f/, /θ/, /s/, no."
+          }
+        },
+        {
+          "tip": {
+            "html": "La <b>-s final</b> de <i>is, was, has, does, rooms</i> suena casi siempre <b>/z/</b>, no /s/."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.10",
+              "label": "Pares mínimos"
+            },
+            {
+              "idx": "14.9",
+              "label": "Alfabeto fonético"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-verb\">very</span> (muy) vs. <span class=\"r-verb\">berry</span> (baya) — la diferencia es solo V vs. B",
@@ -286,6 +362,61 @@
       "title": "Vocales largas vs. cortas",
       "level": "B1",
       "rule": "El inglés <b>distingue significado</b> según la <b>duración</b> de la vocal, algo que el español no hace: <b>ship</b> (barco, corta) ≠ <b>sheep</b> (oveja, larga); <b>live</b> ≠ <b>leave</b>; <b>full</b> ≠ <b>fool</b>. Alargar o acortar mal la vocal puede cambiar la palabra por completo, así que la duración es tan importante como el propio sonido.",
+      "lesson": [
+        {
+          "def": "En inglés la <b>duración</b> (y la tensión) de la vocal cambia el significado. El español no lo distingue, por eso hay que entrenar el oído."
+        },
+        {
+          "table": {
+            "head": [
+              "Corta (relajada)",
+              "Larga (tensa)",
+              "Significado"
+            ],
+            "rows": [
+              [
+                "/ɪ/ ship, live, fill",
+                "/iː/ sheep, leave, feel",
+                "barco/oveja · vivir/irse · llenar/sentir"
+              ],
+              [
+                "/ʊ/ full, pull, look",
+                "/uː/ fool, pool, Luke",
+                "lleno/tonto · tirar/piscina"
+              ],
+              [
+                "/æ/ hat, cat, bad",
+                "/ɑː/ heart, cart, bard",
+                "sombrero/corazón"
+              ],
+              [
+                "/ɒ/ cot, not (R. U.)",
+                "/ɔː/ caught, nought",
+                "cuna/atrapó"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "/iː/ = sonríe y alarga («iii»). /ɪ/ = boca relajada, sonido entre la i y la e española, muy corto."
+          }
+        },
+        {
+          "tip": {
+            "html": "Cuidado con palabras de hostelería: <i>sheet</i> (sábana) ≠ <i>shit</i>, <i>beach</i> ≠ <i>bitch</i>. Alarga bien la /iː/."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.10",
+              "label": "Pares mínimos"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I need to <span class=\"r-verb\">book</span> (corta) three rooms, not <span class=\"r-verb\">boot</span> them out. (juego fonético para practicar)",
@@ -542,6 +673,58 @@
       "title": "Acento e intonación",
       "level": "B2",
       "rule": "El <b>acento</b> (word stress) es la sílaba que suena más fuerte dentro de una palabra o frase; puede incluso cambiar la categoría (a <b>RE</b>cord = sustantivo vs to re<b>CORD</b> = verbo). La <b>entonación</b> es la melodía de toda la oración: <b>sube</b> en preguntas de sí/no y <b>baja</b> en afirmaciones y preguntas wh-. Colocar bien acento y melodía es lo que más ayuda a que te entiendan.",
+      "lesson": [
+        {
+          "def": "El <b>acento</b> es la sílaba más fuerte de la palabra; la <b>entonación</b> es la melodía de la frase. Los dos cambian el significado y el tono."
+        },
+        {
+          "table": {
+            "head": [
+              "Sustantivo (1.ª sílaba)",
+              "Verbo (2.ª sílaba)"
+            ],
+            "rows": [
+              [
+                "a <b>RE</b>cord",
+                "to re<b>CORD</b>"
+              ],
+              [
+                "a <b>PRE</b>sent",
+                "to pre<b>SENT</b>"
+              ],
+              [
+                "an <b>OB</b>ject",
+                "to ob<b>JECT</b>"
+              ],
+              [
+                "a <b>CON</b>tract",
+                "to con<b>TRACT</b>"
+              ],
+              [
+                "an <b>IN</b>crease",
+                "to in<b>CREASE</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Palabras que solemos acentuar mal: <i>ho<b>TEL</b>, <b>COM</b>fortable, <b>VEG</b>etable, <b>CHO</b>colate, <b>EV</b>ent → e<b>VENT</b></i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.11",
+              "label": "Reglas de acento"
+            },
+            {
+              "idx": "14.13",
+              "label": "Entonación"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "I never <span class=\"r-verb\">SAID</span> she stole the money. (énfasis en \"said\" — quizás otra persona lo dijo)",
@@ -756,6 +939,53 @@
       "title": "Acentos regionales",
       "level": "C1",
       "rule": "<b>Reconocer</b> (no necesariamente imitar) los grandes acentos del inglés ayuda muchísimo en <b>listening</b>: el americano suele pronunciar la R final (car), el británico tiende a omitirla (cah), y hay diferencias de vocales con el australiano o el irlandés. Con huéspedes internacionales lo importante es <b>entender</b>, no cambiar tu acento.",
+      "lesson": [
+        {
+          "def": "No hace falta imitar todos los acentos, pero sí <b>reconocerlos</b> para entender. Esta app usa el <b>americano general</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Rasgo",
+              "Americano (GA)",
+              "Británico (RP)"
+            ],
+            "rows": [
+              [
+                "R final",
+                "se pronuncia: car /kɑːr/",
+                "muda: car /kɑː/"
+              ],
+              [
+                "T entre vocales",
+                "suave, casi «d»: water → «wader»",
+                "clara: water /ˈwɔːtə/"
+              ],
+              [
+                "a en bath, can't",
+                "/æ/ (como cat)",
+                "/ɑː/ (como car)"
+              ],
+              [
+                "o en hot, stop",
+                "/ɑː/ abierta: «hat»",
+                "/ɒ/ redondeada"
+              ],
+              [
+                "Ejemplo",
+                "schedule /ˈskedʒuːl/",
+                "schedule /ˈʃedjuːl/"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "Otros acentos que oirás en turismo: australiano (vocales muy abiertas, entonación que sube), irlandés y escocés (R fuerte), indio (ritmo silábico). Lo importante es la claridad, no el acento."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "En Club by Meliá tratarás con huéspedes VIP de múltiples nacionalidades — no hace falta imitar ningún acento, pero sí reconocerlos ayuda a entender mejor en el listening del examen y en conversaciones reales.",
@@ -997,6 +1227,67 @@
       "title": "Consonantes finales y grupos consonánticos",
       "level": "B1",
       "rule": "El español casi no tiene grupos de consonantes juntas ni consonantes al final, así que tendemos a añadir una 'e' ('estreet' por 'street') o a comernos el final. En inglés hay que <b>pronunciar todas las consonantes</b>, incluidas las finales, que a menudo distinguen singular de plural o presente de pasado (walk vs walks vs walked). Grupos difíciles: <b>st-, str-, sp-, -sts, -cts, -lps</b>. Practica sin vocal de apoyo: 'school', no 'eschool'.",
+      "lesson": [
+        {
+          "def": "El español evita los grupos de consonantes y las consonantes finales. En inglés hay que pronunciarlas <b>todas</b> y <b>sin añadir vocales</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Error",
+              "Correcto",
+              "Truco"
+            ],
+            "rows": [
+              [
+                "«e-street», «e-Spain»",
+                "street, Spain, school",
+                "Empieza con una s larga: «sss-treet»"
+              ],
+              [
+                "«las» (por last)",
+                "last, next, asked",
+                "No te comas la t final"
+              ],
+              [
+                "«worke» (por worked)",
+                "worked /wɜːrkt/",
+                "-ed es solo una consonante"
+              ],
+              [
+                "«month» sin th",
+                "months /mʌnθs/",
+                "Hazlo despacio y luego acelera"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "La terminación -ed suena de tres maneras",
+            "head": [
+              "/t/",
+              "/d/",
+              "/ɪd/"
+            ],
+            "rows": [
+              [
+                "tras sonido sordo: worked, stopped, booked",
+                "tras sonido sonoro: arrived, called, played",
+                "tras t o d: wanted, needed, booked → no"
+              ]
+            ]
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "9.5",
+              "label": "Pasado simple"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-verb\">street</span> — empieza en 'str', sin 'e' delante",
@@ -1193,6 +1484,65 @@
       "title": "La schwa /ə/ y las sílabas átonas",
       "level": "B2",
       "rule": "La <b>schwa</b> /ə/ es el sonido más frecuente del inglés: una vocal <b>neutra y relajada</b>, como una 'e' muy floja, que aparece en las sílabas <b>átonas</b> (sin acento). Palabras como <b>about</b> (əˈbaʊt), <b>banana</b> (bəˈnɑːnə) o <b>the</b> la usan. El inglés reduce fuertemente las sílabas no acentuadas, mientras que el español pronuncia todas las vocales claras. Dominar la schwa hace que suenes mucho más natural y ayuda al ritmo del inglés.",
+      "lesson": [
+        {
+          "def": "La <b>schwa /ə/</b> es el sonido más frecuente del inglés: una vocal neutra y floja que aparece en casi todas las sílabas <b>sin acento</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabra",
+              "Se escribe",
+              "Suena"
+            ],
+            "rows": [
+              [
+                "about",
+                "a-bout",
+                "/ə<b>ˈbaʊt</b>/"
+              ],
+              [
+                "banana",
+                "ba-na-na",
+                "/bə<b>ˈnɑː</b>nə/"
+              ],
+              [
+                "comfortable",
+                "com-for-ta-ble",
+                "/<b>ˈkʌm</b>ftəbəl/"
+              ],
+              [
+                "manager",
+                "ma-na-ger",
+                "/<b>ˈmæn</b>ɪdʒər/"
+              ],
+              [
+                "the / a / to / of",
+                "—",
+                "/ðə/ /ə/ /tə/ /əv/"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Si pronuncias todas las vocales con claridad (como en español), sonarás robótico. Relaja la boca en las sílabas débiles: «uh»."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.7",
+              "label": "Formas débiles"
+            },
+            {
+              "idx": "14.12",
+              "label": "Ritmo"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-verb\">about</span> — la primera sílaba es schwa: /əˈbaʊt/",
@@ -1399,6 +1749,76 @@
       "title": "Formas débiles y habla enlazada (connected speech)",
       "level": "B2",
       "rule": "En el habla real, el inglés <b>enlaza</b> las palabras y <b>reduce</b> las gramaticales (auxiliares, preposiciones, artículos). Formas débiles: <b>and</b> → /ən/, <b>to</b> → /tə/, <b>can</b> → /kən/, <b>of</b> → /əv/, <b>have</b> → /əv/ (en 'could've'). Enlaces: consonante + vocal se unen ('an_apple' → 'a_napple'); vocal + vocal añade una /w/ o /j/. Por eso el listening cuesta: 'What do you want?' suena 'Wadaya want?'. Reconocerlo mejora tu comprensión enormemente.",
+      "lesson": [
+        {
+          "def": "En el habla real, las palabras <b>se unen</b> y las gramaticales se <b>reducen</b>. Entender esto es la clave del listening."
+        },
+        {
+          "table": {
+            "head": [
+              "Fenómeno",
+              "Escrito",
+              "Suena"
+            ],
+            "rows": [
+              [
+                "Forma débil",
+                "fish and chips",
+                "«fish ən chips»"
+              ],
+              [
+                "Forma débil",
+                "I can swim",
+                "«I kən swim»"
+              ],
+              [
+                "Enlace consonante + vocal",
+                "check in",
+                "«che-kin»"
+              ],
+              [
+                "Enlace",
+                "turn off",
+                "«tur-noff»"
+              ],
+              [
+                "Asimilación",
+                "did you",
+                "«di-dju»"
+              ],
+              [
+                "Asimilación",
+                "want to / going to",
+                "«wanna» / «gonna»"
+              ],
+              [
+                "Elisión",
+                "next day",
+                "«nex day»"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "<i>wanna, gonna, gotta</i> son normales al <b>hablar</b>, pero no se escriben en un email profesional."
+          }
+        },
+        {
+          "tip": {
+            "html": "<i>can</i> débil /kən/ = afirmativo; <i>can't</i> /kænt/ = fuerte y con vocal clara. Fíjate en la vocal, no en la t."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.6",
+              "label": "Schwa"
+            }
+          ]
+        }
+      ],
       "examples": [
         {
           "en": "'fish <span class=\"r-verb\">and</span> chips' → 'fish'n'chips' (and → /ən/)",
@@ -1605,6 +2025,63 @@
       "title": "Homófonos (suenan igual, se escriben distinto)",
       "level": "B1",
       "rule": "Los <b>homófonos</b> son palabras que <b>suenan idénticas</b> pero tienen ortografía y significado distintos: <b>their / there / they're</b>, <b>to / too / two</b>, <b>write / right</b>, <b>see / sea</b>, <b>flour / flower</b>. En el habla el contexto los distingue, pero al <b>escribir</b> son una fuente enorme de errores. Merece la pena memorizar los más frecuentes con un ejemplo para no fallar en correos y mensajes.",
+      "lesson": [
+        {
+          "def": "Los <b>homófonos</b> suenan igual y se escriben distinto. Al hablar no hay problema; al escribir, sí."
+        },
+        {
+          "table": {
+            "head": [
+              "Palabras",
+              "Significados"
+            ],
+            "rows": [
+              [
+                "their / there / they're",
+                "su (de ellos) / allí / they are"
+              ],
+              [
+                "to / too / two",
+                "a / también, demasiado / dos"
+              ],
+              [
+                "your / you're",
+                "tu / you are"
+              ],
+              [
+                "its / it's",
+                "su (de algo) / it is"
+              ],
+              [
+                "write / right",
+                "escribir / correcto, derecha"
+              ],
+              [
+                "hear / here",
+                "oír / aquí"
+              ],
+              [
+                "weather / whether",
+                "tiempo / si (condicional)"
+              ],
+              [
+                "stair / stare",
+                "escalón / mirar fijamente"
+              ],
+              [
+                "suite / sweet",
+                "suite / dulce"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Si puedes sustituir por <i>they are, you are, it is</i>, lleva apóstrofo. Si no, no."
+          }
+        }
+      ],
       "examples": [
         {
           "en": "<span class=\"r-verb\">their</span> room / <span class=\"r-verb\">there</span> it is / <span class=\"r-verb\">they're</span> here — suenan igual",
@@ -1809,6 +2286,874 @@
           "text": "Los homófonos suenan igual, así que solo el <b>significado</b> te dice cómo escribirlos. Los tres grandes que más errores causan por escrito: their/there/they're, to/too/two y your/you're."
         }
       ]
+    },
+    {
+      "idx": "14.9",
+      "title": "El alfabeto fonético (IPA) del inglés",
+      "level": "B1",
+      "rule": "El inglés no se pronuncia como se escribe: la misma letra suena distinto según la palabra. El <b>alfabeto fonético internacional (IPA)</b> da un símbolo a cada sonido; es lo que verás entre barras en los diccionarios (/ˈhoʊtel/). Con ~44 sonidos puedes leer la pronunciación de cualquier palabra.",
+      "lesson": [
+        {
+          "def": "Aprender a <b>leer los símbolos</b> del diccionario te da independencia: ves /ˈkʌmftəbəl/ y sabes cómo suena <i>comfortable</i> sin oírlo."
+        },
+        {
+          "table": {
+            "caption": "Vocales (inglés americano)",
+            "head": [
+              "Símbolo",
+              "Como en",
+              "Pista para hispanohablantes"
+            ],
+            "rows": [
+              [
+                "/iː/",
+                "see, sheet",
+                "i larga, sonriendo"
+              ],
+              [
+                "/ɪ/",
+                "sit, ship",
+                "entre i y e, muy corta"
+              ],
+              [
+                "/e/",
+                "bed, check",
+                "e española"
+              ],
+              [
+                "/æ/",
+                "cat, bag",
+                "entre a y e, boca abierta"
+              ],
+              [
+                "/ɑː/",
+                "car, father",
+                "a larga y abierta"
+              ],
+              [
+                "/ʌ/",
+                "cup, money",
+                "a corta y relajada"
+              ],
+              [
+                "/ɔː/",
+                "law, call",
+                "o abierta y larga"
+              ],
+              [
+                "/ʊ/",
+                "book, good",
+                "u corta y relajada"
+              ],
+              [
+                "/uː/",
+                "food, room",
+                "u larga"
+              ],
+              [
+                "/ɜːr/",
+                "bird, work",
+                "vocal neutra + r"
+              ],
+              [
+                "/ə/",
+                "about, the",
+                "schwa: vocal floja"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Diptongos",
+            "head": [
+              "Símbolo",
+              "Como en"
+            ],
+            "rows": [
+              [
+                "/eɪ/",
+                "day, pay, late"
+              ],
+              [
+                "/aɪ/",
+                "my, time, fine"
+              ],
+              [
+                "/ɔɪ/",
+                "boy, enjoy"
+              ],
+              [
+                "/aʊ/",
+                "now, how, town"
+              ],
+              [
+                "/oʊ/",
+                "go, hotel, phone"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Consonantes que no existen en español",
+            "head": [
+              "Símbolo",
+              "Como en"
+            ],
+            "rows": [
+              [
+                "/θ/",
+                "think"
+              ],
+              [
+                "/ð/",
+                "this"
+              ],
+              [
+                "/v/",
+                "very"
+              ],
+              [
+                "/z/",
+                "zoo, is"
+              ],
+              [
+                "/ʃ/",
+                "she"
+              ],
+              [
+                "/ʒ/",
+                "pleasure"
+              ],
+              [
+                "/dʒ/",
+                "job, age"
+              ],
+              [
+                "/h/",
+                "hotel"
+              ],
+              [
+                "/ŋ/",
+                "sing"
+              ],
+              [
+                "/w/",
+                "water"
+              ],
+              [
+                "/r/",
+                "red (sin vibrar)"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "El símbolo <b>ˈ</b> va <b>antes</b> de la sílaba acentuada: /hoʊˈtel/ = ho-TEL."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.1",
+              "label": "Sonidos difíciles"
+            },
+            {
+              "idx": "14.2",
+              "label": "Vocales largas y cortas"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hotel is comfortable.",
+          "es": "/ðə hoʊˈtel ɪz ˈkʌmftəbəl/"
+        },
+        {
+          "en": "I'd like a room with a view.",
+          "es": "/aɪd laɪk ə ruːm wɪð ə vjuː/"
+        },
+        {
+          "en": "Thank you very much.",
+          "es": "/θæŋk juː ˈveri mʌtʃ/"
+        },
+        {
+          "en": "Enjoy your stay.",
+          "es": "/ɪnˈdʒɔɪ jɔːr steɪ/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "b14-s9q1",
+          "question": "1. ¿Qué palabra se transcribe /ʃiːt/?",
+          "options": [
+            "sheet",
+            "seat",
+            "chit"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/ʃ/ = sh, /iː/ = i larga.",
+            "seat empieza por /s/.",
+            "chit empieza por /tʃ/."
+          ]
+        },
+        {
+          "id": "b14-s9q2",
+          "question": "2. En /hoʊˈtel/, ¿qué sílaba lleva el acento?",
+          "options": [
+            "tel",
+            "ho",
+            "Ninguna"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "El símbolo ˈ va delante de la sílaba acentuada.",
+            "La marca ˈ está antes de tel.",
+            "Toda palabra de dos sílabas tiene una acentuada."
+          ]
+        },
+        {
+          "id": "b14-s9q3",
+          "question": "3. ¿Qué símbolo es el sonido de «th» en «this»?",
+          "options": [
+            "/ð/",
+            "/θ/",
+            "/d/"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/ð/ es la th sonora.",
+            "/θ/ es la sorda (think).",
+            "/d/ es la d: error típico."
+          ]
+        },
+        {
+          "id": "b14-s9q4",
+          "question": "4. /ə/ (schwa) aparece en…",
+          "options": [
+            "sílabas sin acento",
+            "sílabas acentuadas",
+            "solo al final de palabra"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Es la vocal de las sílabas débiles.",
+            "Las acentuadas tienen vocal plena.",
+            "Aparece en cualquier posición átona."
+          ]
+        }
+      ],
+      "produce": {
+        "id": "b14-s9",
+        "label": "<span class=\"badge\">tu turno</span>Busca en un diccionario la transcripción de tres palabras de tu trabajo (por ejemplo <i>reservation, receipt, available</i>) y escríbelas.",
+        "placeholder": "Ej: receipt /rɪˈsiːt/ — la p no suena."
+      }
+    },
+    {
+      "idx": "14.10",
+      "title": "Pares mínimos: entrenar el oído",
+      "level": "B1",
+      "rule": "Un <b>par mínimo</b> son dos palabras que solo se diferencian en un sonido (<i>ship / sheep</i>, <i>very / berry</i>). Escucharlos y repetirlos es la forma más eficaz de entrenar el oído y la boca para los sonidos que el español no distingue.",
+      "lesson": [
+        {
+          "def": "Si no <b>oyes</b> la diferencia, no la puedes <b>decir</b>. Escucha cada par varias veces, repítelo y compruébalo con «Dilo tú»."
+        },
+        {
+          "table": {
+            "head": [
+              "Contraste",
+              "Pares"
+            ],
+            "rows": [
+              [
+                "/ɪ/ – /iː/",
+                "ship – sheep · live – leave · fill – feel · hit – heat"
+              ],
+              [
+                "/æ/ – /ʌ/",
+                "cat – cut · bag – bug · ran – run · match – much"
+              ],
+              [
+                "/b/ – /v/",
+                "berry – very · ban – van · best – vest"
+              ],
+              [
+                "/s/ – /θ/",
+                "sink – think · sick – thick · mouse – mouth"
+              ],
+              [
+                "/d/ – /ð/",
+                "day – they · dough – though · breed – breathe"
+              ],
+              [
+                "/ʃ/ – /tʃ/",
+                "ship – chip · share – chair · wash – watch"
+              ],
+              [
+                "/ʊ/ – /uː/",
+                "full – fool · pull – pool · look – Luke"
+              ],
+              [
+                "/n/ – /ŋ/",
+                "thin – thing · ran – rang · win – wing"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Método: 1) escucha el par 3 veces; 2) di las dos palabras exagerando la diferencia; 3) di una frase con cada una."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.1",
+              "label": "Sonidos difíciles"
+            },
+            {
+              "idx": "14.2",
+              "label": "Vocales largas y cortas"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Is this a ship or a sheep?",
+          "es": "/ɪ/ – /iː/"
+        },
+        {
+          "en": "Please don't leave. Live here!",
+          "es": "/iː/ – /ɪ/"
+        },
+        {
+          "en": "The van is very big.",
+          "es": "/v/"
+        },
+        {
+          "en": "I think the sink is broken.",
+          "es": "/θ/ – /s/"
+        },
+        {
+          "en": "Please wash your hands and check your watch.",
+          "es": "/ʃ/ – /tʃ/"
+        },
+        {
+          "en": "The pool is full.",
+          "es": "/uː/ – /ʊ/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "b14-s10q1",
+          "question": "1. ¿Qué par se diferencia en la vocal larga/corta?",
+          "options": [
+            "live – leave",
+            "ban – van",
+            "sink – think"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "/ɪ/ frente a /iː/.",
+            "Se diferencian en b/v.",
+            "Se diferencian en s/th."
+          ]
+        },
+        {
+          "id": "b14-s10q2",
+          "question": "2. «Mouth» (boca) se distingue de «mouse» (ratón) por…",
+          "options": [
+            "/θ/ frente a /s/",
+            "la vocal",
+            "la m"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Al final: th sorda frente a s.",
+            "La vocal es la misma /aʊ/.",
+            "La m es igual."
+          ]
+        },
+        {
+          "id": "b14-s10q3",
+          "question": "3. Un cliente pide «a chip». ¿Qué quiere probablemente en un restaurante?",
+          "options": [
+            "Una patata frita (o ficha)",
+            "Un barco",
+            "Una oveja"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "chip /tʃɪp/.",
+            "Barco = ship /ʃɪp/.",
+            "Oveja = sheep."
+          ]
+        }
+      ],
+      "produce": {
+        "id": "b14-s10",
+        "label": "<span class=\"badge\">tu turno</span>Escribe una frase con cada palabra de un par que te cueste (por ejemplo <i>full / fool</i>) y dila con «Dilo tú».",
+        "placeholder": "Ej: The restaurant is full. Don't be a fool."
+      }
+    },
+    {
+      "idx": "14.11",
+      "title": "Acento de palabra: reglas útiles",
+      "level": "B2",
+      "rule": "El acento inglés no se marca con tilde y no es fijo, pero hay <b>reglas fiables</b>: los sustantivos y adjetivos de dos sílabas suelen acentuar la primera; los verbos, la segunda; los sufijos <i>-tion, -sion, -ic, -ity</i> fijan el acento en la sílaba anterior; y los compuestos acentúan el primer elemento.",
+      "lesson": [
+        {
+          "def": "Una palabra con el acento mal puesto puede no entenderse aunque todos los sonidos estén bien. Estas reglas cubren la mayoría de casos."
+        },
+        {
+          "table": {
+            "head": [
+              "Regla",
+              "Ejemplos"
+            ],
+            "rows": [
+              [
+                "Sustantivos y adjetivos de 2 sílabas → 1.ª",
+                "<b>TA</b>ble, <b>HAP</b>py, <b>MAN</b>ager"
+              ],
+              [
+                "Verbos de 2 sílabas → 2.ª",
+                "re<b>LAX</b>, de<b>CIDE</b>, ar<b>RIVE</b>"
+              ],
+              [
+                "-tion / -sion → la anterior",
+                "reser<b>VA</b>tion, de<b>CI</b>sion, infor<b>MA</b>tion"
+              ],
+              [
+                "-ic / -ical → la anterior",
+                "eco<b>NOM</b>ic, <b>PRAC</b>tical"
+              ],
+              [
+                "-ity / -ify → la antepenúltima",
+                "availa<b>BIL</b>ity, <b>CLAR</b>ify"
+              ],
+              [
+                "-ee / -eer / -ese → el sufijo",
+                "employ<b>EE</b>, engi<b>NEER</b>, Portu<b>GUESE</b>"
+              ],
+              [
+                "Compuestos → el primer elemento",
+                "<b>BED</b>room, <b>CAR</b> park, <b>BOOK</b>shop"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "La familia de palabras <b>mueve el acento</b>: <i><b>PHO</b>to · pho<b>TOG</b>raphy · photo<b>GRAPH</b>ic</i>; <i><b>E</b>conomy</i> → e<b>CON</b>omy · eco<b>NOM</b>ic."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.3",
+              "label": "Acento e intonación"
+            },
+            {
+              "idx": "13.6",
+              "label": "Formación de palabras"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Your reservation is confirmed.",
+          "es": "reser-VA-tion"
+        },
+        {
+          "en": "We need more information.",
+          "es": "infor-MA-tion"
+        },
+        {
+          "en": "Please relax and enjoy the hotel.",
+          "es": "re-LAX · en-JOY · ho-TEL"
+        },
+        {
+          "en": "Check availability for Friday.",
+          "es": "availa-BIL-ity"
+        },
+        {
+          "en": "Our employees are very helpful.",
+          "es": "employ-EES"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "b14-s11q1",
+          "question": "1. ¿Dónde va el acento en «decision»?",
+          "options": [
+            "de-CI-sion",
+            "DE-ci-sion",
+            "de-ci-SION"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "-sion acentúa la sílaba anterior.",
+            "No.",
+            "-sion nunca lleva el acento."
+          ]
+        },
+        {
+          "id": "b14-s11q2",
+          "question": "2. «Record» como verbo se acentúa…",
+          "options": [
+            "re-CORD",
+            "RE-cord",
+            "Igual que el sustantivo"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Verbo de dos sílabas: segunda.",
+            "Así es el sustantivo.",
+            "Cambia según la categoría."
+          ]
+        },
+        {
+          "id": "b14-s11q3",
+          "question": "3. ¿Cómo se acentúa «bedroom»?",
+          "options": [
+            "BED-room",
+            "bed-ROOM",
+            "Las dos igual"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Los compuestos acentúan el primer elemento.",
+            "No.",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s11q4",
+          "question": "4. «Photography» se acentúa…",
+          "options": [
+            "pho-TOG-ra-phy",
+            "PHO-to-gra-phy",
+            "pho-to-GRA-phy"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Correcto.",
+            "Así es «photograph».",
+            "No."
+          ]
+        }
+      ],
+      "produce": {
+        "id": "b14-s11",
+        "label": "<span class=\"badge\">tu turno</span>Escribe tres palabras de tu trabajo terminadas en <i>-tion</i> y marca la sílaba acentuada en mayúsculas.",
+        "placeholder": "Ej: reserVAtion, cancelLAtion, recomMENdation"
+      }
+    },
+    {
+      "idx": "14.12",
+      "title": "Ritmo y acento de frase",
+      "level": "B2",
+      "rule": "El español es de <b>ritmo silábico</b> (cada sílaba dura más o menos lo mismo). El inglés es de <b>ritmo acentual</b>: las sílabas acentuadas caen a intervalos regulares y las débiles se comprimen entre ellas. Se acentúan las <b>palabras de contenido</b> (sustantivos, verbos principales, adjetivos, adverbios, negaciones) y se debilitan las <b>gramaticales</b>.",
+      "lesson": [
+        {
+          "def": "Hablar con el ritmo inglés hace que te entiendan mucho mejor, aunque tengas acento. Marca las palabras importantes y <b>pasa rápido</b> por las demás."
+        },
+        {
+          "table": {
+            "head": [
+              "Se acentúan (contenido)",
+              "Se debilitan (gramaticales)"
+            ],
+            "rows": [
+              [
+                "sustantivos: room, key, guest",
+                "artículos: a, the"
+              ],
+              [
+                "verbos principales: book, need, call",
+                "auxiliares: do, can, have, was"
+              ],
+              [
+                "adjetivos y adverbios: quiet, early",
+                "preposiciones: to, at, for, of"
+              ],
+              [
+                "negaciones: not, can't, never",
+                "pronombres: I, you, it, them"
+              ],
+              [
+                "wh-: where, when, why",
+                "conjunciones: and, but, or"
+              ]
+            ]
+          }
+        },
+        {
+          "bars": {
+            "caption": "Mismo ritmo, más palabras: cuatro tiempos fuertes en cada frase",
+            "items": [
+              [
+                "CATS · EAT · FISH",
+                40
+              ],
+              [
+                "The CATS will EAT the FISH",
+                60
+              ],
+              [
+                "The CATS have been EATing the FISH",
+                80
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Acento <b>contrastivo</b>: mueve el acento para corregir o destacar. <i>I booked a <b>DOUBLE</b> room</i> (no una individual) · <i><b>I</b> booked it</i> (yo, no tú)."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.6",
+              "label": "Schwa"
+            },
+            {
+              "idx": "14.7",
+              "label": "Formas débiles"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'd LIKE to BOOK a ROOM for TWO NIGHTS.",
+          "es": "Cinco tiempos fuertes."
+        },
+        {
+          "en": "WHERE can I PARK the CAR?",
+          "es": "can, I y the van muy rápidas."
+        },
+        {
+          "en": "I DIDN'T say she STOLE the MONEY.",
+          "es": "Cambia el sentido según el acento."
+        },
+        {
+          "en": "Could you SEND me the INVOICE by FRIDAY?",
+          "es": "Las palabras clave llevan el ritmo."
+        }
+      ],
+      "quiz": [
+        {
+          "id": "b14-s12q1",
+          "question": "1. En «I'd like to book a room», ¿qué palabras se acentúan?",
+          "options": [
+            "like, book, room",
+            "I'd, to, a",
+            "todas por igual"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Palabras de contenido.",
+            "Son gramaticales: van débiles.",
+            "Eso es ritmo silábico (español)."
+          ]
+        },
+        {
+          "id": "b14-s12q2",
+          "question": "2. «I booked a DOUBLE room» con acento en DOUBLE significa…",
+          "options": [
+            "No una individual",
+            "No lo reservó otra persona",
+            "No fue ayer"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "El acento contrastivo destaca double.",
+            "Para eso se acentuaría I.",
+            "No tiene que ver con el tiempo."
+          ]
+        },
+        {
+          "id": "b14-s12q3",
+          "question": "3. El inglés tiene ritmo…",
+          "options": [
+            "acentual",
+            "silábico",
+            "libre"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Las sílabas fuertes marcan el compás.",
+            "Así es el español.",
+            "No."
+          ]
+        }
+      ],
+      "produce": {
+        "id": "b14-s12",
+        "label": "<span class=\"badge\">tu turno</span>Escribe una frase que dices a menudo en el trabajo y marca en MAYÚSCULAS las palabras acentuadas.",
+        "placeholder": "Ej: Can I SEE your PASSport, PLEASE?"
+      }
+    },
+    {
+      "idx": "14.13",
+      "title": "Entonación: subir y bajar",
+      "level": "B2",
+      "rule": "La <b>entonación</b> es la melodía de la frase. Como norma: <b>baja</b> al final de afirmaciones, órdenes y preguntas con wh-; <b>sube</b> en preguntas de sí/no, peticiones educadas y para mostrar sorpresa o que no has terminado. En las listas, sube en cada elemento y baja en el último.",
+      "lesson": [
+        {
+          "def": "Una entonación plana suena aburrida o maleducada en inglés. Subir y bajar en el sitio correcto transmite <b>amabilidad</b> e <b>interés</b>."
+        },
+        {
+          "table": {
+            "head": [
+              "Melodía",
+              "Cuándo",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "↘ baja",
+                "afirmaciones",
+                "Your room is ready. ↘"
+              ],
+              [
+                "↘ baja",
+                "preguntas con wh-",
+                "Where are you from? ↘"
+              ],
+              [
+                "↗ sube",
+                "preguntas de sí/no",
+                "Is this your first visit? ↗"
+              ],
+              [
+                "↗ sube",
+                "peticiones corteses",
+                "Could you sign here? ↗"
+              ],
+              [
+                "↗ ↗ ↘",
+                "listas",
+                "Tea ↗, coffee ↗, or juice? ↘"
+              ],
+              [
+                "↘ / ↗",
+                "question tags (confirmar / preguntar)",
+                "It's lovely, isn't it? ↘ / ↗"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Si dices <i>Thank you</i> o <i>Sorry</i> con tono plano o bajando mucho, puede sonar seco o irónico. Sube un poco al principio: <i>↗Thank you!</i>"
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Para pedir que repitan con amabilidad: <i>Sorry? ↗</i> (sube). Con tono bajo, <i>Sorry ↘</i> es una disculpa."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "14.3",
+              "label": "Acento e intonación"
+            },
+            {
+              "idx": "5.8",
+              "label": "Question tags"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "en": "Your room is on the third floor.",
+          "es": "↘ afirmación"
+        },
+        {
+          "en": "What time is breakfast?",
+          "es": "↘ pregunta con wh-"
+        },
+        {
+          "en": "Would you like a wake-up call?",
+          "es": "↗ pregunta de sí/no"
+        },
+        {
+          "en": "We have tea, coffee, or orange juice.",
+          "es": "↗ ↗ ↘ lista"
+        },
+        {
+          "en": "It's a beautiful day, isn't it?",
+          "es": "↘ confirmar"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "b14-s13q1",
+          "question": "1. «Where are you staying?» termina normalmente…",
+          "options": [
+            "bajando",
+            "subiendo",
+            "plana"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Las preguntas con wh- bajan.",
+            "Suben las de sí/no.",
+            "Sonaría aburrido."
+          ]
+        },
+        {
+          "id": "b14-s13q2",
+          "question": "2. «Do you need a taxi?» termina normalmente…",
+          "options": [
+            "subiendo",
+            "bajando",
+            "plana"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Pregunta de sí/no.",
+            "Sonaría brusco.",
+            "No."
+          ]
+        },
+        {
+          "id": "b14-s13q3",
+          "question": "3. «Sorry?» subiendo significa…",
+          "options": [
+            "¿Puede repetir?",
+            "Lo siento mucho",
+            "Adiós"
+          ],
+          "correctIndex": 0,
+          "explain": [
+            "Con entonación ascendente pide repetición.",
+            "Para disculparse se baja.",
+            "No."
+          ]
+        }
+      ],
+      "produce": {
+        "id": "b14-s13",
+        "label": "<span class=\"badge\">tu turno</span>Escribe una pregunta de sí/no y una con wh- que hagas a los clientes y marca con ↗ o ↘ el final.",
+        "placeholder": "Ej: Is this your first time here? ↗ · How was your flight? ↘"
+      }
     }
   ]
 }
