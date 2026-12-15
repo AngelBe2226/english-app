@@ -389,41 +389,153 @@
       "rule": "Hay <b>dos tipos</b> y no se mezclan. Los <b>adjetivos posesivos</b> (my, your, his, her, its, our, their) acompañan a un sustantivo y van <b>siempre delante</b> de él (my car). Los <b>pronombres posesivos</b> (mine, yours, his, hers, ours, theirs) <b>sustituyen</b> al sustantivo y van <b>solos</b>, sin nada detrás (This car is mine). Ambos indican pertenencia, pero uno acompaña y el otro reemplaza.",
       "lesson": [
         {
-          "h": "Dos familias: delante del nombre o solas"
+          "def": "Hay <b>dos familias</b> de posesivos: los <b>determinantes</b> van delante de un sustantivo (<i>my room</i>); los <b>pronombres</b> van solos y lo sustituyen (<i>it's mine</i>)."
         },
         {
-          "p": "Los <b>determinantes posesivos</b> van siempre <b>delante de un sustantivo</b>: <i><b>my</b> room, <b>your</b> booking, <b>their</b> luggage</i>. Los <b>pronombres posesivos</b> van <b>solos</b>, sustituyen al grupo entero: <i>This room is <b>mine</b>. The blue suitcase is <b>theirs</b>.</i>"
+          "table": {
+            "head": [
+              "Persona",
+              "Determinante + sust.",
+              "Pronombre (solo)",
+              "Ejemplo"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "I",
+                "<b>my</b> room",
+                "<b>mine</b>",
+                "This key is <b>mine</b>."
+              ],
+              [
+                "you",
+                "<b>your</b> booking",
+                "<b>yours</b>",
+                "Is this bag <b>yours</b>?"
+              ],
+              [
+                "he",
+                "<b>his</b> car",
+                "<b>his</b>",
+                "The blue car is <b>his</b>."
+              ],
+              [
+                "she",
+                "<b>her</b> coat",
+                "<b>hers</b>",
+                "That coat is <b>hers</b>."
+              ],
+              [
+                "it",
+                "<b>its</b> garden",
+                "—",
+                "The hotel and <b>its</b> garden."
+              ],
+              [
+                "we",
+                "<b>our</b> table",
+                "<b>ours</b>",
+                "The corner table is <b>ours</b>."
+              ],
+              [
+                "they",
+                "<b>their</b> luggage",
+                "<b>theirs</b>",
+                "The red suitcases are <b>theirs</b>."
+              ]
+            ]
+          }
         },
         {
-          "list": [
-            "<b>my → mine</b> · <b>your → yours</b>",
-            "<b>his → his</b> · <b>her → hers</b> · <b>its → (casi no se usa solo)</b>",
-            "<b>our → ours</b> · <b>their → theirs</b>"
+          "table": {
+            "caption": "Concuerda con el dueño, no con la cosa",
+            "head": [
+              "Español",
+              "Inglés",
+              "¿Por qué?"
+            ],
+            "rows": [
+              [
+                "<b>su</b> llave (de él)",
+                "<b>his</b> key",
+                "el dueño es él"
+              ],
+              [
+                "<b>sus</b> llaves (de él)",
+                "<b>his</b> keys",
+                "sin plural en el posesivo"
+              ],
+              [
+                "<b>sus</b> llaves (de ella)",
+                "<b>her</b> keys",
+                "la dueña es ella"
+              ],
+              [
+                "<b>sus</b> llaves (de ellos)",
+                "<b>their</b> keys",
+                "los dueños son ellos"
+              ],
+              [
+                "<b>su</b> llave (de usted)",
+                "<b>your</b> key",
+                "usted = you"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Donde el español usa artículo",
+            "head": [
+              "Español",
+              "Inglés"
+            ],
+            "rows": [
+              [
+                "Me duele <b>la</b> cabeza.",
+                "<b>My</b> head hurts."
+              ],
+              [
+                "Se quitó <b>el</b> abrigo.",
+                "She took off <b>her</b> coat."
+              ],
+              [
+                "Levante <b>la</b> mano.",
+                "Raise <b>your</b> hand."
+              ],
+              [
+                "un amigo <b>mío</b>",
+                "a friend <b>of mine</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "<b>its</b> (posesivo) ≠ <b>it's</b> (<i>it is / it has</i>). Ningún posesivo lleva apóstrofo: <i>✗ your's, ✗ her's, ✗ their's</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "Pregunta «¿de quién?»: <i>Whose is this?</i> → <i>It's <b>mine</b> / It's <b>Anna's</b></i>. Para nombres, el genitivo <b>'s</b>: <i>the guest<b>'s</b> room</i>."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "1.1",
+              "label": "Pronombres personales"
+            },
+            {
+              "idx": "1.14",
+              "label": "Genitivo sajón"
+            },
+            {
+              "idx": "14.8",
+              "label": "its / it's (homófonos)"
+            }
           ]
-        },
-        {
-          "h": "El posesivo concuerda con el dueño, no con la cosa"
-        },
-        {
-          "p": "En español <i>«su»</i> sirve para él, ella, usted, ellos… y cambia con lo poseído (<i>su / sus</i>). En inglés es al revés: <b>no hay plural</b> en el posesivo y la palabra cambia según <b>quién posee</b>: <i>his keys</i> (de él), <i>her keys</i> (de ella), <i>their keys</i> (de ellos). Nunca <i>✗ hers keys</i> ni <i>✗ mys</i>."
-        },
-        {
-          "h": "Partes del cuerpo y ropa"
-        },
-        {
-          "p": "El español usa el artículo (<i>«me duele la cabeza», «se quitó el abrigo»</i>); el inglés usa el posesivo: <i>My head hurts. She took off <b>her</b> coat. Raise <b>your</b> hand.</i>"
-        },
-        {
-          "h": "its no lleva apóstrofo"
-        },
-        {
-          "p": "<b>its</b> = posesivo (<i>the hotel and <b>its</b> garden</i>). <b>it's</b> = <i>it is / it has</i> (<i><b>It's</b> open</i>). Es el error escrito más frecuente incluso entre nativos. Ningún posesivo lleva apóstrofo: <i>yours, hers, ours, theirs</i>."
-        },
-        {
-          "h": "Uso práctico"
-        },
-        {
-          "p": "«Un amigo mío» se dice <b>a friend of mine</b> (doble posesivo): <i>He's a colleague <b>of ours</b>.</i> Y para dar algo a un cliente: <i>Here's <b>your</b> key — and this one is <b>yours</b> too.</i>"
         }
       ],
       "examples": [
@@ -654,44 +766,167 @@
       "rule": "Son las 'wh-words' que abren preguntas de <b>información</b> (no de sí/no): <b>what</b> (qué), <b>which</b> (cuál, con opciones limitadas), <b>who</b> (quién), <b>whom</b> (a quién, formal), <b>whose</b> (de quién), <b>where</b> (dónde), <b>when</b> (cuándo), <b>why</b> (por qué) y <b>how</b> (cómo; y con adjetivos: how much, how many, how long). Van al <b>principio</b> de la pregunta, seguidas normalmente del auxiliar (What <b>do</b> you…?).",
       "lesson": [
         {
-          "h": "Las wh- words"
+          "def": "Las <b>wh- words</b> abren preguntas de <b>información</b>, las que no se responden con sí o no. Van al principio, normalmente seguidas del auxiliar."
         },
         {
-          "p": "Sirven para preguntas abiertas (las que no se responden con sí o no): <b>what</b> (qué), <b>which</b> (cuál, entre opciones), <b>who</b> (quién), <b>whose</b> (de quién), <b>where</b> (dónde), <b>when</b> (cuándo), <b>why</b> (por qué), <b>how</b> (cómo)."
+          "table": {
+            "head": [
+              "Palabra",
+              "Pregunta por",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "what",
+                "qué (opciones abiertas)",
+                "<b>What</b> would you like to drink?"
+              ],
+              [
+                "which",
+                "cuál (opciones limitadas)",
+                "<b>Which</b> room do you prefer, the double or the suite?"
+              ],
+              [
+                "who",
+                "quién",
+                "<b>Who</b> made the booking?"
+              ],
+              [
+                "whom",
+                "a quién (formal)",
+                "To <b>whom</b> should I address the letter?"
+              ],
+              [
+                "whose",
+                "de quién",
+                "<b>Whose</b> bag is this?"
+              ],
+              [
+                "where",
+                "dónde",
+                "<b>Where</b> is the lift?"
+              ],
+              [
+                "when",
+                "cuándo",
+                "<b>When</b> are you checking out?"
+              ],
+              [
+                "why",
+                "por qué",
+                "<b>Why</b> did you change rooms?"
+              ],
+              [
+                "how",
+                "cómo",
+                "<b>How</b> was your flight?"
+              ]
+            ]
+          }
         },
         {
-          "h": "El orden: QASI"
+          "table": {
+            "caption": "how + adjetivo o adverbio",
+            "head": [
+              "Expresión",
+              "Pregunta por",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "how much",
+                "cantidad incontable, precio",
+                "<b>How much</b> is the room?"
+              ],
+              [
+                "how many",
+                "cantidad contable",
+                "<b>How many</b> nights?"
+              ],
+              [
+                "how long",
+                "duración",
+                "<b>How long</b> are you staying?"
+              ],
+              [
+                "how often",
+                "frecuencia",
+                "<b>How often</b> is the shuttle?"
+              ],
+              [
+                "how far",
+                "distancia",
+                "<b>How far</b> is the beach?"
+              ],
+              [
+                "how old",
+                "edad",
+                "<b>How old</b> are the children?"
+              ]
+            ]
+          }
         },
         {
-          "p": "Casi todas las preguntas siguen <b>Q</b>uestion word + <b>A</b>uxiliar + <b>S</b>ujeto + <b>I</b>nfinitivo: <i><b>Where</b> <b>do</b> <b>you</b> <b>work</b>?</i> · <i><b>What</b> <b>did</b> <b>she</b> <b>order</b>?</i> · <i><b>How long</b> <b>have</b> <b>you</b> <b>been</b> here?</i> El auxiliar lleva el tiempo y la persona; el verbo principal se queda en base (<i>✗ What did she ordered?</i>)."
-        },
-        {
-          "h": "Excepción: cuando preguntas por el sujeto"
-        },
-        {
-          "p": "Si <i>who</i> o <i>what</i> <b>son</b> el sujeto, no hay auxiliar: <i><b>Who</b> called?</i> (alguien llamó) frente a <i><b>Who</b> did you call?</i> (tú llamaste a alguien). <i>What happened?</i> nunca lleva <i>did</i>."
-        },
-        {
-          "h": "what o which"
-        },
-        {
-          "p": "<b>which</b> cuando eliges entre un grupo limitado y conocido (<i>Which room do you prefer, the double or the suite?</i>). <b>what</b> cuando las opciones son abiertas (<i>What would you like to drink?</i>)."
-        },
-        {
-          "h": "how + adjetivo o adverbio"
-        },
-        {
-          "list": [
-            "<b>how much</b> (cuánto, incontable y precios) · <b>how many</b> (cuántos, contable)",
-            "<b>how long</b> (cuánto tiempo) · <b>how often</b> (con qué frecuencia)",
-            "<b>how far</b> (a qué distancia) · <b>how old</b> (qué edad)"
+          "formula": [
+            "Wh-",
+            "+",
+            "auxiliar",
+            "+",
+            "sujeto",
+            "+",
+            "verbo base",
+            "?"
           ]
         },
         {
-          "h": "La preposición al final"
+          "table": {
+            "caption": "Pregunta por el sujeto: sin auxiliar",
+            "head": [
+              "Por el sujeto",
+              "Por el objeto"
+            ],
+            "rows": [
+              [
+                "<b>Who called</b>? (alguien llamó)",
+                "<b>Who did you call</b>? (tú llamaste a alguien)"
+              ],
+              [
+                "<b>What happened</b>?",
+                "<b>What did</b> he <b>say</b>?"
+              ],
+              [
+                "<b>Which bus goes</b> to the airport?",
+                "<b>Which bus did</b> you <b>take</b>?"
+              ]
+            ]
+          }
         },
         {
-          "p": "El español la pone delante (<i>«¿Con quién hablaste?»</i>); el inglés hablado la deja al final: <i><b>Who</b> did you speak <b>to</b>? <b>Where</b> are you <b>from</b>? <b>What</b> is it <b>for</b>?</i>"
+          "tip": {
+            "html": "El auxiliar lleva el tiempo; el verbo queda en base: <i>✗ What did she ordered?</i> → <i>What did she <b>order</b>?</i>"
+          }
+        },
+        {
+          "tip": {
+            "kind": "truco",
+            "html": "La preposición suele ir al <b>final</b>: <i>Where are you <b>from</b>? Who are you waiting <b>for</b>?</i>"
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "5.6",
+              "label": "Formación de preguntas"
+            },
+            {
+              "idx": "2.12",
+              "label": "Preposición final"
+            },
+            {
+              "idx": "8.3",
+              "label": "Reported questions"
+            }
+          ]
         }
       ],
       "examples": [
@@ -922,43 +1157,121 @@
       "rule": "Señalan algo según la <b>distancia</b> y el <b>número</b>. <b>this</b> (sing.) / <b>these</b> (pl.) = algo <b>cerca</b> en espacio o tiempo (this week). <b>that</b> (sing.) / <b>those</b> (pl.) = algo <b>lejos</b> (that day). Funcionan como adjetivo (this room) o como pronombre solo (I'll take this), y <b>concuerdan siempre en número</b> con aquello a lo que se refieren.",
       "lesson": [
         {
-          "h": "Cerca o lejos, uno o varios"
+          "def": "Los <b>demostrativos</b> señalan algo según dos ejes: <b>distancia</b> (cerca / lejos) y <b>número</b> (uno / varios). Solo hay cuatro."
         },
         {
-          "p": "Los demostrativos señalan. Solo hay cuatro, organizados en dos ejes: <b>distancia</b> y <b>número</b>."
+          "table": {
+            "head": [
+              "",
+              "Singular",
+              "Plural"
+            ],
+            "rowHeads": true,
+            "rows": [
+              [
+                "Cerca",
+                "<b>this</b> · este, esta, esto",
+                "<b>these</b> · estos, estas"
+              ],
+              [
+                "Lejos",
+                "<b>that</b> · ese, aquel, eso",
+                "<b>those</b> · esos, aquellos"
+              ]
+            ]
+          }
         },
         {
-          "list": [
-            "<b>this</b> (este/esta/esto) · <b>these</b> (estos/estas) → cerca",
-            "<b>that</b> (ese/aquel/eso) · <b>those</b> (esos/aquellos) → lejos"
+          "timeline": {
+            "caption": "También en el tiempo: that = pasado, this = ahora",
+            "points": [
+              {
+                "at": -70,
+                "label": "that night"
+              },
+              {
+                "at": 0,
+                "label": "this week"
+              }
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Dos funciones",
+            "head": [
+              "Función",
+              "Ejemplo"
+            ],
+            "rows": [
+              [
+                "Determinante (+ sustantivo)",
+                "<b>This</b> room has a balcony. · <b>Those</b> guests are waiting."
+              ],
+              [
+                "Pronombre (solo)",
+                "I'll take <b>this</b>. · <b>That</b>'s a good idea."
+              ],
+              [
+                "Con one / ones",
+                "<b>this one</b> · <b>those ones</b> (informal)"
+              ]
+            ]
+          }
+        },
+        {
+          "table": {
+            "caption": "Usos fijos",
+            "head": [
+              "Situación",
+              "Frase"
+            ],
+            "rows": [
+              [
+                "Presentarse al teléfono",
+                "Hello, <b>this is</b> Laura from reception."
+              ],
+              [
+                "Preguntar quién llama",
+                "Who's <b>this</b>, please? / Who is <b>that</b>?"
+              ],
+              [
+                "Presentar a alguien",
+                "<b>This is</b> my colleague, David."
+              ],
+              [
+                "Reaccionar a lo dicho",
+                "<b>That</b>'s great! · <b>That</b> makes sense."
+              ],
+              [
+                "Formal, para no repetir",
+                "Our prices are lower than <b>those of</b> the competition."
+              ]
+            ]
+          }
+        },
+        {
+          "tip": {
+            "html": "Concuerdan en número: <i>✗ this keys</i> → <i><b>these</b> keys</i>; <i>people</i> es plural → <i><b>those</b> people</i>. Con incontables, singular: <i>this information</i>."
+          }
+        },
+        {
+          "tip": {
+            "kind": "info",
+            "html": "El inglés no distingue «ese» y «aquel»: los dos son <b>that</b>. Tampoco hay género."
+          }
+        },
+        {
+          "compare": [
+            {
+              "idx": "16.4",
+              "label": "one / ones"
+            },
+            {
+              "idx": "8.5",
+              "label": "this → that en estilo indirecto"
+            }
           ]
-        },
-        {
-          "p": "El inglés no distingue entre <i>«ese»</i> y <i>«aquel»</i>: los dos son <b>that</b>. Tampoco hay género: <i>this room, this suite, this</i> (esto)."
-        },
-        {
-          "h": "Distancia también en el tiempo"
-        },
-        {
-          "p": "<b>this</b> para el presente o lo que está a punto de pasar (<i>this week, this morning, Listen to <b>this</b>:</i>). <b>that</b> para lo pasado o lo que ya se ha dicho (<i>that night, <b>That</b>'s a good idea</i>)."
-        },
-        {
-          "h": "Al teléfono y al presentar"
-        },
-        {
-          "p": "Al presentarte por teléfono se usa <b>this</b>, no <i>I am</i>: <i>Hello, <b>this is</b> Laura from reception.</i> Para preguntar: <i>Who's <b>this</b>, please?</i> (británico) o <i>Who is <b>that</b>?</i>. Al presentar a alguien: <i><b>This is</b> my colleague, David.</i>"
-        },
-        {
-          "h": "Concordancia"
-        },
-        {
-          "p": "El demostrativo concuerda con el sustantivo: <i><b>these</b> keys</i>, <i><b>those</b> people</i> (people es plural). Error típico: <i>✗ this keys</i>. Con incontables siempre singular: <i>this information, that luggage</i>."
-        },
-        {
-          "h": "Para no repetir: that / those of"
-        },
-        {
-          "p": "En registro formal: <i>Our prices are lower than <b>those of</b> the competition.</i> (los de la competencia)."
         }
       ],
       "examples": [
