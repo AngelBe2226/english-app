@@ -73,21 +73,8 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
 
   // Carga perezosa de los epígrafes del capítulo abierto.
   useEffect(() => {
-    if (
-      expanded &&
-      expanded !== "home" &&
-      expanded !== "highlights" &&
-      expanded !== "placement" &&
-      expanded !== "cambridge" &&
-      expanded !== "srs" &&
-      expanded !== "verbs" &&
-      expanded !== "sync" &&
-      expanded !== "route" &&
-      expanded !== "shadowing" &&
-      expanded !== "literature" &&
-      !["listening", "reading", "vocabulary", "writing", "tenses", "culture"].includes(expanded) &&
-      !secCache[expanded]
-    ) {
+    // Solo los bloques del temario (id numérico) tienen epígrafes que cargar.
+    if (expanded && /^\d+$/.test(String(expanded)) && !secCache[expanded]) {
       api
         .getBlock(expanded)
         .then((d) =>
