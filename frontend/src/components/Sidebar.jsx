@@ -56,7 +56,20 @@ function highlight(text, nq) {
 // Arriba, un buscador que filtra bloques y secciones de toda la app.
 export default function Sidebar({ index, current, onSelectBlock, onGoToSection }) {
   const [expanded, setExpanded] = useState(current);
+  // Epígrafe abierto ahora mismo (lo anuncia la página del bloque).
+  const [activeSec, setActiveSec] = useState(() => window.__activeSection || null);
+  useEffect(() => {
+    const on = (e) => setActiveSec(e.detail);
+    window.addEventListener("section-active", on);
+    return () => window.removeEventListener("section-active", on);
+  }, []);
   const [secCache, setSecCache] = useState({});
+  // Mantén el epígrafe marcado a la vista dentro del menú.
+  useEffect(() => {
+    document
+      .querySelector(".nav-sub.current")
+      ?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [activeSec, expanded, secCache]);
   const [query, setQuery] = useState("");
   const [searchIdx, setSearchIdx] = useState(null);
   const inputRef = useRef(null);
@@ -160,16 +173,21 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
                   {open && (
                     <div className="nav-sections">
                       {sections ? (
-                        sections.map((s) => (
+                        sections.map((s) => {
+                          const here = b.block === current && s.idx === activeSec;
+                          return (
                           <button
                             key={s.idx}
-                            className="nav-sub"
+                            className={"nav-sub" + (here ? " current" : "")}
+                            aria-current={here ? "location" : undefined}
                             onClick={() => onGoToSection(b.block, s.idx)}
                           >
                             <span className="sub-idx">{s.idx}</span>
                             <span className="sub-title">{s.title}</span>
+                            {here && <span className="sub-here">aquí</span>}
                           </button>
-                        ))
+                          );
+                        })
                       ) : (
                         <div className="nav-sub muted">Cargando…</div>
                       )}

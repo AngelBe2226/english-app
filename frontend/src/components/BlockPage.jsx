@@ -157,7 +157,12 @@ function SectionPager({ block, getVal }) {
   }, [block.block]);
 
   useEffect(() => {
-    if (active) writeLast(block.block, active);
+    if (active) {
+      writeLast(block.block, active);
+      // Avisa al menú lateral de qué epígrafe está abierto.
+      window.__activeSection = active;
+      window.dispatchEvent(new CustomEvent("section-active", { detail: active }));
+    }
     if (wantScroll.current) {
       wantScroll.current = false;
       topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -185,6 +190,9 @@ function SectionPager({ block, getVal }) {
       <nav className="sec-index" aria-label="Epígrafes del capítulo">
         <span className="sec-index-label">
           Epígrafe {i + 1} de {secs.length}
+          <b className="sec-index-current">
+            {cur.idx} · {cur.title}
+          </b>
         </span>
         <div className="sec-chips" ref={chipsRef}>
           {secs.map((s) => {
