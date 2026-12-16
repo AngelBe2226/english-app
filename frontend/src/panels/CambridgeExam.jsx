@@ -145,19 +145,28 @@ export default function CambridgeExam() {
           ))}
         </div>
         <div className="ct-parts">
-          {CAMBRIDGE[level].parts.map((p, i) => (
-            <Fragment key={i}>
-              {(i === 0 || READING_TYPES.has(p.type) !== READING_TYPES.has(CAMBRIDGE[level].parts[i - 1].type)) && (
-                <span className="ct-group">{READING_TYPES.has(p.type) ? "Reading" : "Use of English"}</span>
-              )}
-              <button
-                className={"ct-part" + (i === partIndex ? " active" : "")}
-                onClick={() => switchTo(level, i)}
-              >
-                Parte {p.part}
-              </button>
-            </Fragment>
-          ))}
+          {[false, true].map((reading) => {
+            const parts = CAMBRIDGE[level].parts
+              .map((p, i) => ({ p, i }))
+              .filter(({ p }) => READING_TYPES.has(p.type) === reading);
+            if (!parts.length) return null;
+            return (
+              <div className="ct-part-group" key={String(reading)}>
+                <span className="ct-group">{reading ? "Reading" : "Use of English"}</span>
+                <div className="ct-part-row">
+                  {parts.map(({ p, i }) => (
+                    <button
+                      key={i}
+                      className={"ct-part" + (i === partIndex ? " active" : "")}
+                      onClick={() => switchTo(level, i)}
+                    >
+                      Parte {p.part}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
         </div>
       </div>
 
