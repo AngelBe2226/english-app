@@ -5,6 +5,8 @@
 // El Reading (partes 5–8) vive en cambridgeReading.js y se añade al final.
 
 import { READING } from "./cambridgeReading";
+import { B2_MORE } from "./cambridgeB2more";
+import { C1_MORE } from "./cambridgeC1more";
 
 // Normaliza una respuesta para compararla sin importar may/min, espacios o
 // signos de puntuación finales.
@@ -189,10 +191,14 @@ export const CAMBRIDGE = {
   },
 };
 
-// Numera las partes de Use of English (1–4) y añade las de Reading.
+// Numera las partes de Use of English (1–4) y añade las de Reading. Cada
+// nivel tiene varios exámenes completos: el 1 es el original y los demás
+// vienen de cambridgeB2more.js / cambridgeC1more.js.
+const MORE = { B2: B2_MORE, C1: C1_MORE };
 for (const lv of Object.keys(CAMBRIDGE)) {
   CAMBRIDGE[lv].parts.forEach((p, i) => { if (p.part == null) p.part = i + 1; });
   CAMBRIDGE[lv].parts.push(...(READING[lv] || []));
+  CAMBRIDGE[lv].tests = [CAMBRIDGE[lv].parts, ...(MORE[lv] || [])];
 }
 
 export const READING_TYPES = new Set(["reading-mc", "gapped-text", "multiple-matching", "cross-text"]);

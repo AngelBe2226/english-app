@@ -76,6 +76,7 @@ export const ACHIEVEMENTS = [
   { id: "placement", cat: "Exámenes", icon: "🛂", label: "Visado", desc: "Haz el test de nivel", value: (m) => (m.placement ? 1 : 0), goal: 1 },
   { id: "cam1", cat: "Exámenes", icon: "📝", label: "Primer simulacro", desc: "Corrige una parte del Cambridge", value: (m) => m.cam, goal: 1 },
   { id: "cam7", cat: "Exámenes", icon: "🗂️", label: "Papel completo", desc: "Corrige 7 partes distintas del Cambridge", value: (m) => m.cam, goal: 7 },
+  { id: "cam20", cat: "Exámenes", icon: "📚", label: "Opositor", desc: "Corrige 20 partes distintas del Cambridge", value: (m) => m.cam, goal: 20 },
   { id: "cam80", cat: "Exámenes", icon: "🏅", label: "Nota de aprobado alto", desc: "Saca un 80 % o más en una parte", value: (m) => m.camBest, goal: 80 },
 
   // Escuchar y hablar

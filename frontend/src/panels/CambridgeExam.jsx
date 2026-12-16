@@ -18,17 +18,21 @@ function splitPassage(text) {
 // autoevaluar variantes válidas).
 export default function CambridgeExam() {
   const [level, setLevel] = useState("B2");
+  const [testIndex, setTestIndex] = useState(0);
   const [partIndex, setPartIndex] = useState(0);
   const [resp, setResp] = useState({});
   const [checked, setChecked] = useState(false);
   const { getVal, setVal } = useProgress();
 
-  const task = CAMBRIDGE[level].parts[partIndex];
+  const tests = CAMBRIDGE[level].tests;
+  const parts = tests[Math.min(testIndex, tests.length - 1)];
+  const task = parts[partIndex];
   const meta = partMeta(task.type);
   const isReading = READING_TYPES.has(task.type);
 
-  function switchTo(nextLevel, nextPart) {
+  function switchTo(nextLevel, nextPart, nextTest = testIndex) {
     setLevel(nextLevel);
+    setTestIndex(Math.min(nextTest, CAMBRIDGE[nextLevel].tests.length - 1));
     setPartIndex(nextPart);
     setResp({});
     setChecked(false);
@@ -63,7 +67,7 @@ export default function CambridgeExam() {
     return matchesAny(resp[i], g.answers);
   }
 
-  const gapSeed = (i) => `${level}-${partIndex}-${i}`;
+  const gapSeed = (i) => `${level}-${testIndex}-${partIndex}-${i}`;
 
   // ---- render de un hueco dentro del texto (partes 1–3) ----
   function renderGap(i) {
@@ -127,8 +131,8 @@ export default function CambridgeExam() {
         <h2>Simulacro Cambridge — Reading and Use of English</h2>
         <p className="cambridge-sub">
           El papel completo de <i>Reading and Use of English</i>: partes 1–4 de gramática y
-          vocabulario, y las de comprensión lectora (5–7 en B2, 5–8 en C1). Elige nivel y parte,
-          responde y corrige al instante.
+          vocabulario, y las de comprensión lectora (5–7 en B2, 5–8 en C1). Tres exámenes
+          distintos por nivel: elige nivel, examen y parte, responde y corrige al instante.
         </p>
       </header>
 
@@ -144,17 +148,34 @@ export default function CambridgeExam() {
             </button>
           ))}
         </div>
+        <div className="ct-tests" role="group" aria-label="Examen">
+          <span className="ct-group">Examen</span>
+          {tests.map((_, t) => {
+            const done = tests[t].filter((p) => getVal(t === 0 ? `cam:${level}-${p.part}` : `cam:${level}-e${t + 1}-${p.part}`) != null).length;
+            return (
+              <button
+                key={t}
+                className={"ct-test" + (t === testIndex ? " active" : "")}
+                aria-pressed={t === testIndex}
+                onClick={() => switchTo(level, 0, t)}
+              >
+                {t + 1}
+                {done > 0 && <span className="ct-test-done">{done}/{tests[t].length}</span>}
+              </button>
+            );
+          })}
+        </div>
         <div className="ct-parts">
           {[false, true].map((reading) => {
-            const parts = CAMBRIDGE[level].parts
+            const group = parts
               .map((p, i) => ({ p, i }))
               .filter(({ p }) => READING_TYPES.has(p.type) === reading);
-            if (!parts.length) return null;
+            if (!group.length) return null;
             return (
               <div className="ct-part-group" key={String(reading)}>
                 <span className="ct-group">{reading ? "Reading" : "Use of English"}</span>
                 <div className="ct-part-row">
-                  {parts.map(({ p, i }) => (
+                  {group.map(({ p, i }) => (
                     <button
                       key={i}
                       className={"ct-part" + (i === partIndex ? " active" : "")}
@@ -233,7 +254,9 @@ export default function CambridgeExam() {
             // Mejor nota de cada parte (para los logros y el seguimiento).
             const answered = Object.values(resp).some((v) => v != null && v !== "");
             if (!answered) return;
-            const key = `cam:${level}-${task.part}`;
+            // El examen 1 conserva la clave antigua (cam:B2-3); los demás
+            // añaden su número (cam:B2-e2-3).
+            const key = testIndex === 0 ? `cam:${level}-${task.part}` : `cam:${level}-e${testIndex + 1}-${task.part}`;
             const pct = Math.round((correct / total) * 100);
             if (pct > (Number(getVal(key)) || 0) || getVal(key) == null) setVal(key, String(pct));
           }}
