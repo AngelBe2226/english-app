@@ -54,7 +54,7 @@ function highlight(text, nq) {
 // Sidebar en cascada: cada capítulo (bloque) tiene un chevrón para desplegar
 // sus epígrafes. Acordeón: al abrir uno se cierra el que estuviera abierto.
 // Arriba, un buscador que filtra bloques y secciones de toda la app.
-export default function Sidebar({ index, current, onSelectBlock, onGoToSection }) {
+export default function Sidebar({ index, current, menuOpen, onSelectBlock, onGoToSection }) {
   const [expanded, setExpanded] = useState(current);
   // Epígrafe abierto ahora mismo (lo anuncia la página del bloque).
   const [activeSec, setActiveSec] = useState(() => window.__activeSection || null);
@@ -65,11 +65,23 @@ export default function Sidebar({ index, current, onSelectBlock, onGoToSection }
   }, []);
   const [secCache, setSecCache] = useState({});
   // Mantén el epígrafe marcado a la vista dentro del menú.
+  // Si no se ve entero (p. ej. al abrir el cajón en el móvil), se centra.
   useEffect(() => {
-    document
-      .querySelector(".nav-sub.current")
-      ?.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }, [activeSec, expanded, secCache]);
+    const el = document.querySelector(".nav-sub.current");
+    if (!el) return;
+    const t = setTimeout(() => {
+      let box = el.parentElement;
+      while (box && !/(auto|scroll)/.test(getComputedStyle(box).overflowY)) box = box.parentElement;
+      const r = el.getBoundingClientRect();
+      if (r.right <= 0 || r.left >= window.innerWidth || !r.height) return; // cajón cerrado
+      const b = box ? box.getBoundingClientRect() : { top: 0, bottom: window.innerHeight };
+      const margin = 48;
+      if (r.top < b.top + margin || r.bottom > b.bottom - margin) {
+        el.scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+    }, menuOpen ? 380 : 120); // con el cajón, tras su animación de entrada
+    return () => clearTimeout(t);
+  }, [activeSec, expanded, secCache, menuOpen]);
   const [query, setQuery] = useState("");
   const [searchIdx, setSearchIdx] = useState(null);
   const inputRef = useRef(null);

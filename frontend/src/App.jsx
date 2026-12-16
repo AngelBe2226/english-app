@@ -242,7 +242,7 @@ export default function App() {
         <button ref={drawerCloseRef} className="drawer-close" onClick={closeMenu} aria-label="Cerrar menú">
           <Icon d="M6 6l12 12M18 6L6 18" size={20} />
         </button>
-        <Sidebar index={index} current={current} onSelectBlock={go} onGoToSection={goToSection} />
+        <Sidebar index={index} current={current} menuOpen={menuOpen} onSelectBlock={go} onGoToSection={goToSection} />
         <div className="sidebar-foot">
           <SyncStatus onOpen={() => go("sync")} />
           <ThemeToggle />

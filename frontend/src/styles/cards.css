@@ -218,7 +218,14 @@
   box-shadow: 3px 3px 0 var(--hard-c);
 }
 .srs-card { background: color-mix(in srgb, var(--tint-yellow) 40%, var(--surface)); }
-.srs-front { border: 1.5px solid var(--edge); }
+.srs-front {
+  display: inline-block;
+  border: 1.5px solid var(--edge);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  box-shadow: var(--hard-sm);
+  padding: 0.45rem 0.9rem;
+}
 .hl-card:nth-child(4n + 1) { background: color-mix(in srgb, var(--tint-yellow) 45%, var(--surface)); }
 .hl-card:nth-child(4n + 2) { background: color-mix(in srgb, var(--tint-mint) 45%, var(--surface)); }
 .hl-card:nth-child(4n + 3) { background: color-mix(in srgb, var(--tint-sky) 45%, var(--surface)); }
