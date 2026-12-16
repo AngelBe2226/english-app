@@ -65,21 +65,24 @@ export default function Sidebar({ index, current, menuOpen, onSelectBlock, onGoT
   }, []);
   const [secCache, setSecCache] = useState({});
   // Mantén el epígrafe marcado a la vista dentro del menú.
-  // Si no se ve entero (p. ej. al abrir el cajón en el móvil), se centra.
+  // Si no se ve entero se centra, desplazando solo la lista del menú (nunca la
+  // página). En el móvil solo cuando el cajón está abierto.
   useEffect(() => {
     const el = document.querySelector(".nav-sub.current");
     if (!el) return;
+    if (window.matchMedia("(max-width: 820px)").matches && !menuOpen) return;
     const t = setTimeout(() => {
       let box = el.parentElement;
       while (box && !/(auto|scroll)/.test(getComputedStyle(box).overflowY)) box = box.parentElement;
+      if (!box) return;
       const r = el.getBoundingClientRect();
-      if (r.right <= 0 || r.left >= window.innerWidth || !r.height) return; // cajón cerrado
-      const b = box ? box.getBoundingClientRect() : { top: 0, bottom: window.innerHeight };
+      const b = box.getBoundingClientRect();
       const margin = 48;
       if (r.top < b.top + margin || r.bottom > b.bottom - margin) {
-        el.scrollIntoView({ block: "center", behavior: "smooth" });
+        const target = box.scrollTop + (r.top - b.top) - box.clientHeight / 2 + r.height / 2;
+        box.scrollTo({ top: Math.max(0, target), behavior: menuOpen ? "auto" : "smooth" });
       }
-    }, menuOpen ? 380 : 120); // con el cajón, tras su animación de entrada
+    }, 80);
     return () => clearTimeout(t);
   }, [activeSec, expanded, secCache, menuOpen]);
   const [query, setQuery] = useState("");
