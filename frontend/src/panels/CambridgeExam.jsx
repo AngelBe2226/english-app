@@ -1,9 +1,10 @@
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useMemo, useRef, useState } from "react";
 import { CAMBRIDGE, partMeta, matchesAny, READING_TYPES } from "../data/cambridge";
 import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
 import { useProgress } from "../progress";
 import { Explanations } from "../components/Quiz";
+import ExamStrip from "../components/ExamStrip";
 
 const LEVELS = ["B2", "C1"];
 
@@ -23,6 +24,8 @@ export default function CambridgeExam() {
   const [resp, setResp] = useState({});
   const [checked, setChecked] = useState(false);
   const { getVal, setVal } = useProgress();
+  const tabsRef = useRef(null);
+  const taskRef = useRef(null);
 
   const tests = CAMBRIDGE[level].tests;
   const parts = tests[Math.min(testIndex, tests.length - 1)];
@@ -136,7 +139,7 @@ export default function CambridgeExam() {
         </p>
       </header>
 
-      <div className="cambridge-tabs">
+      <div className="cambridge-tabs" ref={tabsRef}>
         <div className="ct-levels">
           {LEVELS.map((lv) => (
             <button
@@ -191,7 +194,27 @@ export default function CambridgeExam() {
         </div>
       </div>
 
-      <div className="exam-task">
+      <ExamStrip
+        level={level}
+        levelLabel={CAMBRIDGE[level].label}
+        testIndex={testIndex}
+        parts={parts}
+        partIndex={partIndex}
+        task={task}
+        partName={meta.name}
+        resp={resp}
+        checked={checked}
+        total={total}
+        isItemCorrect={(i) =>
+          isReading ? readingCorrect(task, i, resp[i]) : isGapCorrect(i, task.type === "transformations" ? task.items[i] : task.gaps[i])
+        }
+        partDone={(p) => getVal(testIndex === 0 ? `cam:${level}-${p.part}` : `cam:${level}-e${testIndex + 1}-${p.part}`) != null}
+        switchPart={(i) => switchTo(level, i)}
+        anchorRef={tabsRef}
+        endRef={taskRef}
+      />
+
+      <div className="exam-task" ref={taskRef}>
         <div className="exam-task-head">
           <span className="exam-part-name">Parte {task.part} · {meta.name}</span>
           <span className="exam-task-title">{task.title}</span>

@@ -172,3 +172,56 @@
 @media (max-width: 820px) {
   .sec-pager { scroll-margin-top: calc(env(safe-area-inset-top) + 3.6rem); }
 }
+
+/* ---- Simulacro Cambridge: preguntas y reloj ---- */
+.fs-items { display: flex; gap: 3px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
+.fs-items::-webkit-scrollbar { display: none; }
+.fs-item {
+  flex: none;
+  min-width: 1.55rem;
+  height: 1.55rem;
+  padding: 0 0.2rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 1.5px dashed var(--line-strong, var(--line));
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+.fs-item:hover { transform: translateY(-1px); color: var(--ink); }
+.fs-item.is-on { border-style: solid; border-color: var(--edge); background: var(--blk-tint, var(--tint-sky)); color: var(--ink); animation: fs-bump 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.fs-item.is-ok { border: 1.5px solid var(--tone-mint, #3a9d6a); background: color-mix(in srgb, var(--tone-mint, #3a9d6a) 22%, transparent); color: var(--ink); }
+.fs-item.is-bad { border: 1.5px solid var(--tone-coral, #d0573f); background: color-mix(in srgb, var(--tone-coral, #d0573f) 20%, transparent); color: var(--ink); }
+.flight-exam { --blk-tint: var(--tint-lilac); --blk-tone: var(--tone-lilac, var(--iris)); }
+
+.fs-clock { flex: none; display: inline-flex; align-items: center; gap: 0.2rem; }
+.fs-clock-btn, .fs-clock-reset {
+  font: inherit;
+  font-family: var(--mono);
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.15rem 0.5rem;
+  border: 1.5px solid var(--edge);
+  border-radius: 99px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+.fs-clock-ico { font-size: 0.55rem; opacity: 0.7; }
+.fs-clock-t { font-size: 0.8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fs-clock-of { font-size: 0.68rem; color: var(--ink-soft); }
+.fs-clock.paused .fs-clock-t { opacity: 0.55; }
+.fs-clock.over .fs-clock-btn { background: var(--tint-coral); border-color: var(--tone-coral, #d0573f); animation: fs-over 2s ease-in-out infinite; }
+.fs-clock-reset { padding: 0.15rem 0.45rem; font-size: 0.8rem; }
+@keyframes fs-over { 50% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--tone-coral, #d0573f) 35%, transparent); } }
+@media (max-width: 820px) {
+  .fs-clock-of { display: none; }
+  .fs-item { min-width: 1.8rem; height: 1.8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fs-item.is-on, .fs-clock.over .fs-clock-btn { animation: none; }
+}
