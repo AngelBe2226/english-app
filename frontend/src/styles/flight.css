@@ -225,3 +225,6 @@
 @media (prefers-reduced-motion: reduce) {
   .fs-item.is-on, .fs-clock.over .fs-clock-btn { animation: none; }
 }
+.ct-clock { margin-left: auto; display: inline-flex; align-items: center; }
+.ct-clock-hint { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-soft); }
+@media (max-width: 820px) { .ct-clock-hint { display: none; } }

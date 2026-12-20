@@ -4,7 +4,7 @@ import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
 import { useProgress } from "../progress";
 import { Explanations } from "../components/Quiz";
-import ExamStrip from "../components/ExamStrip";
+import ExamStrip, { useExamClock, ClockChip } from "../components/ExamStrip";
 
 const LEVELS = ["B2", "C1"];
 
@@ -32,6 +32,8 @@ export default function CambridgeExam() {
   const task = parts[partIndex];
   const meta = partMeta(task.type);
   const isReading = READING_TYPES.has(task.type);
+  const anyAnswer = Object.values(resp).some((v) => v != null && v !== "");
+  const clock = useExamClock(`cam:clock:${level}-${testIndex}`, anyAnswer);
 
   function switchTo(nextLevel, nextPart, nextTest = testIndex) {
     setLevel(nextLevel);
@@ -167,6 +169,10 @@ export default function CambridgeExam() {
               </button>
             );
           })}
+          <span className="ct-clock">
+            <ClockChip clock={clock} level={level} />
+            {!clock.started && <span className="ct-clock-hint">El reloj arranca con tu primera respuesta</span>}
+          </span>
         </div>
         <div className="ct-parts">
           {[false, true].map((reading) => {
@@ -212,6 +218,7 @@ export default function CambridgeExam() {
         switchPart={(i) => switchTo(level, i)}
         anchorRef={tabsRef}
         endRef={taskRef}
+        clock={clock}
       />
 
       <div className="exam-task" ref={taskRef}>

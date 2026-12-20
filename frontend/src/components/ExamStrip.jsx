@@ -17,7 +17,7 @@ const reduceMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)
 
 // Reloj por examen (nivel + número). Arranca solo con la primera respuesta,
 // se puede pausar y vive en sessionStorage (no ensucia el progreso).
-function useExamClock(key, hasAnswers) {
+export function useExamClock(key, hasAnswers) {
   const read = () => {
     try {
       return JSON.parse(sessionStorage.getItem(key)) || null;
@@ -64,14 +64,12 @@ export default function ExamStrip({
   switchPart,
   anchorRef,
   endRef,
+  clock,
 }) {
   const top = useBarTop();
   const { visible, progress } = useScrollState(anchorRef, endRef, top, 96);
   const stripRef = useRef(null);
   const answered = Array.from({ length: total }, (_, i) => resp[i] != null && resp[i] !== "").filter(Boolean).length;
-  const clock = useExamClock(`cam:clock:${level}-${testIndex}`, answered > 0);
-  const limit = OFFICIAL_MIN[level] * 60000;
-  const over = clock.elapsed > limit;
 
   function jumpTo(i) {
     const el = endRef.current?.querySelectorAll(ITEM_SEL)[i];
@@ -95,26 +93,7 @@ export default function ExamStrip({
               Parte {task.part} · {partName}
             </span>
           </span>
-          {clock.started && (
-            <span className={"fs-clock" + (over ? " over" : "") + (clock.running ? "" : " paused")}>
-              <button
-                type="button"
-                className="fs-clock-btn"
-                onClick={clock.toggle}
-                title={clock.running ? "Pausar el reloj" : "Seguir"}
-                aria-label={(clock.running ? "Pausar" : "Seguir") + `: ${fmtClock(clock.elapsed)} de ${OFFICIAL_MIN[level]} minutos`}
-              >
-                <span className="fs-clock-ico" aria-hidden="true">{clock.running ? "❚❚" : "▶"}</span>
-                <span className="fs-clock-t">{fmtClock(clock.elapsed)}</span>
-                <span className="fs-clock-of">/ {OFFICIAL_MIN[level]}′</span>
-              </button>
-              {!clock.running && (
-                <button type="button" className="fs-clock-reset" onClick={clock.reset} title="Poner el reloj a cero" aria-label="Poner el reloj a cero">
-                  ↺
-                </button>
-              )}
-            </span>
-          )}
+          <ClockChip clock={clock} level={level} />
         </div>
 
         <div className="fs-row fs-row-2">
@@ -150,5 +129,31 @@ export default function ExamStrip({
         </div>
       </div>
     </div>
+  );
+}
+
+// Reloj frente al tiempo oficial; se pausa al pulsarlo.
+export function ClockChip({ clock, level }) {
+  if (!clock.started) return null;
+  const over = clock.elapsed > OFFICIAL_MIN[level] * 60000;
+  return (
+            <span className={"fs-clock" + (over ? " over" : "") + (clock.running ? "" : " paused")}>
+              <button
+                type="button"
+                className="fs-clock-btn"
+                onClick={clock.toggle}
+                title={clock.running ? "Pausar el reloj" : "Seguir"}
+                aria-label={(clock.running ? "Pausar" : "Seguir") + `: ${fmtClock(clock.elapsed)} de ${OFFICIAL_MIN[level]} minutos`}
+              >
+                <span className="fs-clock-ico" aria-hidden="true">{clock.running ? "❚❚" : "▶"}</span>
+                <span className="fs-clock-t">{fmtClock(clock.elapsed)}</span>
+                <span className="fs-clock-of">/ {OFFICIAL_MIN[level]}′</span>
+              </button>
+              {!clock.running && (
+                <button type="button" className="fs-clock-reset" onClick={clock.reset} title="Poner el reloj a cero" aria-label="Poner el reloj a cero">
+                  ↺
+                </button>
+              )}
+            </span>
   );
 }
