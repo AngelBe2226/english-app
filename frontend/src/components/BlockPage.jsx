@@ -174,8 +174,13 @@ function SectionPager({ block, getVal }) {
   // Al pulsar en el índice el foco va al principio del epígrafe.
   const chipsRef = useRef(null);
   useEffect(() => {
-    const el = chipsRef.current?.querySelector(".sec-chip.active");
-    el?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    // Solo se desplaza la fila de pastillas (en horizontal): un scrollIntoView
+    // movería también la página y cancelaría el salto al principio del epígrafe.
+    const box = chipsRef.current;
+    const el = box?.querySelector(".sec-chip.active");
+    if (!box || !el) return;
+    const left = el.offsetLeft - box.offsetLeft - (box.clientWidth - el.offsetWidth) / 2;
+    box.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
   }, [active]);
 
   const i = Math.max(0, secs.findIndex((s) => s.idx === active));
