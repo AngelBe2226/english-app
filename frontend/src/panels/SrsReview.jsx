@@ -1,10 +1,11 @@
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { DECK, DECK_GROUPS, deckFor } from "../data/deck";
 import { srsFromProgress, srsDiff, buildSession, rate, stats } from "../srs";
 import { evaluate } from "../achievements";
 import { Stamp } from "./AchievementsPanel";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
+import { Ring } from "../components/StripKit";
 
 // Repaso espaciado (SRS) con gamificación. Muestra el español, el alumno
 // intenta producir el inglés y lo comprueba al voltear; valora la tarjeta
@@ -30,6 +31,8 @@ export default function SrsReview({ onOpenAchievements }) {
   const [queue, setQueue] = useState(() => buildSession(deckFor(group), srsFromProgress(progress)));
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0); // repasos en esta sesión
+  const [results, setResults] = useState([]); // valoraciones de la sesión, en orden
+  const [pop, setPop] = useState(null); // «+2 XP» flotante tras valorar
 
   const st = stats(deck, srs);
   const stAll = group === "Todo" ? st : stats(DECK, srs);
@@ -48,9 +51,39 @@ export default function SrsReview({ onOpenAchievements }) {
     const next = rate(srs, current, grade);
     importAll(srsDiff(srs, next)); // solo la tarjeta tocada + la meta
     setDone((d) => d + 1);
+    setResults((r) => [...r, grade]);
+    setPop({ id: Date.now(), xp: grade === "again" ? 1 : grade === "easy" ? 3 : 2, grade });
     setFlipped(false);
     setQueue((q) => (grade === "again" ? [...q.slice(1), q[0]] : q.slice(1)));
   }
+
+  // Cuándo volverá cada tarjeta según la valoración (vista previa, no guarda).
+  const preview = useMemo(() => {
+    if (!current) return {};
+    const out = {};
+    for (const g of ["again", "good", "easy"]) out[g] = rate(srs, current, g).cards[current].interval;
+    return out;
+  }, [srs, current]);
+
+  // Teclado: espacio/intro voltea; 1·2·3 valoran.
+  const keyRef = useRef();
+  keyRef.current = (e) => {
+    const t = e.target;
+    if (!card || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    if (!flipped && (e.key === " " || e.key === "Enter") && !(t && t.tagName === "BUTTON")) {
+      e.preventDefault();
+      setFlipped(true);
+    } else if (flipped && ["1", "2", "3"].includes(e.key)) {
+      e.preventDefault();
+      doRate(["again", "good", "easy"][Number(e.key) - 1]);
+    }
+  };
+  useEffect(() => {
+    const on = (e) => keyRef.current(e);
+    window.addEventListener("keydown", on);
+    return () => window.removeEventListener("keydown", on);
+  }, []);
 
   // Estudiar aunque no haya tarjetas vencidas: coge hasta 10 no dominadas.
   function studyAhead() {
@@ -61,6 +94,8 @@ export default function SrsReview({ onOpenAchievements }) {
       .slice(0, 10)
       .map((c) => c.id);
     setQueue(ids);
+    setResults([]);
+    setDone(0);
     setFlipped(false);
   }
 
@@ -68,12 +103,14 @@ export default function SrsReview({ onOpenAchievements }) {
     setGroup(g);
     localStorage.setItem("srs:group", g);
     setQueue(buildSession(deckFor(g), srsFromProgress(progress)));
+    setResults([]);
     setFlipped(false);
   }
 
   function restartSession() {
     setQueue(buildSession(deck, srsFromProgress(progress)));
     setDone(0);
+    setResults([]);
     setFlipped(false);
   }
 
@@ -132,6 +169,7 @@ export default function SrsReview({ onOpenAchievements }) {
 
       {card ? (
         <div className="srs-card">
+          <SessionRail results={results} queue={queue} st={st} pop={pop} />
           <div className="srs-theme">{card.group !== "Frases clave" && card.group + " · "}{card.theme}</div>
           <div className="srs-front">{card.es}</div>
 
@@ -144,20 +182,22 @@ export default function SrsReview({ onOpenAchievements }) {
               </div>
               {card.hint && <div className="srs-hint">💡 {card.hint}</div>}
               <div className="srs-rate">
-                <button className="srs-btn srs-again" onClick={() => doRate("again")}>
-                  Otra vez
-                </button>
-                <button className="srs-btn srs-good" onClick={() => doRate("good")}>
-                  Bien
-                </button>
-                <button className="srs-btn srs-easy" onClick={() => doRate("easy")}>
-                  Fácil
-                </button>
+                {[
+                  ["again", "Otra vez", 1],
+                  ["good", "Bien", 2],
+                  ["easy", "Fácil", 3],
+                ].map(([g, label, k]) => (
+                  <button key={g} className={"srs-btn srs-" + g} onClick={() => doRate(g)}>
+                    <span>{label}</span>
+                    <span className="srs-when">{whenLabel(preview[g])}</span>
+                    <kbd className="srs-kbd">{k}</kbd>
+                  </button>
+                ))}
               </div>
             </>
           ) : (
             <button className="srs-show" onClick={() => setFlipped(true)}>
-              Mostrar respuesta
+              Mostrar respuesta <kbd className="srs-kbd">espacio</kbd>
             </button>
           )}
         </div>
@@ -210,6 +250,56 @@ export default function SrsReview({ onOpenAchievements }) {
           ))}
         </div>
       </section>
+    </div>
+  );
+}
+
+function whenLabel(days) {
+  if (days == null) return "";
+  if (days === 0) return "hoy";
+  if (days < 30) return days === 1 ? "1 día" : `${days} días`;
+  const m = Math.round(days / 30);
+  return m === 1 ? "1 mes" : `${m} meses`;
+}
+
+// Carril de la sesión, pegado a la tarjeta: a la izquierda, un tramo por
+// tarjeta (ya valoradas con su color, la actual marcada, las que faltan);
+// a la derecha, la capa general: meta de hoy (anillo), racha y XP, con un
+// «+XP» que sube al valorar.
+function SessionRail({ results, queue, st, pop }) {
+  const total = results.length + queue.length;
+  const goalDone = st.reviewsToday >= st.goal;
+  return (
+    <div className="srs-rail">
+      <div className="srs-rail-top">
+        <span className="srs-rail-n">
+          Tarjeta <b>{Math.min(results.length + 1, total)}</b> de {total}
+        </span>
+        <span className="srs-rail-meta">
+          <span className={"srs-rail-goal" + (goalDone ? " met" : "")} title={`Meta de hoy: ${st.reviewsToday} de ${st.goal}`}>
+            <Ring value={st.reviewsToday} total={st.goal} done={goalDone} label={`Meta de hoy: ${st.reviewsToday} de ${st.goal}`} />
+          </span>
+          <span className="srs-rail-streak" title="Racha de días">
+            🔥 <b key={st.streak}>{st.streak}</b>
+          </span>
+          <span className="srs-rail-xp">
+            <b>{st.xp}</b> XP
+            {pop && (
+              <span key={pop.id} className={"srs-pop srs-pop-" + pop.grade} aria-hidden="true">
+                +{pop.xp}
+              </span>
+            )}
+          </span>
+        </span>
+      </div>
+      <div className="srs-rail-segs" aria-hidden="true">
+        {results.map((g, i) => (
+          <span key={i} className={"srs-seg is-" + g} />
+        ))}
+        {queue.map((id, i) => (
+          <span key={"q" + i + id} className={"srs-seg" + (i === 0 ? " here" : "")} />
+        ))}
+      </div>
     </div>
   );
 }
