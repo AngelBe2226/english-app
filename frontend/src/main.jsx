@@ -9,6 +9,7 @@ import "./styles/learn.css";
 import "./styles/cards.css";
 import "./styles/route.css";
 import "./styles/mobile.css";
+import "./styles/flight.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>

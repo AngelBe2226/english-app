@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import RichText from "./RichText";
 import SectionCard from "./SectionCard";
+import FlightStrip from "./FlightStrip";
 import { useProgress } from "../progress";
 import { tintOf } from "../data/route";
 
@@ -141,6 +142,7 @@ function SectionPager({ block, getVal }) {
     return belongs(last) ? last : secs[0]?.idx;
   });
   const topRef = useRef(null);
+  const indexRef = useRef(null);
   const wantScroll = useRef(false);
 
   // Petición desde el menú o el buscador: abrir ese epígrafe.
@@ -187,7 +189,7 @@ function SectionPager({ block, getVal }) {
 
   return (
     <div className="sec-pager" ref={topRef}>
-      <nav className="sec-index" aria-label="Epígrafes del capítulo">
+      <nav className="sec-index" ref={indexRef} aria-label="Epígrafes del capítulo">
         <span className="sec-index-label">
           Epígrafe {i + 1} de {secs.length}
           <b className="sec-index-current">
@@ -213,6 +215,16 @@ function SectionPager({ block, getVal }) {
           })}
         </div>
       </nav>
+
+      <FlightStrip
+        block={block}
+        secs={secs}
+        cur={cur}
+        stateOf={(s) => sectionState(s, getVal)}
+        getVal={getVal}
+        go={go}
+        anchorRef={indexRef}
+      />
 
       <div className="sections">
         <SectionCard key={cur.idx} section={cur} />
