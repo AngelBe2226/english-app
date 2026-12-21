@@ -10,6 +10,7 @@ import "./styles/cards.css";
 import "./styles/route.css";
 import "./styles/mobile.css";
 import "./styles/flight.css";
+import "./styles/trivia.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>

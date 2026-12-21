@@ -8,6 +8,7 @@ import { srsFromProgress, stats } from "./srs";
 import { DECK } from "./data/deck";
 import { SHADOWING } from "./data/shadowing";
 import { LITERATURE } from "./data/literature";
+import { TRIVIA } from "./data/trivia";
 
 // Métricas a partir del mapa de progreso { clave: valor }.
 export function metrics(progress) {
@@ -27,6 +28,10 @@ export function metrics(progress) {
     hl: 0,
     cam: 0,
     camBest: 0,
+    tv: 0,
+    tvOk: 0,
+    tvUK: 0,
+    tvUS: 0,
     placement: false,
   };
   for (const [k, v] of Object.entries(progress || {})) {
@@ -46,6 +51,12 @@ export function metrics(progress) {
     else if (k.startsWith("vk:")) m.vk++;
     else if (k.startsWith("idiom:")) m.idiom++;
     else if (k.startsWith("hl:")) m.hl++;
+    else if (k.startsWith("tv:")) {
+      m.tv++;
+      if (v === "ok") m.tvOk++;
+      if (k.startsWith("tv:uk-")) m.tvUK++;
+      else if (k.startsWith("tv:us-")) m.tvUS++;
+    }
     else if (k.startsWith("cam:")) {
       m.cam++;
       m.camBest = Math.max(m.camBest, Number(v) || 0);
@@ -91,6 +102,12 @@ export const ACHIEVEMENTS = [
   { id: "write10", cat: "Leer y escribir", icon: "✉️", label: "Pluma fina", desc: "10 preguntas del taller de escritura", value: (m) => m.writing, goal: 10 },
   { id: "culture10", cat: "Leer y escribir", icon: "🫖", label: "Buenos modales", desc: "10 preguntas de pragmática y cultura", value: (m) => m.culture, goal: 10 },
   { id: "tenses10", cat: "Leer y escribir", icon: "⏳", label: "Señor del tiempo", desc: "10 preguntas de tiempos verbales", value: (m) => m.tenses, goal: 10 },
+
+  // Cultura y país (trivia)
+  { id: "tv10", cat: "Cultura y país", icon: "🧳", label: "Turista curioso", desc: "Responde 10 preguntas de curiosidades", value: (m) => m.tv, goal: 10 },
+  { id: "tvOk25", cat: "Cultura y país", icon: "💡", label: "Sabelotodo", desc: "Acierta 25 curiosidades", value: (m) => m.tvOk, goal: 25 },
+  { id: "tvUK", cat: "Cultura y país", icon: "🫖", label: "Visado británico", desc: "Todas las curiosidades del Reino Unido", value: (m) => m.tvUK, goal: TRIVIA.filter((t) => t.c === "UK").length },
+  { id: "tvUS", cat: "Cultura y país", icon: "🗽", label: "Green card", desc: "Todas las curiosidades de Estados Unidos", value: (m) => m.tvUS, goal: TRIVIA.filter((t) => t.c === "US").length },
 
   // Vocabulario
   { id: "vk25", cat: "Vocabulario", icon: "🔤", label: "Coleccionista", desc: "Marca 25 palabras como sabidas", value: (m) => m.vk, goal: 25 },

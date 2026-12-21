@@ -428,6 +428,7 @@ export default function Sidebar({ index, current, menuOpen, onSelectBlock, onGoT
             <span className="nav-group-label">Comunicación y profesión</span>
             <nav className="toc">{blocksOf("pro").map(chapter)}</nav>
             {pin("culture", "Pragmática y cultura", "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18")}
+            {pin("trivia", "Curiosidades UK y USA", "M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6 M12 17h.01 M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18z")}
           </div>
 
           <div className="nav-group">
