@@ -1,8 +1,10 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { LITERATURE } from "../data/literature";
 import SpeakButton from "../components/SpeakButton";
 import EnText from "../components/EnText";
 import { useProgress } from "../progress";
+import ReadingMeter, { isSeen } from "../components/ReadingMeter";
+import LitStrip from "../components/LitStrip";
 
 // Literatura anglosajona: lista cronológica (línea del tiempo) y ficha de
 // estudio por obra: contexto → texto → glosario → análisis → preguntas.
@@ -25,6 +27,12 @@ export default function LiteraturePanel() {
         }}
         read={!!getVal("lit:" + open.id)}
         onRead={() => setVal("lit:" + open.id, "1")}
+        works={byYear}
+        isRead={(id) => !!getVal("lit:" + id)}
+        onOpen={(id) => {
+          setOpenId(id);
+          window.scrollTo({ top: 0 });
+        }}
       />
     );
 
@@ -68,15 +76,19 @@ export default function LiteraturePanel() {
   );
 }
 
-function Work({ work, onBack, read, onRead }) {
+function Work({ work, onBack, read, onRead, works, isRead, onOpen }) {
   const [shown, setShown] = useState({});
+  const [seen, setSeen] = useState(() => new Set());
+  const headRef = useRef(null);
+  const textRef = useRef(null);
+  const rootRef = useRef(null);
   const speakable = work.text.filter((t) => t !== "…").map(clean);
 
   return (
-    <article className="lit-work">
+    <article className="lit-work" ref={rootRef} key={work.id}>
       <button className="shadow-back" onClick={onBack}>← Todas las obras</button>
 
-      <header className="lit-head">
+      <header className="lit-head" ref={headRef}>
         <span className="lit-card-year">{work.year} · {work.period}</span>
         <h3>{work.work}</h3>
         <span className="lit-card-author">{work.author}</span>
@@ -86,12 +98,23 @@ function Work({ work, onBack, read, onRead }) {
         </span>
       </header>
 
+      <LitStrip
+        work={work}
+        works={works}
+        isRead={isRead}
+        onOpen={onOpen}
+        anchorRef={headRef}
+        rootRef={rootRef}
+        revealed={Object.keys(shown).length}
+        read={read}
+      />
+
       <div className="note">
         <span className="note-tag">contexto</span>
         <div className="note-body">{work.context}</div>
       </div>
 
-      <div className={"lit-text" + (work.verse ? " is-verse" : "")}>
+      <div className={"lit-text" + (work.verse ? " is-verse" : "")} ref={textRef}>
         <div className="lit-text-bar">
           <span className="lesson-tag">el texto</span>
           <SpeakButton text={speakable} title="Escuchar el fragmento" />
@@ -105,6 +128,14 @@ function Work({ work, onBack, read, onRead }) {
             </p>
           )
         )}
+        <ReadingMeter
+          key={work.id}
+          boxRef={textRef}
+          paraSel=".lit-line"
+          terms={work.glossary.map(([en]) => en)}
+          onSeen={setSeen}
+          label={work.verse ? "Verso" : "Párrafo"}
+        />
       </div>
 
       <div className="table-wrap lit-gloss">
@@ -117,7 +148,7 @@ function Work({ work, onBack, read, onRead }) {
           </thead>
           <tbody>
             {work.glossary.map(([en, es]) => (
-              <tr key={en}>
+              <tr key={en} className={isSeen(seen, en) ? "seen" : undefined}>
                 <td className="lit-gloss-en">{en}</td>
                 <td>{es}</td>
               </tr>

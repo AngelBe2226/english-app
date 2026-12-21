@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import RichText from "./RichText";
 import EnText from "./EnText";
 import HighlightButton from "./HighlightButton";
 import SpeakButton from "./SpeakButton";
+import ReadingMeter, { isSeen } from "./ReadingMeter";
 
 // Lectura graduada: un texto de nivel con glosario desplegable. Las preguntas
 // de comprensión van en el `quiz` normal de la sección (con seguimiento), así
@@ -11,9 +12,11 @@ export default function Reading({ reading, hlId }) {
   const r = reading || {};
   const [showGloss, setShowGloss] = useState(false);
   const glossary = r.glossary || [];
+  const boxRef = useRef(null);
+  const [seen, setSeen] = useState(() => new Set());
 
   return (
-    <div className="reading">
+    <div className="reading" ref={boxRef}>
       <div className="reading-head">
         <span className="reading-tag">lectura</span>
         {hlId && <HighlightButton id={hlId} label="lectura destacada" />}
@@ -30,6 +33,7 @@ export default function Reading({ reading, hlId }) {
       )}
 
       <EnText as="div" className="reading-text" html={r.text} />
+      <ReadingMeter boxRef={boxRef} paraSel=".reading-text > p" terms={glossary.map((g) => g.en)} onSeen={setSeen} />
 
       {glossary.length > 0 && (
         <div className="reading-gloss">
@@ -39,11 +43,12 @@ export default function Reading({ reading, hlId }) {
             aria-expanded={showGloss}
           >
             {showGloss ? "▾ Ocultar glosario" : `▸ Glosario (${glossary.length})`}
+            {seen.size > 0 && <span className="gloss-seen-n"> · {seen.size} ya vistas</span>}
           </button>
           {showGloss && (
             <dl className="reading-gloss-list">
               {glossary.map((g, i) => (
-                <div key={i} className="reading-gloss-row">
+                <div key={i} className={"reading-gloss-row" + (isSeen(seen, g.en) ? " seen" : "")}>
                   <dt>
                     <EnText as="span" html={g.en} />
                   </dt>
