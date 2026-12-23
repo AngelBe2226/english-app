@@ -230,3 +230,75 @@ a,
   box-shadow: 2px 2px 0 var(--hard-c);
 }
 .route-stage-level { box-shadow: 3px 3px 0 var(--hard-c); }
+
+/* ============================================================
+   Shadowing · karaoke
+   ============================================================ */
+.kara-play { display: inline-flex; align-items: center; gap: 0.45rem; }
+.kara-count {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.6rem;
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+.kara-count span {
+  font-family: var(--display);
+  font-size: 7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--stamp);
+  animation: kara-count 0.65s var(--ease-out) both;
+}
+.kara-count small { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-soft); }
+@keyframes kara-count { from { opacity: 0; transform: scale(1.6); } 30% { opacity: 1; } to { opacity: 0.2; transform: scale(0.9); } }
+
+.kara-meter {
+  position: sticky;
+  top: calc(env(safe-area-inset-top) + 0.6rem);
+  z-index: 20;
+  display: flex;
+  gap: 3px;
+  margin: 0 0 0.8rem;
+  padding: 0.45rem 0.55rem;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid var(--edge);
+  border-radius: 99px;
+}
+@media (max-width: 820px) { .kara-meter { top: calc(env(safe-area-inset-top) + 3.6rem); } }
+.kara-meter-seg { position: relative; flex: 1; height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.kara-meter-seg.done { background: var(--stamp); }
+.kara-meter-seg > span { position: absolute; inset: 0; background: var(--stamp); transform-origin: left; }
+
+.shadow-lines.is-karaoke .shadow-line { transition: opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out), background-color 0.35s ease; }
+.shadow-line.kara-next { opacity: 0.45; }
+.shadow-line.kara-past { opacity: 0.6; }
+.shadow-line.kara-now {
+  transform: scale(1.025);
+  background: color-mix(in srgb, var(--tint-yellow) 55%, var(--surface));
+  border-color: var(--edge);
+  box-shadow: 4px 4px 0 var(--stamp);
+}
+.shadow-line.kara-now .kara-text { font-size: 1.12em; }
+.kara-w { transition: color 0.12s linear; }
+.shadow-line.kara-now .kara-w { color: color-mix(in srgb, var(--ink) 45%, transparent); }
+.kara-w.said { color: var(--ink) !important; }
+.kara-w.now {
+  color: var(--ink) !important;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--stamp) 30%, transparent) calc(var(--fill) * 100%), transparent 0);
+  border-radius: 4px;
+  box-shadow: inset 0 -2px 0 var(--stamp);
+}
+.kara-cue { color: var(--stamp); font-weight: 700; animation: fs-bump 0.5s ease infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .shadow-line.kara-now { transform: none; }
+  .kara-count span, .kara-cue { animation: none; }
+}

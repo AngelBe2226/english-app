@@ -5,9 +5,10 @@ import { useProgress } from "../progress";
 import { SpeakerIcon } from "../components/SpeakButton";
 import SpeechCheck from "../components/SpeechCheck";
 
-// Shadowing: escuchar una frase → pausa del mismo largo → repetirla en voz
-// alta. Modo guiado (todo el pasaje con pausas) o frase a frase. Opcional:
-// grabarse y comparar con el modelo.
+// Shadowing: hablar A LA VEZ que el nativo. Modo karaoke (por defecto): al
+// dar Play suena el pasaje seguido y cada palabra se ilumina justo cuando
+// suena, para que la digas en el mismo momento. Además: modo guiado (frase →
+// pausa → repites), frase a frase y grabarse para comparar.
 
 const LEVELS = ["A1", "A2", "B1", "B2", "C1"];
 const RATES = [
@@ -30,14 +31,15 @@ export default function ShadowingPanel() {
     <div className="shadow-panel">
       <div className="shadow-intro">
         <p>
-          <b>Shadowing</b> = hablar <i>a la sombra</i> de un nativo. Escuchas una frase, la app deja una pausa del mismo
-          largo y la repites en voz alta copiando el <b>ritmo</b>, el <b>acento</b> y la <b>entonación</b>, no solo las palabras.
+          <b>Shadowing</b> = hablar <i>a la sombra</i> de un nativo: das al Play y dices el texto <b>a la vez</b> que la voz,
+          como en un karaoke. Cada palabra se ilumina justo cuando suena, así copias el <b>ritmo</b>, el <b>acento</b> y la
+          <b> entonación</b>, no solo las palabras.
         </p>
         <ol className="shadow-steps">
           <li><b>Escucha</b> el pasaje entero una vez, leyendo.</li>
-          <li><b>Frase a frase</b>: repite cada una hasta que salga sin pensar.</li>
-          <li><b>Guiado</b>: todo seguido con pausas, a velocidad lenta y luego natural.</li>
-          <li><b>Grábate</b> y compara con el modelo.</li>
+          <li><b>Karaoke lento</b>: habla a la vez que la voz, siguiendo la palabra iluminada.</li>
+          <li><b>Karaoke natural</b>: lo mismo a velocidad real, hasta que no te quedes atrás.</li>
+          <li><b>Grábate</b> y compara con el modelo. Si una frase se te atasca, practícala sola o en modo guiado.</li>
         </ol>
       </div>
 
@@ -68,7 +70,10 @@ function Drill({ passage, onBack, done, onDone }) {
   const [active, setActive] = useState(-1); // frase sonando
   const [phase, setPhase] = useState(null); // "listen" | "repeat" | null
   const [running, setRunning] = useState(false);
+  const [kara, setKara] = useState(null); // { line, frac } mientras suena el karaoke
+  const [count, setCount] = useState(0); // cuenta atrás 3-2-1
   const run = useRef(0);
+  const linesRef = useRef(null);
 
   useEffect(() => () => {
     run.current++;
@@ -81,7 +86,48 @@ function Drill({ passage, onBack, done, onDone }) {
     setRunning(false);
     setActive(-1);
     setPhase(null);
+    setKara(null);
+    setCount(0);
   };
+
+  // Karaoke: cuenta atrás y el pasaje seguido, palabra a palabra.
+  const karaoke = async () => {
+    unlockAudio();
+    const my = ++run.current;
+    setRunning(true);
+    setActive(-1);
+    setPhase(null);
+    for (const n of [3, 2, 1]) {
+      setCount(n);
+      await wait(650);
+      if (my !== run.current) return;
+    }
+    setCount(0);
+    setKara({ line: 0, frac: 0 });
+    await playTexts(passage.lines, {
+      rate,
+      onProgress: (line, frac) => setKara((k) => (k && k.line === line && Math.abs(k.frac - frac) < 0.01 ? k : { line, frac })),
+    });
+    if (my !== run.current) return;
+    setKara({ line: passage.lines.length, frac: 0 });
+    setRunning(false);
+    await wait(900);
+    if (my !== run.current) return;
+    setKara(null);
+    onDone();
+  };
+
+  // La frase que suena, siempre centrada en pantalla.
+  const karaLine = kara?.line;
+  useEffect(() => {
+    if (karaLine == null) return;
+    const el = linesRef.current?.children[karaLine];
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const y = r.top + window.scrollY - window.innerHeight * 0.42 + r.height / 2;
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
+  }, [karaLine]);
 
   // Una frase: suena y luego queda una pausa del mismo largo (+ margen).
   const playLine = async (i, my) => {
@@ -161,20 +207,49 @@ function Drill({ passage, onBack, done, onDone }) {
           ) : (
             <>
               <button className="ghost-btn" onClick={listenAll}>Escuchar todo</button>
-              <button className="primary-btn" onClick={() => guided(0)}>▶ Shadowing guiado</button>
+              <button className="ghost-btn" onClick={() => guided(0)}>Guiado con pausas</button>
+              <button className="primary-btn kara-play" onClick={karaoke}>
+                <span aria-hidden="true">▶</span> Karaoke: habla a la vez
+              </button>
             </>
           )}
         </div>
       </div>
 
-      <ol className="shadow-lines">
+      {count > 0 && (
+        <div className="kara-count" aria-live="assertive">
+          <span key={count}>{count}</span>
+          <small>prepárate para hablar a la vez</small>
+        </div>
+      )}
+
+      {kara && (
+        <div className="kara-meter" aria-hidden="true">
+          {passage.lines.map((_, i) => (
+            <span key={i} className={"kara-meter-seg" + (i < kara.line ? " done" : i === kara.line ? " now" : "")}>
+              {i === kara.line && <span style={{ transform: `scaleX(${kara.frac})` }} />}
+            </span>
+          ))}
+        </div>
+      )}
+
+      <ol className={"shadow-lines" + (kara ? " is-karaoke" : "")} ref={linesRef}>
         {passage.lines.map((line, i) => (
-          <li key={i} className={"shadow-line" + (i === active ? " is-" + phase : "")}>
-            <button className="speak-btn" onClick={() => one(i)} title="Escuchar y repetir esta frase" aria-label="Escuchar y repetir esta frase">
+          <li
+            key={i}
+            className={
+              "shadow-line" +
+              (i === active ? " is-" + phase : "") +
+              (kara ? (i < kara.line ? " kara-past" : i === kara.line ? " kara-now" : " kara-next") : "")
+            }
+          >
+            <button className="speak-btn" onClick={() => one(i)} title="Escuchar y repetir esta frase" aria-label="Escuchar y repetir esta frase" disabled={!!kara}>
               <SpeakerIcon />
             </button>
-            <span className="shadow-text">{line}</span>
-            {i === active && phase ? (
+            {kara ? <KaraText line={line} state={i < kara.line ? 1 : i === kara.line ? kara.frac : 0} /> : <span className="shadow-text">{line}</span>}
+            {kara ? (
+              i === kara.line && <span className="shadow-cue kara-cue">¡a la vez!</span>
+            ) : i === active && phase ? (
               <span className="shadow-cue">{phase === "listen" ? "escucha" : "¡repite!"}</span>
             ) : (
               <SpeechCheck text={line} compact />
@@ -241,5 +316,33 @@ function Recorder() {
         {state === "error" && <span className="shadow-rec-err">No se pudo usar el micrófono (revisa el permiso).</span>}
       </div>
     </div>
+  );
+}
+
+// Una frase del karaoke: las palabras ya dichas se rellenan de tinta, la que
+// suena se ilumina y las siguientes esperan atenuadas. El avance (0–1) se
+// reparte por palabras según su longitud, con un pequeño extra en las pausas
+// de puntuación.
+function KaraText({ line, state }) {
+  const words = line.split(/(\s+)/).filter((w) => w.trim());
+  const weights = words.map((w) => w.replace(/[^\w']/g, "").length + 2 + (/[,;:]$/.test(w) ? 3 : /[.!?]$/.test(w) ? 4 : 0));
+  const total = weights.reduce((a, b) => a + b, 0);
+  const pos = state * total;
+  let acc = 0;
+  return (
+    <span className="shadow-text kara-text">
+      {words.map((w, k) => {
+        const start = acc;
+        acc += weights[k];
+        const st = pos >= acc ? "said" : pos > start ? "now" : "";
+        const fill = st === "now" ? (pos - start) / weights[k] : 0;
+        return (
+          <span key={k} className={"kara-w" + (st ? " " + st : "")} style={st === "now" ? { "--fill": fill } : undefined}>
+            {w}
+            {k < words.length - 1 ? " " : ""}
+          </span>
+        );
+      })}
+    </span>
   );
 }
