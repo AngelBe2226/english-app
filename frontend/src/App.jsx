@@ -20,6 +20,7 @@ import RoutePanel from "./panels/RoutePanel";
 import ShadowingPanel from "./panels/ShadowingPanel";
 import LiteraturePanel from "./panels/LiteraturePanel";
 import TriviaPanel from "./panels/TriviaPanel";
+import IdiomsPanel from "./panels/IdiomsPanel";
 import ComprehensionPanel from "./panels/ComprehensionPanel";
 import VocabularyPanel from "./panels/VocabularyPanel";
 import GuidePanel from "./panels/GuidePanel";
@@ -32,7 +33,7 @@ import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState } from "./components/StateViews";
 
 // Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "achievements", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture", "trivia"]);
+const PANELS = new Set(["home", "achievements", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture", "trivia", "idioms"]);
 const PANEL_TITLES = {
   home: "Inicio",
   highlights: "Destacados",
@@ -52,6 +53,7 @@ const PANEL_TITLES = {
   tenses: "Tiempos verbales",
   culture: "Pragmática y cultura",
   trivia: "Curiosidades UK y USA",
+  idioms: "Frases idiomáticas",
 };
 
 // Los capítulos muestran un epígrafe cada vez: se pide a la página del
@@ -276,6 +278,8 @@ export default function App() {
           <LiteraturePanel />
         ) : current === "trivia" ? (
           <TriviaPanel />
+        ) : current === "idioms" ? (
+          <IdiomsPanel />
         ) : current === "listening" ? (
           <ComprehensionPanel items={LISTENING} mode="listen" intro="Diálogos y anuncios en <b>inglés americano</b>, de A1 a C1. Escucha sin leer, responde y solo después mira la transcripción. Si te cuesta, ponlo en <b>lento</b>." />
         ) : current === "reading" ? (

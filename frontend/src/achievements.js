@@ -29,6 +29,7 @@ export function metrics(progress) {
     cam: 0,
     camBest: 0,
     tv: 0,
+    idq: 0,
     tvOk: 0,
     tvUK: 0,
     tvUS: 0,
@@ -51,7 +52,9 @@ export function metrics(progress) {
     else if (k.startsWith("vk:")) m.vk++;
     else if (k.startsWith("idiom:")) m.idiom++;
     else if (k.startsWith("hl:")) m.hl++;
-    else if (k.startsWith("tv:")) {
+    else if (k.startsWith("idq:")) {
+      if (v === "ok") m.idq++;
+    } else if (k.startsWith("tv:")) {
       m.tv++;
       if (v === "ok") m.tvOk++;
       if (k.startsWith("tv:uk-")) m.tvUK++;
@@ -112,6 +115,7 @@ export const ACHIEVEMENTS = [
   // Vocabulario
   { id: "vk25", cat: "Vocabulario", icon: "🔤", label: "Coleccionista", desc: "Marca 25 palabras como sabidas", value: (m) => m.vk, goal: 25 },
   { id: "vk100", cat: "Vocabulario", icon: "🧰", label: "Diccionario andante", desc: "Marca 100 palabras como sabidas", value: (m) => m.vk, goal: 100 },
+  { id: "idq30", cat: "Vocabulario", icon: "🗯️", label: "Con mucha chispa", desc: "Acierta 30 idioms en la práctica", value: (m) => m.idq, goal: 30 },
   { id: "idiom20", cat: "Vocabulario", icon: "🎲", label: "Hablas como un nativo", desc: "Repasa 20 idioms", value: (m) => m.idiom, goal: 20 },
 
   // Repaso diario (los antiguos sellos del repaso mantienen su id)

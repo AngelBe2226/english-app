@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { IDIOMS } from "../data/idioms";
 import { useProgress } from "../progress";
 
-// Flashcards for the 50 idioms. Click to flip; mark "known" or "review".
+// Flashcards de todos los idioms. Click to flip; mark "known" or "review".
 // "review" cards float to the top (a light spaced-repetition ordering).
 export default function IdiomFlashcards() {
   const { getVal, setVal } = useProgress();

@@ -8,6 +8,7 @@ import { VOCAB } from "./vocab.js";
 import { THEMES, COLLOCATIONS, PHRASAL } from "./vocabulary.js";
 import { WRITING } from "./writing.js";
 import { CULTURE } from "./culture.js";
+import { IDIOMS_PLUS } from "./idiomsPlus.js";
 
 const slug = (s) =>
   s
@@ -129,6 +130,10 @@ function build() {
   for (const g of PHRASAL)
     for (const [en, es, ex, level] of g.items)
       add({ id: "p-" + slug(en), group: "Phrasal verbs", theme: g.verb, es, en, hint: ex, level });
+
+  // Frases idiomáticas: ves qué significa y dices el idiom; pista = ejemplo.
+  for (const it of IDIOMS_PLUS)
+    add({ id: "i-" + slug(it.en), group: "Idioms", theme: it.theme, es: it.es + (it.eq ? ` (≈ ${it.eq})` : ""), en: it.en, hint: it.ex, level: it.level });
 
   // Frases útiles de Escritura y Cultura: cualquier pieza { phrases: { items } }.
   const harvest = (obj, group, theme) => {
