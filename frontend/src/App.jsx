@@ -21,6 +21,7 @@ import ShadowingPanel from "./panels/ShadowingPanel";
 import LiteraturePanel from "./panels/LiteraturePanel";
 import TriviaPanel from "./panels/TriviaPanel";
 import IdiomsPanel from "./panels/IdiomsPanel";
+import MiniPlayer from "./components/MiniPlayer";
 import ComprehensionPanel from "./panels/ComprehensionPanel";
 import VocabularyPanel from "./panels/VocabularyPanel";
 import GuidePanel from "./panels/GuidePanel";
@@ -331,6 +332,7 @@ export default function App() {
           <span>Destacados</span>
         </button>
       </nav>
+      <MiniPlayer />
     </div>
   );
 }

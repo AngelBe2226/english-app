@@ -104,11 +104,12 @@ function Drill({ passage, onBack, done, onDone }) {
     }
     setCount(0);
     setKara({ line: 0, frac: 0 });
-    await playTexts(passage.lines, {
+    const full = await playTexts(passage.lines, {
       rate,
       onProgress: (line, frac) => setKara((k) => (k && k.line === line && Math.abs(k.frac - frac) < 0.01 ? k : { line, frac })),
     });
     if (my !== run.current) return;
+    if (!full) return stop();
     setKara({ line: passage.lines.length, frac: 0 });
     setRunning(false);
     await wait(900);
@@ -134,8 +135,12 @@ function Drill({ passage, onBack, done, onDone }) {
     setActive(i);
     setPhase("listen");
     const t0 = performance.now();
-    await playTexts(passage.lines[i], { rate });
+    const full = await playTexts(passage.lines[i], { rate });
     if (my !== run.current) return false;
+    if (!full) {
+      stop();
+      return false;
+    }
     const len = performance.now() - t0;
     setPhase("repeat");
     await wait(Math.max(1200, len * 1.15 + 400));

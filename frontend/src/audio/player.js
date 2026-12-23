@@ -35,6 +35,26 @@ function silentWav() {
 let el = null;
 let token = 0;
 let blobUrl = null;
+let endCurrent = null; // termina el fragmento que suena (saltar / cerrar)
+let replay = false; // repetir el fragmento actual (retroceder en voz del sistema)
+let pauseStart = 0;
+let pausedMs = 0;
+
+// ── Estado observable (mini reproductor) ──
+let state = { active: false, paused: false, text: "", i: 0, n: 0, frac: 0, kind: null };
+const subs = new Set();
+function emit(patch) {
+  state = { ...state, ...patch };
+  subs.forEach((f) => f(state));
+}
+export function subscribePlayer(fn) {
+  subs.add(fn);
+  fn(state);
+  return () => subs.delete(fn);
+}
+export function getPlayerState() {
+  return state;
+}
 
 function audioEl() {
   if (!el && typeof Audio !== "undefined") {
@@ -69,25 +89,83 @@ export function stopAll() {
   const a = audioEl();
   if (a) a.pause();
   stopSpeaking();
+  const end = endCurrent;
+  endCurrent = null;
+  end?.();
+  if (state.active) emit({ active: false, paused: false, frac: 0 });
 }
 
-// Voz del sistema. Si se pide `onProgress`, informa del avance (0–1): con
-// las marcas de palabra del navegador cuando las da y, si no, estimando por
-// tiempo (unas 2,6 palabras por segundo a velocidad normal).
+// ── Controles del mini reproductor ──
+export function pauseAudio() {
+  if (!state.active || state.paused) return;
+  if (state.kind === "clip") audioEl()?.pause();
+  else window.speechSynthesis?.pause();
+  pauseStart = performance.now();
+  emit({ paused: true });
+}
+export function resumeAudio() {
+  if (!state.active || !state.paused) return;
+  if (state.kind === "clip") {
+    const p = audioEl()?.play();
+    if (p && p.catch) p.catch(() => {});
+  } else window.speechSynthesis?.resume();
+  pausedMs += performance.now() - pauseStart;
+  emit({ paused: false });
+}
+export function togglePause() {
+  state.paused ? resumeAudio() : pauseAudio();
+}
+// Atrás: 5 s en la voz real; en la voz del sistema, repite el fragmento.
+export function seekBack() {
+  if (!state.active) return;
+  if (state.kind === "clip") {
+    const a = audioEl();
+    a.currentTime = Math.max(0, a.currentTime - 5);
+  } else {
+    replay = true;
+    if (state.paused) resumeAudio();
+    stopSpeaking();
+  }
+}
+// Adelante: 5 s en la voz real (o el siguiente fragmento si queda poco);
+// en la voz del sistema, salta al siguiente fragmento.
+export function seekForward() {
+  if (!state.active) return;
+  const a = audioEl();
+  if (state.kind === "clip" && a.duration && a.duration - a.currentTime > 5.5) {
+    a.currentTime += 5;
+    return;
+  }
+  if (state.paused) resumeAudio();
+  if (state.kind === "clip") {
+    a.pause();
+    const end = endCurrent;
+    endCurrent = null;
+    end?.();
+  } else stopSpeaking();
+}
+
+// Voz del sistema. Informa del avance (0–1): con las marcas de palabra del
+// navegador cuando las da y, si no, estimando por tiempo (unas 2,6 palabras
+// por segundo a velocidad normal), descontando las pausas.
 function speakAsync(text, rate, onProgress) {
   return new Promise((resolve) => {
     let raf = 0;
     let fromBoundary = 0;
     const t0 = performance.now();
+    pausedMs = 0;
     const est = ((text.split(/\s+/).length / 2.6) * 1000) / (0.95 * rate);
     const done = () => {
       cancelAnimationFrame(raf);
-      onProgress?.(1);
+      if (endCurrent === done) endCurrent = null;
+      onProgress(1);
       resolve();
     };
+    endCurrent = done;
     const tick = () => {
-      const byTime = Math.min(0.97, (performance.now() - t0) / est);
-      onProgress(Math.max(fromBoundary, byTime));
+      const now = performance.now();
+      const elapsed = now - t0 - pausedMs - (state.paused ? now - pauseStart : 0);
+      onProgress(Math.max(fromBoundary, Math.min(0.97, elapsed / est)));
       raf = requestAnimationFrame(tick);
     };
     const ok =
@@ -95,14 +173,17 @@ function speakAsync(text, rate, onProgress) {
       speak(text, {
         onend: done,
         rate,
-        onboundary: onProgress ? (i, n) => (fromBoundary = n ? i / n : 0) : undefined,
+        onboundary: (i, n) => (fromBoundary = n ? i / n : 0),
       });
-    if (!ok) return resolve();
-    if (onProgress) raf = requestAnimationFrame(tick);
+    if (!ok) {
+      endCurrent = null;
+      return resolve();
+    }
+    raf = requestAnimationFrame(tick);
   });
 }
 
-async function playClip(text, my, rate = 1, onProgress) {
+async function playClip(text, my, rate, onProgress) {
   const res = await fetch(`${AUDIO_BASE}/${audioPath(text)}`, { mode: "cors" });
   if (!res.ok) throw new Error("no-audio");
   const blob = await res.blob();
@@ -113,6 +194,7 @@ async function playClip(text, my, rate = 1, onProgress) {
   a.src = blobUrl;
   a.playbackRate = rate;
   a.preservesPitch = true;
+  emit({ kind: "clip" });
   let raf = 0;
   // Avance 0–1 descontando el silencio del principio y del final del MP3.
   const tick = () => {
@@ -126,40 +208,66 @@ async function playClip(text, my, rate = 1, onProgress) {
   };
   try {
     await new Promise((resolve, reject) => {
-      a.onended = resolve;
-      a.onerror = () => reject(new Error("decode"));
+      const end = () => {
+        if (endCurrent === end) endCurrent = null;
+        resolve();
+      };
+      endCurrent = end;
+      a.onended = end;
+      a.onerror = () => {
+        endCurrent = null;
+        reject(new Error("decode"));
+      };
       const p = a.play();
       if (p && p.catch) p.catch(reject);
-      if (onProgress) raf = requestAnimationFrame(tick);
+      raf = requestAnimationFrame(tick);
     });
   } finally {
     cancelAnimationFrame(raf);
   }
-  onProgress?.(1);
+  onProgress(1);
 }
 
 // Reproduce un texto o una lista de textos seguidos (p. ej. un diálogo).
-// Devuelve una promesa que se resuelve al terminar (o al ser interrumpida).
+// Devuelve una promesa: true si sonó entero, false si se interrumpió.
 // `rate` (0.5–1.25) ralentiza o acelera sin cambiar el tono (shadowing).
 // `onProgress(i, frac)` (opcional) informa en vivo de qué texto suena y por
-// dónde va (0–1): sirve para el karaoke del shadowing.
+// dónde va (0–1): sirve para el karaoke del shadowing. Mientras suena, el
+// mini reproductor (components/MiniPlayer) muestra el estado y los controles.
 export async function playTexts(input, { rate = 1, onProgress } = {}) {
   stopAll();
   const my = token;
   const list = (Array.isArray(input) ? input : [input]).map(normText).filter(Boolean);
+  if (!list.length) return true;
+  emit({ active: true, paused: false, n: list.length, i: 0, text: list[0], frac: 0 });
   for (let i = 0; i < list.length; i++) {
     const text = list[i];
-    if (my !== token) return;
-    const prog = onProgress ? (f) => my === token && onProgress(i, f) : undefined;
+    if (my !== token) return false;
+    replay = false;
+    emit({ i, text, frac: 0, kind: "speech" });
+    const prog = (f) => {
+      if (my !== token) return false;
+      if (Math.abs(f - state.frac) > 0.004 || f === 1) emit({ frac: f });
+      onProgress?.(i, f);
+    };
+    let played = false;
     if (AUDIO_BASE) {
       try {
         await playClip(text, my, rate, prog);
-        continue;
+        played = true;
       } catch {
         // Sin audio para este texto (o sin conexión y sin caché): voz del sistema.
       }
     }
-    if (my !== token) return;
-    await speakAsync(text, rate, prog);
+    if (my !== token) return false;
+    if (!played) {
+      emit({ kind: "speech" });
+      await speakAsync(text, rate, prog);
+    }
+    if (my !== token) return false;
+    if (replay) i--;
   }
+  if (my !== token) return false;
+  emit({ active: false, paused: false, frac: 0 });
+  return true;
 }
