@@ -253,6 +253,7 @@ export default function App() {
 
       <WordTipLayer />
       <main className="content">
+        <div className="view" key={!loaded || loadingBlock ? "loading" : current}>
         {!loaded || loadingBlock ? (
           <LoadingSkeleton />
         ) : current === "home" ? (
@@ -298,6 +299,7 @@ export default function App() {
         ) : (
           <BlockPage block={block} onReset={handleReset} />
         )}
+        </div>
       </main>
       <AchievementToast onOpen={() => go("achievements")} />
 

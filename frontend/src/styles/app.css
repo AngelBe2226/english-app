@@ -2482,7 +2482,7 @@ b.hl,
 
 /* ---- Transición de página suave (calmada, no rebota) ---- */
 @media (prefers-reduced-motion: no-preference) {
-  .content > * {
+  .content > :not(.view) {
     animation: ui-rise 0.36s var(--ease-out) both;
   }
   .srs-back { animation: ui-rise 0.22s var(--ease-out) both; }

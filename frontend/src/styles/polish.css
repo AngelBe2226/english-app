@@ -1,0 +1,232 @@
+/* ============================================================
+   Pulido 2026-12: papel de cuaderno sin contorno + transiciones
+   fluidas y progresivas en vistas, epígrafes, menús y fichas.
+   Va el último para ganar en la cascada.
+   ============================================================ */
+:root {
+  --paper-edge: color-mix(in srgb, var(--edge) 9%, transparent);
+  --paper-shadow: 0 1px 1px rgba(28, 38, 64, 0.05), 0 5px 10px -5px rgba(28, 38, 64, 0.28);
+  --t-fast: 0.18s;
+  --t-med: 0.32s;
+  --t-slow: 0.5s;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper-edge: color-mix(in srgb, #fff 6%, transparent);
+    --paper-shadow: 0 1px 1px rgba(0, 0, 0, 0.3), 0 7px 14px -6px rgba(0, 0, 0, 0.75);
+  }
+}
+:root[data-theme="dark"] {
+  --paper-edge: color-mix(in srgb, #fff 6%, transparent);
+  --paper-shadow: 0 1px 1px rgba(0, 0, 0, 0.3), 0 7px 14px -6px rgba(0, 0, 0, 0.75);
+}
+
+/* ---------- Zonas de cuaderno: contorno casi invisible + sombra corta ---------- */
+.lesson,
+.produce textarea {
+  border: 1px solid var(--paper-edge);
+  box-shadow: var(--paper-shadow);
+}
+.produce textarea:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--iris) 45%, transparent);
+  box-shadow: var(--paper-shadow), 0 0 0 3px color-mix(in srgb, var(--iris) 18%, transparent);
+}
+
+/* ---------- Transiciones base: todo lo pulsable se mueve con la misma curva ---------- */
+button,
+a,
+.nav-sub,
+.nav-row,
+.sec-chip,
+.lit-card,
+.route-stop,
+.tv-chip,
+.tv-stamp {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: var(--t-fast);
+  transition-timing-function: var(--ease-out);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Vista nueva (panel, bloque): entra por capas, de arriba abajo */
+  .view > * {
+    animation: view-in var(--t-slow) var(--ease-out) backwards;
+  }
+  .view > :nth-child(1) { animation-delay: 0s; }
+  .view > :nth-child(2) { animation-delay: 0.05s; }
+  .view > :nth-child(3) { animation-delay: 0.1s; }
+  .view > :nth-child(4) { animation-delay: 0.15s; }
+  .view > :nth-child(5) { animation-delay: 0.2s; }
+  .view > :nth-child(n + 6) { animation-delay: 0.25s; }
+  /* Dentro de cada vista, su contenido principal también escalona */
+  .view > * > :is(header, section, .panel-hero) + * {
+    animation: view-in var(--t-slow) var(--ease-out) 0.12s backwards;
+  }
+  @keyframes view-in {
+    from { opacity: 0; transform: translateY(12px); filter: blur(2px); }
+    to { opacity: 1; transform: none; filter: none; }
+  }
+
+  /* Epígrafe nuevo: cada parte de la tarjeta aparece en cascada */
+  .section-card > * {
+    animation: part-in 0.45s var(--ease-out) backwards;
+  }
+  .section-card > :nth-child(1) { animation-delay: 0s; }
+  .section-card > :nth-child(2) { animation-delay: 0.04s; }
+  .section-card > :nth-child(3) { animation-delay: 0.08s; }
+  .section-card > :nth-child(4) { animation-delay: 0.12s; }
+  .section-card > :nth-child(5) { animation-delay: 0.16s; }
+  .section-card > :nth-child(6) { animation-delay: 0.2s; }
+  .section-card > :nth-child(n + 7) { animation-delay: 0.24s; }
+  @keyframes part-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* Menú: los epígrafes se despliegan como una persiana */
+  .nav-sections {
+    animation: drop-in var(--t-med) var(--ease-out) backwards;
+    transform-origin: top;
+  }
+  .nav-sections > .nav-sub {
+    animation: sub-in 0.34s var(--ease-out) backwards;
+  }
+  .nav-sections > .nav-sub:nth-child(2) { animation-delay: 0.02s; }
+  .nav-sections > .nav-sub:nth-child(3) { animation-delay: 0.04s; }
+  .nav-sections > .nav-sub:nth-child(4) { animation-delay: 0.06s; }
+  .nav-sections > .nav-sub:nth-child(5) { animation-delay: 0.08s; }
+  .nav-sections > .nav-sub:nth-child(6) { animation-delay: 0.1s; }
+  .nav-sections > .nav-sub:nth-child(7) { animation-delay: 0.12s; }
+  .nav-sections > .nav-sub:nth-child(n + 8) { animation-delay: 0.14s; }
+  @keyframes drop-in {
+    from { opacity: 0; transform: scaleY(0.92); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes sub-in {
+    from { opacity: 0; transform: translateX(-6px); }
+    to { opacity: 1; transform: none; }
+  }
+  .chev { transition: transform var(--t-med) var(--ease-spring); }
+
+  /* Cajón del móvil: entra con algo de inercia y el contenido le sigue */
+  .sidebar { transition-duration: 0.42s; }
+  .menu-open .sidebar .nav-group,
+  .menu-open .sidebar .brand,
+  .menu-open .sidebar .search-box {
+    animation: sub-in 0.4s var(--ease-out) 0.08s backwards;
+  }
+
+  /* Fichas y tarjetas: elevación suave al pasar por encima */
+  .lit-card:hover,
+  .tv-file:hover,
+  .ach-stamp:hover {
+    transform: translateY(-2px);
+  }
+
+  /* Bloques que se abren/cierran (detalles, glosarios, respuestas) */
+  .reading-gloss-list,
+  .lit-q-answer,
+  .tv-file-a,
+  .tv-file-fact,
+  .kwt-model,
+  .exam-why,
+  .srs-hint {
+    animation: part-in 0.35s var(--ease-out) backwards;
+  }
+}
+
+/* Con movimiento reducido: sin animaciones de entrada (las transiciones de color quedan) */
+@media (prefers-reduced-motion: reduce) {
+  .view > *, .section-card > *, .nav-sections, .nav-sections > .nav-sub { animation: none; }
+}
+
+/* ============================================================
+   Recorrido: profundidad al hacer scroll + niveles bien visibles
+   --focus (0–1) lo calcula RoutePanel según la distancia al centro.
+   ============================================================ */
+@media (prefers-reduced-motion: no-preference) {
+  .route-stop .route-card,
+  .route-stage-head {
+    transform: scale(calc(0.955 + 0.045 * var(--focus, 1)));
+    opacity: calc(0.62 + 0.38 * var(--focus, 1));
+    transform-origin: left center;
+    transition: transform 0.35s var(--ease-out), opacity 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out), background-color 0.35s var(--ease-out);
+    will-change: transform;
+  }
+  .route-stop .route-node {
+    transform: scale(calc(0.9 + 0.18 * var(--focus, 1)));
+    transition: transform 0.35s var(--ease-out), background-color 0.3s ease;
+  }
+}
+.route-stop.in-focus .route-card {
+  box-shadow: 6px 6px 0 var(--stage-tone, var(--hard-c));
+  border-color: var(--edge);
+}
+.route-stop.in-focus .route-node {
+  background: var(--stage-tone, var(--ink));
+  color: #fff;
+  border-color: var(--edge);
+}
+
+/* Código de bloque grande, estilo tarjeta de embarque */
+.route-card-top { align-items: center; gap: 0.6rem; }
+.route-card-code { display: inline-flex; align-items: baseline; gap: 0.3rem; }
+.route-card-code-k {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-faint);
+}
+.route-card-code b {
+  font-family: var(--mono);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+/* Nivel de la ficha: sello con el color de su etapa */
+.route-card-level {
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.28rem 0.5rem;
+  color: var(--ink);
+  background: var(--stage, var(--tint-paper));
+  border: 2px solid var(--edge);
+  border-radius: 7px;
+  box-shadow: 2px 2px 0 var(--stage-tone, var(--hard-c));
+  transform: rotate(-3deg);
+}
+.route-card-state { margin-left: auto; }
+
+/* Número de etapa (A1…C1) más presente */
+.route-stage-level {
+  font-family: var(--mono);
+  font-size: 1.35rem;
+  font-weight: 800;
+  background: var(--stage);
+  box-shadow: 3px 3px 0 var(--stage-tone, var(--hard-c));
+  transform: rotate(-3deg);
+}
+.route-node { font-family: var(--mono); font-weight: 800; font-size: 0.95rem; }
+
+/* Nivel de cada epígrafe: chip con color de nivel */
+.route-sec-level {
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--lv, transparent);
+  border: 1.5px solid var(--edge);
+}
+/* Sellos de nivel con el tono fuerte de la etapa (contrasta en claro y en oscuro) */
+.route-card-level,
+.route-stage-level {
+  background: var(--stage-tone, var(--ink));
+  color: var(--surface);
+  box-shadow: 2px 2px 0 var(--hard-c);
+}
+.route-stage-level { box-shadow: 3px 3px 0 var(--hard-c); }

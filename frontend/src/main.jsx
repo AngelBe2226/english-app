@@ -11,6 +11,7 @@ import "./styles/route.css";
 import "./styles/mobile.css";
 import "./styles/flight.css";
 import "./styles/trivia.css";
+import "./styles/polish.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>

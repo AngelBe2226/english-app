@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { api } from "../api";
 import { useProgress } from "../progress";
 import { STAGES, BRANCH, REFERENCE } from "../data/route";
@@ -157,7 +157,58 @@ function StatusMark({ status }) {
   );
 }
 
-function Stop({ stop, info, num, isHere, onSelectBlock, onGoToSection }) {
+// Color de cada nivel (igual que las etapas del recorrido).
+const LEVEL_TINT = { A1: "yellow", A2: "mint", B1: "sky", B2: "lilac", C1: "coral", C2: "coral" };
+
+// Al hacer scroll, la parada más cercana al centro de la pantalla se acerca
+// (escala y nitidez) y las demás se alejan un poco: sensación de profundidad.
+function useFocusScale(rootRef, ready) {
+  useEffect(() => {
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    const tick = () => {
+      const root = rootRef.current;
+      if (!root) return;
+      const items = root.querySelectorAll(".route-stop, .route-stage-head");
+      const mid = window.innerHeight / 2;
+      const range = window.innerHeight * 0.55;
+      let best = null;
+      let bestD = Infinity;
+      items.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > window.innerHeight + 200) {
+          el.style.setProperty("--focus", "0");
+          return;
+        }
+        const d = Math.abs(r.top + Math.min(r.height, 260) / 2 - mid);
+        const f = Math.max(0, 1 - d / range);
+        el.style.setProperty("--focus", (f * f * (3 - 2 * f)).toFixed(3));
+        if (el.classList.contains("route-stop") && d < bestD) {
+          bestD = d;
+          best = el;
+        }
+      });
+      root.querySelectorAll(".route-stop.in-focus").forEach((el) => el !== best && el.classList.remove("in-focus"));
+      best?.classList.add("in-focus");
+    };
+    const on = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(tick);
+    };
+    on();
+    const t = setTimeout(on, 400);
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      clearTimeout(t);
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, [rootRef, ready]);
+}
+
+function Stop({ stop, info, num, isHere, level, onSelectBlock, onGoToSection }) {
   const [open, setOpen] = useState(isHere);
   if (!info) return null;
   const pct = info.counted ? Math.round((info.done / info.counted) * 100) : 0;
@@ -176,7 +227,11 @@ function Stop({ stop, info, num, isHere, onSelectBlock, onGoToSection }) {
       <div className="route-card">
         {isHere && <span className="route-here">Estás aquí</span>}
         <div className="route-card-top">
-          <span className="route-card-num">Bloque {info.block}</span>
+          <span className="route-card-code" aria-label={`Bloque ${info.block}`}>
+            <span className="route-card-code-k">Bloque</span>
+            <b>{info.block}</b>
+          </span>
+          <span className="route-card-level" title={`Nivel ${level}`}>{level}</span>
           <span className="route-card-state">{STATUS_LABEL[info.status]}</span>
         </div>
         <button className="route-card-title" onClick={() => onSelectBlock(info.block)}>
@@ -208,7 +263,11 @@ function Stop({ stop, info, num, isHere, onSelectBlock, onGoToSection }) {
                   <StatusMark status={s.status} />
                   <span className="route-sec-idx">{s.idx}</span>
                   <span className="route-sec-title">{s.title}</span>
-                  {s.level && <span className="route-sec-level">{s.level}</span>}
+                  {s.level && (
+                    <span className="route-sec-level" style={{ "--lv": `var(--tint-${LEVEL_TINT[s.level.slice(0, 2)] || "paper"})` }}>
+                      {s.level}
+                    </span>
+                  )}
                 </button>
               </li>
             ))}
@@ -248,6 +307,7 @@ function Stage({ stage, rp, label, startNum, isVisa, onSelectBlock, onGoToSectio
             num={startNum + i}
             info={rp.byBlock[s.block]}
             isHere={rp.here === s.block}
+            level={stage.level || "PRO"}
             onSelectBlock={onSelectBlock}
             onGoToSection={onGoToSection}
           />
@@ -261,6 +321,8 @@ export default function RoutePanel({ onSelectBlock, onGoToSection }) {
   const rp = useRouteProgress();
   const { getVal } = useProgress();
   const placement = parse(getVal(K_PLACEMENT));
+  const rootRef = useRef(null);
+  useFocusScale(rootRef, !!rp);
 
   if (!rp) return <p className="muted">Cargando el recorrido…</p>;
 
@@ -273,7 +335,7 @@ export default function RoutePanel({ onSelectBlock, onGoToSection }) {
   });
 
   return (
-    <div className="route">
+    <div className="route" ref={rootRef}>
       <header className="panel-hero">
         <span className="panel-kicker">Tu recorrido · A1 → C1</span>
         <h2>El camino al inglés</h2>
