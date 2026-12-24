@@ -192,25 +192,15 @@ a,
 .route-card-state { margin-left: auto; }
 
 /* Número de etapa (A1…C1) más presente */
-
-.route-node {
-  position: absolute;
-  left: -3.2rem;
-  top: 0.9rem;
-  display: grid;
-  place-items: center;
-  width: 2.3rem;
-  height: 2.3rem;
-  border-radius: 50%;
-  background: var(--surface);
-  border: 2px solid var(--edge);
-  box-shadow: var(--hard-sm);
-  color: var(--ink);
-  z-index: 1;
+.route-stage-level {
   font-family: var(--mono);
+  font-size: var(--fs-2xl);
   font-weight: 800;
-  font-size: var(--fs-md);
+  background: var(--stage);
+  box-shadow: 3px 3px 0 var(--stage-tone, var(--hard-c));
+  transform: rotate(-3deg);
 }
+.route-node { font-family: var(--mono); font-weight: 800; font-size: var(--fs-md); }
 
 /* Nivel de cada epígrafe: chip con color de nivel */
 .route-sec-level {
@@ -231,21 +221,7 @@ a,
   color: var(--on-accent);
   box-shadow: 2px 2px 0 var(--hard-c);
 }
-.route-stage-level {
-  display: grid;
-  place-items: center;
-  width: 3.4rem;
-  height: 3.4rem;
-  border-radius: var(--r-md);
-  border: 2px solid var(--edge);
-  color: var(--stage-tone);
-  font-family: var(--mono);
-  font-size: var(--fs-2xl);
-  font-weight: 800;
-  background: var(--stage);
-  transform: rotate(-3deg);
-  box-shadow: 3px 3px 0 var(--hard-c);
-}
+.route-stage-level { box-shadow: 3px 3px 0 var(--hard-c); }
 
 /* ============================================================
    Shadowing · karaoke

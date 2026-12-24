@@ -36,6 +36,18 @@ export function ErrorState({ blockId, onRetry }) {
 // descargar su código, p. ej. sin conexión), se muestra esto en lugar de dejar
 // toda la app en blanco. Se reinicia al cambiar de pantalla (key en App).
 
+// Para piezas accesorias (aviso de logros…): si fallan, no se muestran y la
+// app sigue funcionando.
+export class QuietBoundary extends Component {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
+
 export class ViewBoundary extends Component {
   state = { error: null };
   static getDerivedStateFromError(error) {

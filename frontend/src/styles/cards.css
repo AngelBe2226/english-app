@@ -40,31 +40,15 @@
 }
 
 /* ---------- Cabecera de bloque (tarjeta de embarque) ---------- */
-.ticket {
-  position: relative;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r-xl);
-  margin: 0 0 1.4rem;
-  box-shadow: var(--hard-lg);
-  overflow: visible;
+.ticket { box-shadow: var(--hard-lg); overflow: visible; }
+.ticket-main {
+  background: var(--blk-tint);
+  border-radius: calc(var(--r-xl) - 2px) calc(var(--r-xl) - 2px) 0 0;
 }
-
-.ticket-stub::before, .ticket-stub::after {
-  content: "";
-  position: absolute;
-  top: -13px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bg);
-  border: 2px solid var(--edge);
-}
-.ticket-stub > div + div {
-  border-left: 1px solid var(--line);
-  padding-left: 1rem;
-  border-left-color: color-mix(in srgb, var(--edge) 25%, transparent);
-}
+.ticket-stub { border-top: 2px dashed var(--edge); }
+.ticket-stub::before,
+.ticket-stub::after { border: 2px solid var(--edge); }
+.ticket-stub > div + div { border-left-color: color-mix(in srgb, var(--edge) 25%, transparent); }
 .ticket .block-kicker {
   background: var(--surface);
   border-style: solid;
@@ -192,21 +176,9 @@
 }
 .note-why:not(.note-tip),
 .note-emphasis { border-left-color: var(--iris); }
-.note-exception {
-  border-left-color: var(--no);
-  background: color-mix(in srgb, var(--tint-coral) 55%, var(--surface));
-}
+.note-exception { border-left-color: var(--no); background: color-mix(in srgb, var(--tint-coral) 55%, var(--surface)); }
 /* El post-it conserva su celo, ahora con sombra dura */
-.note-tip {
-  border-left-color: var(--ok);
-  background: var(--postit);
-  color: var(--postit-ink);
-  border-radius: var(--r-2xs);
-  transform: rotate(-0.4deg);
-  margin-top: 1rem;
-  box-shadow: var(--hard-sm);
-  border: 1.5px solid var(--edge);
-}
+.note-tip { box-shadow: var(--hard-sm); border: 1.5px solid var(--edge); }
 
 /* Tablas */
 .table-wrap {
@@ -400,20 +372,7 @@
   border-color: var(--edge);
   box-shadow: 3px 3px 0 var(--hard-c);
 }
-.srs-card {
-  border: 1px solid var(--line);
-  padding: 1.6rem 1.3rem;
-  text-align: center;
-  min-height: 11rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.8rem;
-  border-radius: var(--r-xl);
-  box-shadow: var(--shadow-md);
-  background: color-mix(in srgb, var(--tint-yellow) 40%, var(--surface));
-}
+.srs-card { background: color-mix(in srgb, var(--tint-yellow) 40%, var(--surface)); }
 .srs-front {
   font-size: var(--fs-2xl);
   font-weight: 600;
@@ -434,54 +393,20 @@
 .hl-card:nth-child(4n + 4) { background: color-mix(in srgb, var(--tint-lilac) 45%, var(--surface)); }
 
 /* ---------- Inicio ---------- */
-.home-continue {
-  display: block;
-  width: 100%;
-  padding: 0;
-  text-align: left;
-  font: inherit;
-  color: var(--ink);
-  cursor: pointer;
-  transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease);
-  --blk-tint: var(--tint-yellow);
-}
-
-.home-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  border: 1px solid var(--line);
-  border-radius: var(--r-lg);
-  box-shadow: var(--shadow-sm);
-  padding: 1rem 1.1rem 1.1rem;
-  background: var(--surface);
-}
+.home-continue { --blk-tint: var(--tint-yellow); }
+.home-continue:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--hard-c); }
+.home-continue:active { transform: translate(2px, 2px); box-shadow: var(--hard); }
+.home-card { background: var(--surface); }
 .home-grid > .home-card:nth-child(1) { background: var(--tint-mint); }
 .home-grid > .home-card:nth-child(2) { background: var(--tint-sky); }
-.home-card-tag {
-  font-family: var(--mono);
-  font-size: var(--fs-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--ink-soft);
-}
+.home-card-tag { color: var(--ink-soft); }
 .home-phrase.note-tip { box-shadow: var(--hard); }
 .home-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0 0 1.4rem;
-  padding: 0.9rem 1.2rem;
-  border: 2px dashed var(--line-strong);
-  border-radius: var(--r-lg);
   border-style: solid;
   background: var(--surface);
   box-shadow: var(--hard-sm);
 }
-.home-stats > div + div {
-  border-left: 1px solid var(--line);
-  padding-left: 1rem;
-  border-left-color: color-mix(in srgb, var(--edge) 25%, transparent);
-}
+.home-stats > div + div { border-left-color: color-mix(in srgb, var(--edge) 25%, transparent); }
 .home-tool {
   display: flex;
   flex-direction: column;
@@ -660,18 +585,11 @@
   mask-composite: intersect;
 }
 .ticket-main {
-  padding: 1.6rem 1.8rem 1.3rem;
-  background: var(--blk-tint);
   --ny: 100%;
   border-bottom: 0;
   border-radius: var(--r-xl) var(--r-xl) 0 0;
 }
 .ticket-stub {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0;
-  padding: 0.95rem 1.8rem 1.1rem;
   --ny: 0%;
   border-top: 2px dashed var(--edge);
   background: var(--surface);
@@ -696,26 +614,10 @@
    que es donde corta la máscara. */
 .ticket-main::before { left: -16px; bottom: -14px; }
 .ticket-main::after { right: -16px; bottom: -14px; }
-.ticket-stub::before {
-  clip-path: inset(0 0 0 50%);
-  left: -16px;
-  top: -16px;
-}
-.ticket-stub::after {
-  clip-path: inset(0 50% 0 0);
-  right: -16px;
-  top: -16px;
-}
-.home-continue:hover {
-  box-shadow: none;
-  transform: none;
-  filter: drop-shadow(6px 6px 0 var(--hard-c)) brightness(0.98);
-}
-.home-continue:active {
-  box-shadow: none;
-  transform: translate(2px, 2px);
-  filter: drop-shadow(3px 3px 0 var(--hard-c));
-}
+.ticket-stub::before { left: -16px; top: -16px; }
+.ticket-stub::after { right: -16px; top: -16px; }
+.home-continue:hover { box-shadow: none; transform: none; filter: drop-shadow(6px 6px 0 var(--hard-c)) brightness(0.98); }
+.home-continue:active { box-shadow: none; transform: translate(2px, 2px); filter: drop-shadow(3px 3px 0 var(--hard-c)); }
 @media (max-width: 560px) {
   .ticket { box-shadow: none; filter: drop-shadow(4px 4px 0 var(--hard-c)); }
 }

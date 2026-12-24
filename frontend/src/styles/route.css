@@ -122,7 +122,21 @@
   padding: 1rem 1.2rem;
   margin-bottom: 1.2rem;
 }
-
+.route-stage-level {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--fs-2xl);
+  color: var(--stage-tone);
+  transform: rotate(-4deg);
+}
 .route-stage-kicker {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -179,7 +193,24 @@
   border-left: 3px dashed color-mix(in srgb, var(--edge) 55%, transparent);
 }
 .route-stop { position: relative; }
-
+.route-node {
+  position: absolute;
+  left: -3.2rem;
+  top: 0.9rem;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--edge);
+  box-shadow: var(--hard-sm);
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: var(--fs-xs);
+  color: var(--ink);
+  z-index: 1;
+}
 .route-stop.is-done .route-node { background: var(--tone-mint); color: var(--on-accent); }
 .route-stop.is-started .route-node { background: var(--stage); }
 .route-stop.is-here .route-node {

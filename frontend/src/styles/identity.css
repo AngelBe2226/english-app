@@ -73,13 +73,40 @@
 }
 
 /* ---------- Cabecera de bloque = tarjeta de embarque ---------- */
-
+.ticket {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  margin: 0 0 1.4rem;
+}
+.ticket-main { padding: 1.6rem 1.8rem 1.3rem; }
 .ticket-main .block-intro { margin-bottom: 0; }
-
+.ticket-stub {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0.95rem 1.8rem 1.1rem;
+  border-top: 2px dashed var(--line-strong);
+}
 /* muescas del troquel a ambos lados de la línea de corte */
-
+.ticket-stub::before,
+.ticket-stub::after {
+  content: "";
+  position: absolute;
+  top: -13px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.ticket-stub::before { left: -13px; clip-path: inset(0 0 0 50%); }
+.ticket-stub::after { right: -13px; clip-path: inset(0 50% 0 0); }
 .ticket-stub > div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-
+.ticket-stub > div + div { border-left: 1px solid var(--line); padding-left: 1rem; }
 .ticket-stub dt {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -132,9 +159,25 @@ b.hl, .hl {
 }
 
 /* ---------- Notas a mano ---------- */
-
+.note-tag {
+  font-family: var(--hand);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
 /* "Truco" = post-it con celo */
-
+.note-tip {
+  background: var(--postit);
+  color: var(--postit-ink);
+  border: none;
+  border-radius: var(--r-2xs);
+  box-shadow: var(--shadow-sm);
+  transform: rotate(-0.4deg);
+  margin-top: 1rem;
+}
 .note-tip .note-tag,
 .note-tip .note-body b { color: var(--postit-ink); }
 .note-tip::before {
@@ -271,16 +314,7 @@ b.hl, .hl {
 }
 
 /* ---------- Ajustes de confort ---------- */
-.note-tag {
-  display: inline-block;
-  font-family: var(--hand);
-  font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
-  line-height: 1;
-  margin-bottom: 0.25rem;
-  font-size: var(--fs-2xl);
-}
+.note-tag { font-size: var(--fs-2xl); }
 /* El 🔊 de cada ejemplo va en línea con la frase, no en su propia fila */
 .examples .ex-en { display: inline; }
 
@@ -307,6 +341,17 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 .home-hero h2 { font-size: clamp(2rem, 1.4rem + 2.4vw, 2.7rem); margin: 0 0 0.35rem; }
 .home-lead { color: var(--ink-soft); font-size: var(--fs-lg); margin: 0 0 1.4rem; }
 
+.home-continue {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease);
+}
+.home-continue:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .home-continue-title {
   font-family: var(--display);
   font-weight: 600;
@@ -318,6 +363,23 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 .home-continue-sub { margin: 0; color: var(--ink-soft); }
 .home-board dd { color: var(--stamp); }
 
+.home-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1rem 1.1rem 1.1rem;
+}
+.home-card-tag {
+  font-family: var(--mono);
+  font-size: var(--fs-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
 .home-srs-row { display: flex; align-items: baseline; gap: 0.5rem; }
 .home-big { font-family: var(--display); font-weight: 600; font-size: var(--fs-3xl); line-height: 1; }
 .home-muted { margin: 0; color: var(--ink-soft); font-size: var(--fs-md); }
@@ -336,6 +398,7 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 }
 .home-link:hover { text-decoration: underline; }
 
+.home-phrase { margin: 0; }
 .home-phrase-es { margin: 0.2rem 0 0.35rem; font-size: var(--fs-md); }
 .home-phrase-en {
   display: flex;
@@ -346,8 +409,16 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
   font-size: var(--fs-lg);
 }
 
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 1.4rem;
+  padding: 0.9rem 1.2rem;
+  border: 2px dashed var(--line-strong);
+  border-radius: var(--r-lg);
+}
 .home-stats > div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-
+.home-stats > div + div { border-left: 1px solid var(--line); padding-left: 1rem; }
 .home-stats dt {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -370,10 +441,7 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
   .home-stats > div:nth-child(3) { border-left: none; padding-left: 0; }
 }
 /* La frase del día ocupa toda la fila: nunca queda huérfana con un hueco al lado */
-.home-phrase {
-  margin: 0;
-  grid-column: 1 / -1;
-}
+.home-phrase { grid-column: 1 / -1; }
 .home-grid {
   display: grid;
   gap: 1rem;

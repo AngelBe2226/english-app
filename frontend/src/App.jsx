@@ -8,7 +8,7 @@ import SyncStatus from "./components/SyncStatus";
 import BlockPage from "./components/BlockPage";
 import MiniPlayer from "./components/MiniPlayer";
 import WordTipLayer from "./components/WordTip";
-import { LoadingSkeleton, ErrorState, ViewBoundary } from "./components/StateViews";
+import { LoadingSkeleton, ErrorState, ViewBoundary, QuietBoundary } from "./components/StateViews";
 import { VIEWS, isPanel, parseHash, hashFor } from "./views";
 import BLOCK_INDEX from "../public/content/_index.json"; // lo genera scripts/bundle-content.mjs
 
@@ -269,9 +269,11 @@ export default function App() {
           </Suspense>
         </ViewBoundary>
       </main>
-      <Suspense fallback={null}>
-        <AchievementToast onOpen={() => go("achievements")} />
-      </Suspense>
+      <QuietBoundary>
+        <Suspense fallback={null}>
+          <AchievementToast onOpen={() => go("achievements")} />
+        </Suspense>
+      </QuietBoundary>
 
       {/* Pestañas inferiores (solo móvil): destinos frecuentes al alcance del pulgar */}
       <nav className="tabbar" aria-label="Navegación principal">
