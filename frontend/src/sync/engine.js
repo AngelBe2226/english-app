@@ -10,8 +10,12 @@
 //    pendiente más nuevo (que ganarán al subirse).
 //  - Los borrados viajan como lápidas (deleted = true): un "reiniciar bloque"
 //    en el iPhone también borra en el Mac, y no resucita.
-import { createClient } from "@supabase/supabase-js";
+//  - La librería de Supabase (~200 KB) se carga bajo demanda: solo si hay una
+//    sesión guardada o cuando alguien entra/se registra. Quien nunca sincroniza
+//    no la descarga.
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./config";
+
+const AUTH_STORAGE_KEY = "english-app-auth";
 
 const OUTBOX_KEY = "english-app-sync-outbox";
 const META_KEY = "english-app-sync-meta";
@@ -54,16 +58,42 @@ function writeJSON(key, value) {
   storage.set(key, JSON.stringify(value));
 }
 
-// ---- cliente de Supabase (perezoso) ----
-let client = null;
+// ---- cliente de Supabase (perezoso: import dinámico) ----
+let clientPromise = null;
+const authListeners = new Set();
+export function hasStoredSession() {
+  return Boolean(storage.get(AUTH_STORAGE_KEY));
+}
+// Devuelve una promesa con el cliente (o null si no hay configuración).
 export function getClient() {
-  if (!syncConfigured) return null;
-  if (!client) {
-    client = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
-      auth: { persistSession: true, autoRefreshToken: true, storageKey: "english-app-auth" },
+  if (!syncConfigured) return Promise.resolve(null);
+  if (!clientPromise) {
+    clientPromise = import("@supabase/supabase-js").then(({ createClient }) => {
+      const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+        auth: { persistSession: true, autoRefreshToken: true, storageKey: AUTH_STORAGE_KEY },
+      });
+      sb.auth.onAuthStateChange((_event, session) => authListeners.forEach((cb) => cb(session)));
+      return sb;
     });
+    clientPromise.catch(() => (clientPromise = null)); // sin red: se reintentará
   }
-  return client;
+  return clientPromise;
+}
+
+// ¿Responde el servidor de sincronización? Distingue «no hay red» de «el
+// proyecto de Supabase no existe o está pausado» para dar un mensaje claro.
+export async function serverReachable(timeoutMs = 6000) {
+  if (!syncConfigured) return false;
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), timeoutMs);
+  try {
+    await fetch(`${SUPABASE_URL}/auth/v1/health`, { headers: { apikey: SUPABASE_ANON_KEY }, signal: ctl.signal });
+    return true; // cualquier respuesta HTTP = el servidor existe
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(t);
+  }
 }
 
 // ---- cola de cambios locales ----
@@ -186,28 +216,30 @@ export async function pull(sb, apply) {
 
 // ---- sesión ----
 export async function currentSession() {
-  const sb = getClient();
+  if (!hasStoredSession()) return null; // nunca ha entrado: no cargar la librería
+  const sb = await getClient();
   if (!sb) return null;
   const { data } = await sb.auth.getSession();
   return data?.session || null;
 }
 
+// Se registra sin cargar la librería; empieza a avisar cuando exista el cliente.
 export function onAuthChange(cb) {
-  const sb = getClient();
-  if (!sb) return () => {};
-  const { data } = sb.auth.onAuthStateChange((_event, session) => cb(session));
-  return () => data.subscription.unsubscribe();
+  authListeners.add(cb);
+  return () => authListeners.delete(cb);
 }
 
 export async function signIn(email, password) {
-  const { error } = await getClient().auth.signInWithPassword({ email, password });
+  const sb = await getClient();
+  const { error } = await sb.auth.signInWithPassword({ email, password });
   if (error) throw error;
 }
 
 // Devuelve true si hay que confirmar el email antes de poder entrar.
 export async function signUp(email, password, name) {
   const redirect = window.location.origin + ((import.meta.env && import.meta.env.BASE_URL) || "/");
-  const { data, error } = await getClient().auth.signUp({
+  const sb = await getClient();
+  const { data, error } = await sb.auth.signUp({
     email,
     password,
     options: { emailRedirectTo: redirect, data: name ? { name } : undefined },
@@ -218,7 +250,8 @@ export async function signUp(email, password, name) {
 
 // Solo cierra la sesión; vaciar lo local lo decide quien llama (progress.jsx).
 export async function signOut() {
-  await getClient().auth.signOut();
+  const sb = await getClient();
+  if (sb) await sb.auth.signOut();
 }
 
 // Nombre visible de la cuenta (metadata del registro) o, si no hay, el email.

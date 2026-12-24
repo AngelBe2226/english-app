@@ -145,7 +145,7 @@ export function ProgressProvider({ children }) {
       } else if (action === "seed") {
         sync.seedFromLocal(progressRef.current, session.user.id);
       }
-      const sb = sync.getClient();
+      const sb = await sync.getClient();
       await sync.push(sb);
       await sync.pull(sb, applyRemote);
       setSyncState({
@@ -158,10 +158,13 @@ export function ProgressProvider({ children }) {
       });
     } catch (e) {
       const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+      let message = String(e?.message || e);
+      // Fallo de red con conexión: ¿existe el servidor? (proyecto borrado/pausado)
+      if (!offline && /fetch|network|load failed/i.test(message) && !(await sync.serverReachable())) message = "SERVER_UNREACHABLE";
       setSyncState((s) => ({
         ...s,
         status: offline ? "offline" : "error",
-        error: offline ? null : String(e?.message || e),
+        error: offline ? null : message,
         pending: sync.pendingCount(),
       }));
     } finally {
@@ -338,7 +341,7 @@ export function ProgressProvider({ children }) {
           if (typeof navigator !== "undefined" && navigator.onLine === false) {
             throw new Error("PENDING_OFFLINE");
           }
-          await sync.push(sync.getClient());
+          await sync.push(await sync.getClient());
         }
         await sync.signOut();
         sync.clearOutbox();

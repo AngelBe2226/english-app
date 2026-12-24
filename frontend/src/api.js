@@ -13,8 +13,12 @@ async function json(res) {
 }
 
 // --- Detección de modo (online = backend disponible) ---
+// Build para subruta (GitHub Pages, PWA del iPhone): allí nunca hay backend,
+// así que ni se pregunta (ahorra un 404 por petición en cada arranque).
+const STATIC_ONLY = BASE !== "/";
 let modePromise = null;
 function isOffline() {
+  if (STATIC_ONLY) return Promise.resolve(true);
   if (!modePromise) {
     const timeout = new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 2500));
     modePromise = Promise.race([fetch("/api/health", { cache: "no-store" }), timeout])
@@ -39,25 +43,23 @@ function lsSet(obj) {
   } catch {}
 }
 
-export const api = {
-  // ---- Contenido: intenta el backend; si falla, cae al estático empaquetado ----
-  listBlocks: () =>
-    fetch("/api/blocks")
-      .then(json)
-      .catch(() => fetch(staticUrl("content/_index.json")).then(json)),
+// Contenido: en modo estático va directo al JSON empaquetado; con backend
+// usa el API y, si falla, cae al estático.
+async function content(apiPath, staticPath) {
+  const fromStatic = () => fetch(staticUrl(staticPath)).then(json);
+  if (await isOffline()) return fromStatic();
+  return fetch(apiPath).then(json).catch(fromStatic);
+}
 
-  searchIndex: () =>
-    fetch("/api/search-index")
-      .then(json)
-      .catch(() => fetch(staticUrl("content/search-index.json")).then(json)),
+export const api = {
+  listBlocks: () => content("/api/blocks", "content/_index.json"),
+
+  searchIndex: () => content("/api/search-index", "content/search-index.json"),
 
   // Índice ligero del recorrido (epígrafes + preguntas), solo estático.
   routeIndex: () => fetch(staticUrl("content/route-index.json")).then(json),
 
-  getBlock: (block) =>
-    fetch(`/api/blocks/${block}`)
-      .then(json)
-      .catch(() => fetch(staticUrl(`content/block_${block}.json`)).then(json)),
+  getBlock: (block) => content(`/api/blocks/${block}`, `content/block_${block}.json`),
 
   // ---- Progreso: backend (SQLite) online, localStorage offline ----
   getProgress: async () => {

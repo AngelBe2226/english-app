@@ -37,6 +37,11 @@ jobs:
         run: npm run build
         env:
           PWA_BASE: /english-app/
+          # Proyecto de Supabase: variables del repositorio (Settings → Secrets and
+          # variables → Actions → Variables). Si están vacías se usa el valor por
+          # defecto de src/sync/config.js. Son públicas por diseño (anon/publishable).
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/dist

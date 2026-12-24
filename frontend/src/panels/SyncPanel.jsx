@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useProgress } from "../progress";
 import { describeSync, timeAgo } from "../components/SyncStatus";
+import { serverReachable } from "../sync/engine";
 
 // Panel de cuentas y sincronización. Cada persona tiene su cuenta y su
 // progreso; el contenido (lecciones) es el mismo para todos. Un dispositivo
@@ -26,7 +27,9 @@ export default function SyncPanel() {
     try {
       await fn();
     } catch (e) {
-      setMsg({ tone: "bad", text: friendlyError(e) });
+      const m = String(e?.message || e);
+      const gone = navigator.onLine !== false && /fetch|network|load failed/i.test(m) && !(await serverReachable());
+      setMsg({ tone: "bad", text: friendlyError(gone ? "SERVER_UNREACHABLE" : e) });
     } finally {
       setBusy(false);
     }
@@ -238,6 +241,8 @@ function friendlyError(e) {
   // con un error de base de datos y la subida, con la política de filas.
   if (/EMAIL_NOT_ALLOWED|database error saving new user|row-level security/i.test(m))
     return "Este email no tiene acceso a la app.";
+  if (m === "SERVER_UNREACHABLE")
+    return "El servidor de sincronización no responde: el proyecto de Supabase no existe o está pausado. Tu progreso sigue guardado en este dispositivo.";
   if (/fetch|network/i.test(m)) return "Sin conexión. Inténtalo cuando tengas red.";
   return m || "No se pudo completar. Inténtalo de nuevo.";
 }
