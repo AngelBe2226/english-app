@@ -29,3 +29,6 @@ scripts/audio/.venv/
 scripts/audio/.models/
 scripts/audio/.samples/
 scripts/audio/.cache/
+
+# Copias de seguridad del progreso (locales)
+backend/data/backups/

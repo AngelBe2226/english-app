@@ -24,7 +24,15 @@ def _load(path: Path) -> dict:
 
 
 def get_index() -> list[dict]:
-    return _load(CONTENT_DIR / "_index.json")
+    """Índice derivado de los propios bloques (título y nº de epígrafes), en el
+    orden de _index.json. Así nunca se desfasa al añadir o quitar epígrafes."""
+    order = [item["block"] for item in _load(CONTENT_DIR / "_index.json")]
+    out: list[dict] = []
+    for block in order:
+        data = get_block(block)
+        if data:
+            out.append({"block": block, "title": data.get("title", ""), "sectionCount": len(data.get("sections", []))})
+    return out
 
 
 def get_block(block: str) -> dict | None:

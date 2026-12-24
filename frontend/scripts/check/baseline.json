@@ -1,0 +1,9 @@
+{
+  "css": {
+    "important": 5,
+    "rawHex": 22,
+    "rawFontSize": 2,
+    "rawDuration": 3,
+    "duplicateSelectors": 128
+  }
+}

@@ -1,3 +1,4 @@
+import asyncio
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -13,10 +14,25 @@ from .routers import content, progress
 FRONTEND_DIST = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist"
 
 
+async def _periodic_backup():
+    while True:
+        await asyncio.sleep(db.BACKUP_EVERY_H * 3600)
+        try:
+            await asyncio.to_thread(db.backup_now)
+        except Exception as exc:  # una copia fallida no debe tumbar el servidor
+            print("backup falló:", exc)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     db.init_db()
+    try:
+        db.backup_now()
+    except Exception as exc:
+        print("backup inicial falló:", exc)
+    task = asyncio.create_task(_periodic_backup())
     yield
+    task.cancel()
 
 
 app = FastAPI(title="Índice de Inglés", lifespan=lifespan)

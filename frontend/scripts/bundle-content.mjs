@@ -17,8 +17,16 @@ mkdirSync(OUT, { recursive: true });
 const files = readdirSync(SRC).filter((f) => f.endsWith(".json"));
 for (const f of files) copyFileSync(join(SRC, f), join(OUT, f));
 
+// _index.json se regenera desde los bloques (título y nº de epígrafes reales):
+// el de backend/app/content solo aporta el ORDEN. Así nunca se desfasa.
+const index = JSON.parse(readFileSync(join(SRC, "_index.json"), "utf8")).map((item) => {
+  const b = JSON.parse(readFileSync(join(SRC, `block_${item.block}.json`), "utf8"));
+  return { block: item.block, title: b.title || "", sectionCount: (b.sections || []).length };
+});
+writeFileSync(join(OUT, "_index.json"), JSON.stringify(index, null, 2) + "\n");
+writeFileSync(join(SRC, "_index.json"), JSON.stringify(index, null, 2) + "\n");
+
 // Genera el search-index (block + title + sections[{idx,title,level}]).
-const index = JSON.parse(readFileSync(join(SRC, "_index.json"), "utf8"));
 const searchIndex = index.map((item) => {
   const block = JSON.parse(readFileSync(join(SRC, `block_${item.block}.json`), "utf8"));
   return {

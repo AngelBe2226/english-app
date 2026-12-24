@@ -80,3 +80,31 @@ def delete_prefix(prefix: str) -> int:
     with get_conn() as conn:
         cur = conn.execute("DELETE FROM progress WHERE key LIKE ?", (prefix + "%",))
         return cur.rowcount
+
+
+# ---- copias de seguridad ----
+# progress.db no va a git (es el progreso real). Se copia con la API de backup
+# de SQLite (consistente aunque haya escrituras en curso) al arrancar y cada
+# BACKUP_EVERY_H horas, en backend/data/backups/, conservando las últimas
+# BACKUP_KEEP. Restaurar: parar el servicio y copiar una sobre progress.db.
+BACKUP_DIR = DB_PATH.parent / "backups"
+BACKUP_KEEP = int(os.environ.get("BACKUP_KEEP", "14"))
+BACKUP_EVERY_H = float(os.environ.get("BACKUP_EVERY_H", "12"))
+
+
+def backup_now() -> Path | None:
+    if not DB_PATH.exists():
+        return None
+    BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+    dest = BACKUP_DIR / f"progress-{time.strftime('%Y%m%d-%H%M%S')}.db"
+    src = sqlite3.connect(DB_PATH)
+    try:
+        out = sqlite3.connect(dest)
+        with out:
+            src.backup(out)
+        out.close()
+    finally:
+        src.close()
+    for old in sorted(BACKUP_DIR.glob("progress-*.db"))[:-BACKUP_KEEP]:
+        old.unlink(missing_ok=True)
+    return dest
