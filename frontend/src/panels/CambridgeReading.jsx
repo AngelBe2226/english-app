@@ -96,6 +96,7 @@ function GappedText({ task, resp, setAnswer, checked }) {
       <span className={"rd-gap" + (task.paragraphMode ? " rd-gap-block" : "")}>
         <span className="gap-n">{n}</span>
         <select
+          aria-label={`Hueco ${n}`}
           className={"gap gap-select" + (ok ? " gap-ok" : "") + (bad ? " gap-bad" : "")}
           value={resp[i] ?? ""}
           onChange={(e) => setAnswer(i, e.target.value === "" ? undefined : Number(e.target.value))}

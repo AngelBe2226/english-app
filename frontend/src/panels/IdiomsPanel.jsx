@@ -4,6 +4,8 @@ import { displayOrder } from "../order";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
 import { Ring } from "../components/StripKit";
+import { announce } from "../a11y";
+import Icon from "../components/Icon";
 
 // Frases idiomáticas para estudiar aparte.
 //  · Aprender: fichas por tema con significado, equivalente español, ejemplo
@@ -63,6 +65,7 @@ export default function IdiomsPanel() {
   function answer(item, chosen) {
     const ok = chosen === 0;
     setAnswers((a) => [...a, { id: item.it.id, ok, chosen }]);
+    announce(ok ? "Correcto." : "Incorrecto. La respuesta correcta está marcada.");
     if (getVal(qKey(item.it.id)) !== "ok" || !ok) setVal(qKey(item.it.id), ok ? "ok" : "ko");
     if (!ok) setVal(idKey(item.it.id), "review");
   }
@@ -91,10 +94,10 @@ export default function IdiomsPanel() {
         <span className="idm-stat idm-stat-muted">{IDIOMS_PLUS.length - known - review} sin marcar</span>
         <span className="idm-modes" role="tablist" aria-label="Modo">
           <button role="tab" aria-selected={mode === "learn"} className={"tv-chip" + (mode === "learn" ? " on" : "")} onClick={() => setMode("learn")}>
-            📖 Aprender
+            <Icon name="book" /> Aprender
           </button>
           <button role="tab" aria-selected={mode !== "learn"} className={"tv-chip" + (mode !== "learn" ? " on" : "")} onClick={start}>
-            🎯 Practicar
+            <Icon name="target" /> Practicar
           </button>
         </span>
       </div>
@@ -260,7 +263,7 @@ function Practice({ round, answers, onAnswer, done, onFinish, onAgain, onExit })
           <span className="tv-rail-meta">
             {combo >= 2 && (
               <span className="tv-combo" key={combo}>
-                🔥 racha ×{combo}
+                <Icon name="flame" className="icon-flame" /> racha ×{combo}
               </span>
             )}
             <span className="tv-score">

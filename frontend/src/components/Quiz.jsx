@@ -5,6 +5,7 @@ import HighlightButton from "./HighlightButton";
 import { displayOrder } from "../order";
 import { filledQuestion } from "../quizText";
 import SpeakButton from "./SpeakButton";
+import { announce } from "../a11y";
 
 // One multiple-choice question. Once answered it locks: the correct option
 // turns green, a wrong pick turns red, and the choice is persisted by id.
@@ -23,6 +24,7 @@ export default function Quiz({ q }) {
     if (answered) return;
     setVal(q.id, String(i));
     setJustAnswered(true);
+    announce(i === q.correctIndex ? "Correcto." : "No es esa. La correcta está marcada en verde.");
   }
 
   const wasRight = answered && chosen === q.correctIndex;

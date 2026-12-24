@@ -5,6 +5,7 @@ import { displayOrder } from "../order";
 import { useProgress } from "../progress";
 import { Explanations } from "../components/Quiz";
 import ExamStrip, { useExamClock, ClockChip } from "../components/ExamStrip";
+import { announce } from "../a11y";
 
 const LEVELS = ["B2", "C1"];
 
@@ -86,6 +87,7 @@ export default function CambridgeExam() {
         <span className="gap-wrap" key={"g" + i}>
           <span className="gap-n">{i + 1}</span>
           <select
+            aria-label={`Hueco ${i + 1}`}
             className={cls + " gap-select"}
             value={resp[i] ?? ""}
             onChange={(e) => setAnswer(i, e.target.value === "" ? undefined : Number(e.target.value))}
@@ -108,6 +110,7 @@ export default function CambridgeExam() {
         <span className="gap-n">{i + 1}</span>
         <input
           type="text"
+          aria-label={`Hueco ${i + 1}`}
           className={cls + " gap-input"}
           value={resp[i] ?? ""}
           onChange={(e) => setAnswer(i, e.target.value)}
@@ -245,6 +248,7 @@ export default function CambridgeExam() {
                     {it.before && <span>{it.before} </span>}
                     <input
                       type="text"
+                      aria-label={`Frase ${i + 1}: completa con la palabra clave ${it.keyword}`}
                       className={"gap-input kwt-input" + (ok ? " gap-ok" : "") + (bad ? " gap-bad" : "")}
                       value={resp[i] ?? ""}
                       onChange={(e) => setAnswer(i, e.target.value)}
@@ -281,6 +285,7 @@ export default function CambridgeExam() {
           className="exam-check"
           onClick={() => {
             setChecked(true);
+            announce(`Corregido: ${correct} de ${total}.`);
             // Mejor nota de cada parte (para los logros y el seguimiento).
             const answered = Object.values(resp).some((v) => v != null && v !== "");
             if (!answered) return;

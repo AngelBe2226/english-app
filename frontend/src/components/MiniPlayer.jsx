@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { subscribePlayer, togglePause, seekBack, seekForward, stopAll } from "../audio/player";
+import { escHandledByOtherLayer } from "../a11y";
 
 // Mini reproductor: aparece abajo en cuanto suena cualquier audio de la app
 // (botones de escucha, diálogos, shadowing…) y deja pausar, retroceder,
@@ -15,7 +16,9 @@ export default function MiniPlayer() {
   useEffect(() => {
     if (!st?.active) return;
     const on = (e) => {
-      if (e.key === "Escape") stopAll();
+      // Capa de fondo: solo actúa si ninguna otra (menú, definición, búsqueda)
+      // ha gestionado este Esc. Se mira al final del despacho del evento.
+      if (e.key === "Escape") setTimeout(() => !escHandledByOtherLayer(e) && stopAll(), 0);
     };
     window.addEventListener("keydown", on);
     return () => window.removeEventListener("keydown", on);

@@ -17,13 +17,14 @@
     />
     <title>Índice de Inglés</title>
     <script>
-      // Aplica el tema guardado antes del render para evitar el flash (FOUC).
+      // Fija el tema antes del primer pintado (sin parpadeo): el guardado o,
+      // si no hay, el del sistema. Los tokens oscuros viven solo en
+      // :root[data-theme="dark"], así que este atributo siempre está puesto.
       (function () {
-        try {
-          var t = localStorage.getItem("theme");
-          if (t === "light" || t === "dark")
-            document.documentElement.setAttribute("data-theme", t);
-        } catch (e) {}
+        var root = document.documentElement, mql = window.matchMedia("(prefers-color-scheme: dark)");
+        function saved() { try { var t = localStorage.getItem("theme"); return t === "light" || t === "dark" ? t : null; } catch (e) { return null; } }
+        root.setAttribute("data-theme", saved() || (mql.matches ? "dark" : "light"));
+        mql.addEventListener && mql.addEventListener("change", function () { if (!saved()) root.setAttribute("data-theme", mql.matches ? "dark" : "light"); });
       })();
     </script>
   </head>

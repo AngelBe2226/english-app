@@ -1,6 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
+import "./a11y.js";
 import { ProgressProvider } from "./progress.jsx";
 import "./styles/tokens.css";
 import "./styles/app.css";

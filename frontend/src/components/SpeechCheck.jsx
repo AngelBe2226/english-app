@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { stopAll } from "../audio/player";
+import { announce } from "../a11y";
 
 // «Dilo tú»: reconocimiento de voz del navegador (Web Speech API, en-US).
 // Compara lo que entiende con la frase modelo palabra a palabra y da una
@@ -69,6 +70,7 @@ export default function SpeechCheck({ text, compact = false }) {
       }
       setResult(best);
       setHeard(bestHeard);
+      if (best) announce(`Pronunciación: ${best.score} %.`);
       setState("done");
     };
     r.onerror = (e) => setState(e.error === "no-speech" ? "idle" : "error");

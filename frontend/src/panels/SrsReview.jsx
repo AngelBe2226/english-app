@@ -6,6 +6,7 @@ import { Stamp } from "./AchievementsPanel";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
 import { Ring } from "../components/StripKit";
+import Icon from "../components/Icon";
 
 // Repaso espaciado (SRS) con gamificación. Muestra el español, el alumno
 // intenta producir el inglés y lo comprueba al voltear; valora la tarjeta
@@ -129,7 +130,7 @@ export default function SrsReview({ onOpenAchievements }) {
 
       <div className="srs-stats">
         <div className="srs-stat srs-streak" title="Racha de días seguidos">
-          <span className="srs-stat-big">🔥 {st.streak}</span>
+          <span className="srs-stat-big"><Icon name="flame" size={20} className="icon-flame" /> {st.streak}</span>
           <span className="srs-stat-label">racha</span>
         </div>
         <div className="srs-stat" title="Nivel y puntos">
@@ -209,7 +210,7 @@ export default function SrsReview({ onOpenAchievements }) {
               <h3>¡Sesión completada!</h3>
               <p>
                 Has repasado <b>{done}</b> {done === 1 ? "tarjeta" : "tarjetas"}.
-                {st.streak > 1 && <> Racha de <b>{st.streak}</b> días. 🔥</>}
+                {st.streak > 1 && <> Racha de <b>{st.streak}</b> días.</>}
               </p>
             </>
           ) : (
@@ -280,7 +281,7 @@ function SessionRail({ results, queue, st, pop }) {
             <Ring value={st.reviewsToday} total={st.goal} done={goalDone} label={`Meta de hoy: ${st.reviewsToday} de ${st.goal}`} />
           </span>
           <span className="srs-rail-streak" title="Racha de días">
-            🔥 <b key={st.streak}>{st.streak}</b>
+            <Icon name="flame" className="icon-flame" /> <b key={st.streak}>{st.streak}</b>
           </span>
           <span className="srs-rail-xp">
             <b>{st.xp}</b> XP

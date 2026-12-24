@@ -36,8 +36,7 @@ export default function ThemeToggle() {
       try {
         saved = localStorage.getItem("theme");
       } catch {}
-      if (saved !== "light" && saved !== "dark")
-        setTheme(mql.matches ? "dark" : "light");
+      if (saved !== "light" && saved !== "dark") setTheme(mql.matches ? "dark" : "light"); // index.html ya cambió data-theme
     };
     mql.addEventListener?.("change", onChange);
     return () => mql.removeEventListener?.("change", onChange);

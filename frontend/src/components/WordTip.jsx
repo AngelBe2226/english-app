@@ -85,7 +85,9 @@ export default function WordTipLayer() {
       }
     }
     function onKey(e) {
-      if (e.key === "Escape") close();
+      if (e.key !== "Escape" || !anchor.current) return;
+      e.preventDefault(); // la definición abierta es la capa de arriba
+      close();
     }
     const onScroll = () => close();
     // En móvil la barra del navegador cambia la altura al hacer scroll: solo

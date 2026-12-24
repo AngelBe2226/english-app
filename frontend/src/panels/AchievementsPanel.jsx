@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { useProgress } from "../progress";
 import { evaluate, CATEGORIES } from "../achievements";
+import { fmtNum } from "../format";
 
 // Logros de toda la app, como sellos de pasaporte agrupados por categoría.
 // Los bloqueados muestran cuánto falta.
@@ -67,12 +68,12 @@ export function Stamp({ a, isNew }) {
       {a.earned ? (
         <span className="ach-ok">conseguido</span>
       ) : (
-        <span className="ach-progress" aria-label={`${a.current} de ${a.goal}`}>
+        <span className="ach-progress" aria-label={`${fmtNum(a.current)} de ${fmtNum(a.goal)}`}>
           <span className="ach-progress-bar">
             <span style={{ width: a.pct + "%" }} />
           </span>
           <span className="ach-progress-n">
-            {a.current}/{a.goal}
+            {fmtNum(a.current)}/{fmtNum(a.goal)}
           </span>
         </span>
       )}

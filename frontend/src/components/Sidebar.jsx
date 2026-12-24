@@ -242,6 +242,7 @@ export default function Sidebar({ index, current, menuOpen, onSelectBlock, onGoT
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === "Escape") {
+              e.preventDefault(); // capa de búsqueda: el mini reproductor no se cierra
               setQuery("");
               e.currentTarget.blur();
             } else if (e.key === "Enter" && results.length) {

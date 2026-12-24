@@ -3,6 +3,7 @@ import RichText from "./RichText";
 import EnText from "./EnText";
 import { useProgress } from "../progress";
 import HighlightButton from "./HighlightButton";
+import { announce } from "../a11y";
 
 // "Write your own sentence" box. Saves the textarea contents under its id.
 // For guided writing tasks it also shows an optional self-check rubric
@@ -27,6 +28,7 @@ export default function ProduceBox({ produce }) {
   function save() {
     setVal(produce.id, text);
     setNote("✓ guardado");
+    announce("Guardado.");
     setTimeout(() => setNote((n) => (n === "✓ guardado" ? "" : n)), 2500);
   }
 
@@ -35,6 +37,7 @@ export default function ProduceBox({ produce }) {
       <HighlightButton id={`hl:${produce.id}`} label="frase destacada" />
       <RichText as="label" className="produce-label" html={produce.label} />
       <textarea
+        aria-label={produce.label.replace(/<[^>]+>/g, "").trim() || "Tu respuesta"}
         value={text}
         placeholder={produce.placeholder}
         onChange={(e) => {

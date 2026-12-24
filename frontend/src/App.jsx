@@ -10,6 +10,7 @@ import MiniPlayer from "./components/MiniPlayer";
 import WordTipLayer from "./components/WordTip";
 import { LoadingSkeleton, ErrorState, ViewBoundary } from "./components/StateViews";
 import { VIEWS, isPanel, parseHash, hashFor } from "./views";
+import BLOCK_INDEX from "../public/content/_index.json"; // lo genera scripts/bundle-content.mjs
 
 const Block15Page = lazy(() => import("./panels/Block15Page"));
 // El aviso de logros arrastra todos los datos: se carga después, sin bloquear.
@@ -44,7 +45,9 @@ function Icon({ d, size = 22 }) {
 
 export default function App() {
   const { loaded, resetPrefix, setVal } = useProgress();
-  const [index, setIndex] = useState([]);
+  // El índice (3 KB) va dentro del bundle: menú e Inicio se pintan completos
+  // desde el primer instante (sin saltos de diseño); luego se refresca.
+  const [index, setIndex] = useState(BLOCK_INDEX);
   const [current, setCurrent] = useState(initialRoute.view);
   const [block, setBlock] = useState(null);
   const [loadingBlock, setLoadingBlock] = useState(true);
@@ -58,7 +61,7 @@ export default function App() {
   setValRef.current = setVal;
 
   useEffect(() => {
-    api.listBlocks().then(setIndex).catch(() => setIndex([]));
+    api.listBlocks().then((list) => Array.isArray(list) && list.length && setIndex(list)).catch(() => {});
   }, []);
 
   // ---------- rutas: la URL refleja la pantalla (atrás / enlaces directos) ----------
@@ -116,7 +119,11 @@ export default function App() {
     root.classList.toggle("menu-lock", menuOpen); // sin scroll del fondo
     if (menuOpen) {
       drawerCloseRef.current?.focus({ preventScroll: true });
-      const onKey = (e) => e.key === "Escape" && closeMenu();
+      const onKey = (e) => {
+        if (e.key !== "Escape" || e.defaultPrevented) return;
+        e.preventDefault(); // el menú es la capa de arriba
+        closeMenu();
+      };
       window.addEventListener("keydown", onKey);
       return () => window.removeEventListener("keydown", onKey);
     }

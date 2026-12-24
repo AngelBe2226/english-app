@@ -18,7 +18,7 @@
   --surface-glass:rgba(252,249,242,.8);
   --ink:#1C2640;              /* tinta azul marino */
   --ink-soft:#4B5470;
-  --ink-faint:#8A8272;
+  --ink-faint:#676052;
   --line:#E4D9C5;
   --line-strong:#CDBDA1;
 
@@ -57,16 +57,16 @@
   --tint-sand:#EEDDBA;
   --tint-paper:#FFFDF7;
   /* tinta fuerte de cada color (números, nodos, barras) */
-  --tone-yellow:#B98A00;
-  --tone-mint:#24855A;
+  --tone-yellow:#876500;
+  --tone-mint:#1E774F;
   --tone-sky:#2C68AE;
   --tone-lilac:#6650AE;
-  --tone-coral:#C2532D;
-  --tone-sand:#94692C;
+  --tone-coral:#AD4722;
+  --tone-sand:#8A6127;
 
   /* ---- paleta pedagógica ---- */
-  --a1:#5C9A4E;
-  --a2:#2E9187;
+  --a1:#3F7D33;
+  --a2:#1F7A71;
   --b1:#2C6FA6;
   --b2:#5B4B9C;
   --c1:#A63F84;
@@ -105,6 +105,7 @@
   --hand:"Caveat","Bradley Hand","Segoe Print",cursive;
 
   /* ---- radios ---- */
+  --r-2xs:4px;
   --r-xs:6px;
   --r-sm:8px;
   --r-md:10px;
@@ -128,83 +129,46 @@
   --ease:cubic-bezier(.4,0,.2,1);
   --ease-out:cubic-bezier(.16,1,.3,1);
   --ease-spring:cubic-bezier(.34,1.56,.64,1);
+
+  /* ---- duraciones (usar siempre estas) ---- */
+  --dur-1:.12s;   /* micro: color, hover */
+  --dur-2:.2s;    /* controles */
+  --dur-3:.35s;   /* fichas, paneles */
+  --dur-4:.6s;    /* entradas de vista */
+  --t-fast:var(--dur-2); --t-med:var(--dur-3); --t-slow:.5s;
+
+  /* ---- escala tipográfica (mínimo 12 px) ---- */
+  --fs-2xs:.75rem;    /* 12 · etiquetas mono, sellos */
+  --fs-xs:.8125rem;   /* 13 · metadatos */
+  --fs-sm:.875rem;    /* 14 · texto secundario */
+  --fs-md:.9375rem;   /* 15 · controles */
+  --fs-base:1rem;     /* 16 · cuerpo */
+  --fs-lg:1.125rem;   /* 18 */
+  --fs-xl:1.25rem;    /* 20 */
+  --fs-2xl:1.5rem;    /* 24 */
+  --fs-3xl:2rem;      /* 32 */
+
+  /* ---- espaciado (rejilla de 4 px) ---- */
+  --sp-1:.25rem; --sp-2:.5rem; --sp-3:.75rem; --sp-4:1rem;
+  --sp-5:1.25rem; --sp-6:1.5rem; --sp-8:2rem; --sp-12:3rem;
+
+  /* ---- texto sobre color de acento / nivel / tono ---- */
+  --on-accent:#FFFFFF;
+
+  /* ---- papel de cuaderno ---- */
+  --paper-edge:color-mix(in srgb, var(--edge) 9%, transparent);
+  --paper-shadow:0 1px 1px rgba(28,38,64,.05), 0 5px 10px -5px rgba(28,38,64,.28);
+
+  /* ---- zona táctil mínima ---- */
+  --tap:44px;
 }
 
 /* ============================================================
    VUELO NOCTURNO (oscuro)
-   - Sigue prefers-color-scheme salvo que el usuario fije [data-theme="light"]
-   - [data-theme="dark"] lo fuerza siempre
+   Un solo bloque: index.html fija data-theme desde el primer instante
+   (preferencia guardada o la del sistema) y lo actualiza si el sistema
+   cambia. Así no hay que mantener dos copias de los tokens.
    ============================================================ */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg:#0F1420;
-    --bg-tint:#161E2F;
-    --surface:#151C2A;
-    --surface-2:#1A2233;
-    --surface-3:#212A3D;
-    --surface-glass:rgba(21,28,42,.8);
-    --ink:#F2EADB;
-    --ink-soft:#BDB3A2;
-    --ink-faint:#877F70;
-    --line:#283147;
-    --line-strong:#38435C;
-
-    --iris:#E58A5E;
-    --iris-strong:#F2A57F;
-    --iris-2:#D9774B;
-    --iris-soft:#2E2420;
-    --iris-glow:rgba(229,138,94,.28);
-    --grad-iris:linear-gradient(135deg,#C9612F 0%,#A9481F 100%);
-    --grad-iris-soft:linear-gradient(135deg,#2C2320 0%,#252331 100%);
-
-    --navy:#C9D3EA;
-    --stamp:#E58A5E;
-    --marker:rgba(255,201,60,.26);
-    --marker-2:rgba(95,190,150,.24);
-    --postit:#3A3320;
-    --postit-ink:#F5E7A6;
-    --tape:rgba(255,255,255,.12);
-    --margin-red:rgba(229,120,94,.35);
-
-    --a1:#7FBE6C; --a2:#4FB8AD; --b1:#5C9DD6; --b2:#9A88D4;
-    --c1:#D473B4; --c2:#E06B5C;
-    --role-subj:#6BA6DC; --role-obj:#E0906A; --role-poss:#B48FD8;
-    --role-refl:#4FB8AD; --role-time:#6BA6DC; --role-place:#7FBE6C;
-    --role-move:#E0906A; --role-dep:#B48FD8; --role-coord:#7FBE6C;
-    --role-sub:#6BA6DC; --role-corr:#B48FD8; --role-disc:#E0906A;
-    --role-adj:#B48FD8; --role-adv:#6BA6DC; --role-verb:#E06B5C;
-    --role-cd:#6BA6DC; --role-ci:#7FBE6C; --role-cc:#B48FD8;
-    --role-pred:#E0906A;
-
-    --ok:#5FBE7E; --ok-bg:#16261C; --no:#E0716B; --no-bg:#2C1B1A;
-    --star:#E0B84A;
-
-    --shadow-xs:0 1px 2px rgba(0,0,0,.4);
-    --shadow-sm:0 1px 2px rgba(0,0,0,.4), 0 2px 6px -2px rgba(0,0,0,.5);
-    --shadow-md:0 2px 4px rgba(0,0,0,.4), 0 12px 28px -12px rgba(0,0,0,.7);
-    --shadow-lg:0 4px 8px rgba(0,0,0,.45), 0 20px 44px -16px rgba(0,0,0,.75);
-    --shadow-xl:0 8px 18px rgba(0,0,0,.5), 0 36px 70px -24px rgba(0,0,0,.85);
-    --shadow-iris:0 8px 24px -8px rgba(229,138,94,.35);
-
-    --ring:0 0 0 3px rgba(229,138,94,.4);
-
-    --edge:rgba(242,234,219,.72);
-    --hard-c:#04060B;
-    --tint-yellow:#3A3118;
-    --tint-mint:#16322A;
-    --tint-sky:#172941;
-    --tint-lilac:#251F40;
-    --tint-coral:#3B2219;
-    --tint-sand:#31281A;
-    --tint-paper:#1A2233;
-    --tone-yellow:#F0C54A;
-    --tone-mint:#5FCB96;
-    --tone-sky:#6FA8E8;
-    --tone-lilac:#A792EA;
-    --tone-coral:#F08A62;
-    --tone-sand:#D9AE6C;
-  }
-}
 
 /* Override explícito (el toggle) — mismos valores que el bloque de arriba */
 :root[data-theme="dark"] {
@@ -216,7 +180,7 @@
   --surface-glass:rgba(21,28,42,.8);
   --ink:#F2EADB;
   --ink-soft:#BDB3A2;
-  --ink-faint:#877F70;
+  --ink-faint:#A39B8A;
   --line:#283147;
   --line-strong:#38435C;
 
@@ -274,6 +238,9 @@
   --tone-lilac:#A792EA;
   --tone-coral:#F08A62;
   --tone-sand:#D9AE6C;
+  --on-accent:#151C2A;
+  --paper-edge:color-mix(in srgb, #fff 6%, transparent);
+  --paper-shadow:0 1px 1px rgba(0,0,0,.3), 0 7px 14px -6px rgba(0,0,0,.75);
 }
 
 /* Compatibilidad: alias del token de sombra antiguo */

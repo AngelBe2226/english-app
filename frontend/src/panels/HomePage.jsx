@@ -9,6 +9,7 @@ import { K_LAST_BLOCK, K_PLACEMENT } from "../keys";
 import SpeakButton from "../components/SpeakButton";
 import { audioEnabled } from "../audio/player";
 import { RouteStrip } from "./RoutePanel";
+import Icon from "../components/Icon";
 
 function parse(raw) {
   try {
@@ -122,7 +123,7 @@ export default function HomePage({ index, onSelectBlock }) {
         <section className="home-card">
           <span className="home-card-tag">Repaso de hoy</span>
           <div className="home-srs-row">
-            <span className="home-big">🔥 {srs.streak}</span>
+            <span className="home-big"><Icon name="flame" size={22} className="icon-flame" /> {srs.streak}</span>
             <span className="home-muted">{srs.streak === 1 ? "día de racha" : "días de racha"}</span>
           </div>
           <p className="home-muted">

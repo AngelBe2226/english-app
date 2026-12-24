@@ -4,6 +4,8 @@ import { displayOrder } from "../order";
 import { useProgress } from "../progress";
 import SpeakButton from "../components/SpeakButton";
 import { Ring } from "../components/StripKit";
+import { announce } from "../a11y";
+import Icon from "../components/Icon";
 
 // Trivia de Reino Unido y Estados Unidos: idioma, cultura y país.
 // Dos modos: rondas de 10 preguntas (con racha y «¿Sabías que…?») y un
@@ -58,6 +60,7 @@ export default function TriviaPanel() {
   function answer(id, chosen) {
     const ok = chosen === 0;
     setAnswers((a) => [...a, { id, chosen, ok }]);
+    announce(ok ? "Correcto." : "Incorrecto. La respuesta correcta está marcada.");
     const key = triviaKey(id);
     if (getVal(key) !== "ok") setVal(key, ok ? "ok" : "ko");
   }
@@ -242,7 +245,7 @@ function Round({ ids, answers, onAnswer, done, onFinish, onAgain, onExit }) {
           <span className="tv-rail-meta">
             {combo >= 2 && (
               <span className="tv-combo" key={combo}>
-                🔥 racha ×{combo}
+                <Icon name="flame" className="icon-flame" /> racha ×{combo}
               </span>
             )}
             <span className="tv-score">
