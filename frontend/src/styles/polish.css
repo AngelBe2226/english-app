@@ -498,9 +498,8 @@ a,
 
   /* Epígrafe: cabecera tipo billete más compacta */
   .ticket-main .block-intro { font-size: var(--fs-sm); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-  .ticket-stub { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .ticket-stub { column-gap: 0; padding-inline: var(--sp-3); }
-  .ticket-stub > div + div, .ticket-stub > div:nth-child(3) { border-left: 1px solid var(--line); padding-left: var(--sp-2); }
-  .ticket-stub dt { letter-spacing: 0.03em; }
-  .ticket-stub dd { font-size: var(--fs-lg); }
+  .block-page .ticket-stub { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; padding-inline: var(--sp-3); }
+  .block-page .ticket-stub > div + div, .block-page .ticket-stub > div:nth-child(3) { border-left: 1px solid var(--line); padding-left: var(--sp-2); }
+  .block-page .ticket-stub dt { letter-spacing: 0.03em; }
+  .block-page .ticket-stub dd { font-size: var(--fs-lg); }
 }
