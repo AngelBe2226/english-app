@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { api } from "./api";
 import { useProgress } from "./progress";
 import { K_LAST_BLOCK } from "./keys";
@@ -6,56 +6,19 @@ import Sidebar from "./components/Sidebar";
 import ThemeToggle from "./components/ThemeToggle";
 import SyncStatus from "./components/SyncStatus";
 import BlockPage from "./components/BlockPage";
-import Block15Page from "./panels/Block15Page";
-import HighlightsPanel from "./panels/HighlightsPanel";
-import PlacementTest from "./panels/PlacementTest";
-import CambridgeExam from "./panels/CambridgeExam";
-import AchievementsPanel from "./panels/AchievementsPanel";
-import AchievementToast from "./components/AchievementToast";
-import SrsReview from "./panels/SrsReview";
-import HomePage from "./panels/HomePage";
-import SyncPanel from "./panels/SyncPanel";
-import VerbsPanel from "./panels/VerbsPanel";
-import RoutePanel from "./panels/RoutePanel";
-import ShadowingPanel from "./panels/ShadowingPanel";
-import LiteraturePanel from "./panels/LiteraturePanel";
-import TriviaPanel from "./panels/TriviaPanel";
-import IdiomsPanel from "./panels/IdiomsPanel";
 import MiniPlayer from "./components/MiniPlayer";
-import ComprehensionPanel from "./panels/ComprehensionPanel";
-import VocabularyPanel from "./panels/VocabularyPanel";
-import GuidePanel from "./panels/GuidePanel";
-import { LISTENING } from "./data/listening";
-import { READING } from "./data/reading";
-import { WRITING } from "./data/writing";
-import { TENSES } from "./data/tenses";
-import { CULTURE } from "./data/culture";
 import WordTipLayer from "./components/WordTip";
-import { LoadingSkeleton, ErrorState } from "./components/StateViews";
+import { LoadingSkeleton, ErrorState, ViewBoundary } from "./components/StateViews";
+import { VIEWS, isPanel, parseHash, hashFor } from "./views";
 
-// Vistas que no son bloques de contenido (no se cargan del API).
-const PANELS = new Set(["home", "achievements", "highlights", "placement", "cambridge", "srs", "sync", "verbs", "route", "shadowing", "literature", "listening", "reading", "vocabulary", "writing", "tenses", "culture", "trivia", "idioms"]);
-const PANEL_TITLES = {
-  home: "Inicio",
-  highlights: "Destacados",
-  placement: "Test de nivel",
-  cambridge: "Simulacro Cambridge",
-  srs: "Repaso diario",
-  achievements: "Logros",
-  sync: "Sincronizar",
-  verbs: "Verbos",
-  route: "Recorrido",
-  shadowing: "Shadowing",
-  literature: "Literatura",
-  listening: "Comprensión oral",
-  reading: "Lectura graduada",
-  vocabulary: "Vocabulario",
-  writing: "Taller de escritura",
-  tenses: "Tiempos verbales",
-  culture: "Pragmática y cultura",
-  trivia: "Curiosidades UK y USA",
-  idioms: "Frases idiomáticas",
-};
+const Block15Page = lazy(() => import("./panels/Block15Page"));
+// El aviso de logros arrastra todos los datos: se carga después, sin bloquear.
+const AchievementToast = lazy(() => import("./components/AchievementToast"));
+
+// Pantalla inicial según la URL; su código empieza a bajar ya, en paralelo
+// con el arranque de React.
+const initialRoute = parseHash();
+if (isPanel(initialRoute.view)) VIEWS[initialRoute.view].load();
 
 // Los capítulos muestran un epígrafe cada vez: se pide a la página del
 // bloque que abra ese epígrafe (si aún no ha cargado, lo recoge al montar).
@@ -82,12 +45,12 @@ function Icon({ d, size = 22 }) {
 export default function App() {
   const { loaded, resetPrefix, setVal } = useProgress();
   const [index, setIndex] = useState([]);
-  const [current, setCurrent] = useState("home");
+  const [current, setCurrent] = useState(initialRoute.view);
   const [block, setBlock] = useState(null);
   const [loadingBlock, setLoadingBlock] = useState(true);
   const [reloadNonce, setReloadNonce] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
-  const pendingSection = useRef(null);
+  const pendingSection = useRef(initialRoute.section);
   const burgerRef = useRef(null);
   const drawerCloseRef = useRef(null);
   const touchStart = useRef(null);
@@ -98,8 +61,28 @@ export default function App() {
     api.listBlocks().then(setIndex).catch(() => setIndex([]));
   }, []);
 
+  // ---------- rutas: la URL refleja la pantalla (atrás / enlaces directos) ----------
   useEffect(() => {
-    if (PANELS.has(current)) {
+    const onPop = () => {
+      const { view, section } = parseHash();
+      setMenuOpen(false);
+      if (section) pendingSection.current = section;
+      setCurrent(view);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+  useEffect(() => {
+    const want = hashFor(current);
+    const now = window.location.hash.split("/").slice(0, 2).join("/");
+    if (now === want) return;
+    // Primera entrada sin hash: se reemplaza (no crear un «atrás» vacío).
+    if (!window.location.hash) window.history.replaceState(null, "", want);
+    else window.history.pushState(null, "", want);
+  }, [current]);
+
+  useEffect(() => {
+    if (isPanel(current)) {
       setBlock(null);
       setLoadingBlock(false);
       window.scrollTo({ top: 0, behavior: "instant" });
@@ -191,8 +174,10 @@ export default function App() {
   function goToSection(targetBlock, idx) {
     setMenuOpen(false);
     if (targetBlock === current) {
+      window.history.replaceState(null, "", hashFor(targetBlock, idx));
       scrollToSection(idx); // already loaded — scroll now
     } else {
+      window.history.pushState(null, "", hashFor(targetBlock, idx));
       pendingSection.current = idx; // scroll once the new block has rendered
       setCurrent(targetBlock);
     }
@@ -205,10 +190,12 @@ export default function App() {
     if (current === "12" || current === "15") await resetPrefix("idiom:");
   }
 
-  const isBlock = !PANELS.has(current);
-  const viewTitle = isBlock
-    ? index.find((b) => b.block === current)?.title || `Bloque ${current}`
-    : PANEL_TITLES[current];
+  const isBlock = !isPanel(current);
+  const viewTitle = isBlock ? index.find((b) => b.block === current)?.title || `Bloque ${current}` : VIEWS[current].title;
+  useEffect(() => {
+    document.title = viewTitle + " · Índice de Inglés";
+  }, [viewTitle]);
+  const ctx = { index, go, goToSection, verbToOpen };
 
   return (
     <div className={"layout" + (menuOpen ? " menu-open" : "")}>
@@ -256,57 +243,28 @@ export default function App() {
 
       <WordTipLayer />
       <main className="content">
-        <div className="view" key={!loaded || loadingBlock ? "loading" : current}>
-        {!loaded || loadingBlock ? (
-          <LoadingSkeleton />
-        ) : current === "home" ? (
-          <HomePage index={index} onSelectBlock={go} />
-        ) : current === "highlights" ? (
-          <HighlightsPanel index={index} onGoToSection={goToSection} />
-        ) : current === "placement" ? (
-          <PlacementTest index={index} onSelectBlock={go} onGoToSection={goToSection} />
-        ) : current === "cambridge" ? (
-          <CambridgeExam />
-        ) : current === "srs" ? (
-          <SrsReview onOpenAchievements={() => go("achievements")} />
-        ) : current === "achievements" ? (
-          <AchievementsPanel />
-        ) : current === "sync" ? (
-          <SyncPanel />
-        ) : current === "shadowing" ? (
-          <ShadowingPanel />
-        ) : current === "literature" ? (
-          <LiteraturePanel />
-        ) : current === "trivia" ? (
-          <TriviaPanel />
-        ) : current === "idioms" ? (
-          <IdiomsPanel />
-        ) : current === "listening" ? (
-          <ComprehensionPanel items={LISTENING} mode="listen" intro="Diálogos y anuncios en <b>inglés americano</b>, de A1 a C1. Escucha sin leer, responde y solo después mira la transcripción. Si te cuesta, ponlo en <b>lento</b>." />
-        ) : current === "reading" ? (
-          <ComprehensionPanel items={READING} mode="read" intro="Textos graduados de A1 a C1: avisos, emails, reseñas, artículos y opinión. Toca cualquier palabra para ver su significado y responde las preguntas." />
-        ) : current === "vocabulary" ? (
-          <VocabularyPanel />
-        ) : current === "writing" ? (
-          <GuidePanel guide={WRITING} storeKey="writing" />
-        ) : current === "tenses" ? (
-          <GuidePanel guide={TENSES} storeKey="tenses" />
-        ) : current === "culture" ? (
-          <GuidePanel guide={CULTURE} storeKey="culture" />
-        ) : current === "route" ? (
-          <RoutePanel onSelectBlock={go} onGoToSection={goToSection} />
-        ) : current === "verbs" ? (
-          <VerbsPanel initialVerb={verbToOpen} />
-        ) : !block ? (
-          <ErrorState blockId={current} onRetry={() => setReloadNonce((n) => n + 1)} />
-        ) : current === "15" ? (
-          <Block15Page block={block} index={index} />
-        ) : (
-          <BlockPage block={block} onReset={handleReset} />
-        )}
-        </div>
+        <h1 className="sr-only">{viewTitle}</h1>
+        <ViewBoundary key={current} onHome={() => go("home")}>
+          <Suspense fallback={<LoadingSkeleton />}>
+            <div className="view" key={!loaded || loadingBlock ? "loading" : current}>
+              {!loaded || loadingBlock ? (
+                <LoadingSkeleton />
+              ) : isPanel(current) ? (
+                VIEWS[current].render(VIEWS[current].Component, ctx)
+              ) : !block ? (
+                <ErrorState blockId={current} onRetry={() => setReloadNonce((n) => n + 1)} />
+              ) : current === "15" ? (
+                <Block15Page block={block} index={index} />
+              ) : (
+                <BlockPage block={block} onReset={handleReset} />
+              )}
+            </div>
+          </Suspense>
+        </ViewBoundary>
       </main>
-      <AchievementToast onOpen={() => go("achievements")} />
+      <Suspense fallback={null}>
+        <AchievementToast onOpen={() => go("achievements")} />
+      </Suspense>
 
       {/* Pestañas inferiores (solo móvil): destinos frecuentes al alcance del pulgar */}
       <nav className="tabbar" aria-label="Navegación principal">
