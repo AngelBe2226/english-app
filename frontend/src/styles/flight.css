@@ -264,7 +264,22 @@
 @keyframes srs-here { 50% { opacity: 0.55; } }
 
 /* Botones de valoración: cuándo vuelve la tarjeta + atajo de teclado */
-.srs-btn { display: inline-flex; flex-direction: column; align-items: center; gap: 0.05rem; position: relative; min-width: 6.2rem; }
+.srs-btn {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--r-md);
+  transition: all var(--dur-1);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.05rem;
+  position: relative;
+  min-width: 6.2rem;
+}
 .srs-when { font-family: var(--mono); font-size: var(--fs-2xs); font-weight: 500; color: var(--ink-soft); }
 .srs-kbd {
   font-family: var(--mono);
@@ -276,14 +291,20 @@
   border-radius: var(--r-2xs);
   opacity: 0.55;
 }
-.srs-btn .srs-kbd { position: absolute; top: 0.25rem; right: 0.3rem; }
+
 .srs-show .srs-kbd { margin-left: 0.45rem; vertical-align: 0.1em; }
 @media (hover: none), (max-width: 820px) { .srs-kbd { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   .srs-pop, .srs-seg.here, .srs-rail-streak b, .srs-rail-goal.met .fs-practice-ring { animation: none; }
 }
 .srs-rate .srs-btn { padding-inline: 1.55rem; }
-.srs-btn .srs-kbd { top: 0.22rem; right: 0.22rem; font-size: var(--fs-2xs); padding: 0.08rem 0.22rem; }
+.srs-btn .srs-kbd {
+  position: absolute;
+  top: 0.22rem;
+  right: 0.22rem;
+  font-size: var(--fs-2xs);
+  padding: 0.08rem 0.22rem;
+}
 @media (max-width: 820px) { .srs-rate .srs-btn { padding-inline: 1rem; min-width: 5.6rem; } }
 
 /* ---- Lecturas: medidor pegado al pie mientras lees ---- */

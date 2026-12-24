@@ -17,29 +17,48 @@
   font-family: var(--display);
   font-optical-sizing: auto;
 }
-.block-title { font-weight: 600; letter-spacing: -0.015em; }
-.panel-hero h2 { font-weight: 600; letter-spacing: -0.012em; }
-.section-head h3 { font-weight: 600; letter-spacing: -0.004em; }
+.block-title {
+  font-family: var(--display);
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 2.55rem);
+  line-height: 1.12;
+  margin: 0 0 0.7rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.panel-hero h2 {
+  font-family: var(--display);
+  font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.2rem);
+  line-height: 1.14;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+.section-head h3 {
+  font-family: var(--display);
+  font-size: var(--fs-xl);
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-weight: 600;
+  letter-spacing: -0.004em;
+}
 
 /* Lectura larga en serif: más cómoda y con más voz */
 .reading-text {
+  color: var(--ink);
   font-family: var(--display);
   font-size: var(--fs-lg);
   line-height: 1.72;
 }
 
 /* ---------- Marca ---------- */
-.brand-mark {
-  background: var(--grad-iris);
+
+.brand-name {
   font-family: var(--display);
-  font-style: italic;
   font-weight: 600;
-  font-size: var(--fs-base);
-  letter-spacing: 0;
-  border-radius: var(--r-md);
-  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  font-size: var(--fs-lg);
+  letter-spacing: -0.01em;
 }
-.brand-name { font-weight: 600; font-size: var(--fs-lg); letter-spacing: -0.01em; }
 .brand-name::after { content: "."; color: var(--stamp); }
 
 /* ---------- Etiquetas tipo billete (kickers) ---------- */
@@ -54,40 +73,13 @@
 }
 
 /* ---------- Cabecera de bloque = tarjeta de embarque ---------- */
-.ticket {
-  position: relative;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r-xl);
-  box-shadow: var(--shadow-sm);
-  margin: 0 0 1.4rem;
-}
-.ticket-main { padding: 1.6rem 1.8rem 1.3rem; }
+
 .ticket-main .block-intro { margin-bottom: 0; }
-.ticket-stub {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0;
-  padding: 0.95rem 1.8rem 1.1rem;
-  border-top: 2px dashed var(--line-strong);
-}
+
 /* muescas del troquel a ambos lados de la línea de corte */
-.ticket-stub::before,
-.ticket-stub::after {
-  content: "";
-  position: absolute;
-  top: -13px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bg);
-  border: 1px solid var(--line);
-}
-.ticket-stub::before { left: -13px; clip-path: inset(0 0 0 50%); }
-.ticket-stub::after { right: -13px; clip-path: inset(0 50% 0 0); }
+
 .ticket-stub > div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-.ticket-stub > div + div { border-left: 1px solid var(--line); padding-left: 1rem; }
+
 .ticket-stub dt {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -115,32 +107,16 @@
 }
 
 /* ---------- Secciones: papel tranquilo (sin saltos al pasar) ---------- */
-.section-card:hover { transform: none; box-shadow: var(--shadow-md); }
-.sec-idx {
-  font-weight: 600;
-  font-size: var(--fs-xs);
-  color: var(--stamp);
-  border: 1px solid color-mix(in srgb, var(--stamp) 40%, transparent);
-  border-radius: var(--r-xs);
-  padding: 0 0.35rem;
+.section-card:hover {
+  border-color: var(--line-strong);
+  transform: none;
+  box-shadow: var(--shadow-md);
 }
 
 /* ---------- "Regla" = sello de goma ---------- */
-.rule-box { border-left-color: var(--navy); }
-.rule-tag {
-  border: 1.5px solid var(--stamp);
-  color: var(--stamp);
-  padding: 0.05rem 0.45rem;
-  border-radius: var(--r-2xs);
-  transform: rotate(-2.5deg);
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  margin-bottom: 0.55rem;
-}
 
 /* ---------- Fosforito en las palabras clave ---------- */
-b.hl,
-.hl {
+b.hl, .hl {
   color: inherit;
   font-weight: 600;
   background-image: linear-gradient(
@@ -156,25 +132,9 @@ b.hl,
 }
 
 /* ---------- Notas a mano ---------- */
-.note-tag {
-  font-family: var(--hand);
-  font-size: var(--fs-xl);
-  font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
-  line-height: 1;
-  margin-bottom: 0.25rem;
-}
+
 /* "Truco" = post-it con celo */
-.note-tip {
-  background: var(--postit);
-  color: var(--postit-ink);
-  border: none;
-  border-radius: var(--r-2xs);
-  box-shadow: var(--shadow-sm);
-  transform: rotate(-0.4deg);
-  margin-top: 1rem;
-}
+
 .note-tip .note-tag,
 .note-tip .note-body b { color: var(--postit-ink); }
 .note-tip::before {
@@ -191,29 +151,6 @@ b.hl,
 }
 
 /* ---------- Escritura en papel pautado con margen ---------- */
-.produce textarea {
-  line-height: 1.75rem;
-  padding: 0.5rem 0.9rem 0.5rem 2.7rem;
-  border-radius: var(--r-sm);
-  background-color: var(--surface);
-  background-image:
-    linear-gradient(
-      90deg,
-      transparent 2.05rem,
-      var(--margin-red) 2.05rem,
-      var(--margin-red) calc(2.05rem + 1.5px),
-      transparent calc(2.05rem + 1.5px)
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      transparent 0,
-      transparent calc(1.75rem - 1px),
-      var(--line) calc(1.75rem - 1px),
-      var(--line) 1.75rem
-    );
-  background-position: 0 0, 0 0.5rem;
-  background-attachment: local, local;
-}
 
 /* ---------- Estado «seleccionado» ÚNICO para chips/segmentos (nivel, examen,
    parte, opción, velocidad): relleno naranja + texto blanco. No crear otros. ---------- */
@@ -239,10 +176,18 @@ b.hl,
 
 /* ---------- Logros = sellos de pasaporte ---------- */
 .srs-badge-grid {
+  display: grid;
   grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
   gap: 1rem;
 }
 .srs-badge {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  text-align: center;
+  transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease);
   --rot: 0deg;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -266,16 +211,27 @@ b.hl,
   transform: rotate(var(--rot)) scale(1.05);
   box-shadow: inset 0 0 0 4px var(--bg), inset 0 0 0 5.5px var(--stamp);
 }
-.srs-badge.locked { opacity: 0.5; filter: grayscale(1); }
-.srs-badge-icon { font-size: var(--fs-2xl); }
+.srs-badge.locked {
+  opacity: 0.5;
+  filter: grayscale(1);
+}
+.srs-badge-icon {
+  line-height: 1.1;
+  font-size: var(--fs-2xl);
+}
 .srs-badge-label {
+  font-weight: 600;
   font-family: var(--mono);
   font-size: var(--fs-2xs);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
 .srs-badge.earned .srs-badge-label { color: var(--stamp); }
-.srs-badge-desc { font-size: var(--fs-2xs); }
+.srs-badge-desc {
+  color: var(--ink-faint);
+  line-height: 1.3;
+  font-size: var(--fs-2xs);
+}
 @media (prefers-reduced-motion: no-preference) {
   .srs-badge.just { animation: stamp-in 0.5s var(--ease-spring) both; }
 }
@@ -287,10 +243,21 @@ b.hl,
 
 /* ---------- Test de nivel: visado sellado ---------- */
 .placement-levelcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 1.2rem;
+  margin-bottom: 1.1rem;
+  border-radius: var(--r-2xl);
+  box-shadow: var(--shadow-md);
   background: var(--surface);
   border: 1px solid var(--line);
 }
 .placement-level {
+  font-size: 3rem;
+  line-height: 1;
+  font-family: var(--display);
   background: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
@@ -304,20 +271,20 @@ b.hl,
 }
 
 /* ---------- Ajustes de confort ---------- */
-.note-tag { font-size: var(--fs-2xl); }
+.note-tag {
+  display: inline-block;
+  font-family: var(--hand);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+  font-size: var(--fs-2xl);
+}
 /* El 🔊 de cada ejemplo va en línea con la frase, no en su propia fila */
 .examples .ex-en { display: inline; }
-.examples .ex-speak {
-  margin-left: 0.4rem;
-  width: 1.4rem;
-  height: 1.4rem;
-  font-size: var(--fs-2xs);
-  vertical-align: 1px;
-}
-.examples .ex-es { margin-top: 0.1rem; }
-.produce textarea { min-height: calc(1.75rem * 3 + 1rem); }
+
 /* Los botones no heredan color por defecto: sin esto, en oscuro los títulos salían negros */
-.placement-route-block { color: var(--ink); }
 
 /* ---------- Marca clicable (lleva a Inicio) ---------- */
 button.brand {
@@ -331,7 +298,7 @@ button.brand {
   text-align: left;
   cursor: pointer;
 }
-.brand-mark { transition: transform var(--dur-2) var(--ease-spring); }
+
 button.brand:hover .brand-mark { transform: rotate(-6deg); }
 .nav-pin + .nav-pin { margin-top: 0; }
 
@@ -340,17 +307,6 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 .home-hero h2 { font-size: clamp(2rem, 1.4rem + 2.4vw, 2.7rem); margin: 0 0 0.35rem; }
 .home-lead { color: var(--ink-soft); font-size: var(--fs-lg); margin: 0 0 1.4rem; }
 
-.home-continue {
-  display: block;
-  width: 100%;
-  padding: 0;
-  text-align: left;
-  font: inherit;
-  color: var(--ink);
-  cursor: pointer;
-  transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease);
-}
-.home-continue:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .home-continue-title {
   font-family: var(--display);
   font-weight: 600;
@@ -362,29 +318,6 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 .home-continue-sub { margin: 0; color: var(--ink-soft); }
 .home-board dd { color: var(--stamp); }
 
-.home-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
-  margin: 1.4rem 0 1.2rem;
-}
-.home-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--r-lg);
-  box-shadow: var(--shadow-sm);
-  padding: 1rem 1.1rem 1.1rem;
-}
-.home-card-tag {
-  font-family: var(--mono);
-  font-size: var(--fs-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--ink-faint);
-}
 .home-srs-row { display: flex; align-items: baseline; gap: 0.5rem; }
 .home-big { font-family: var(--display); font-weight: 600; font-size: var(--fs-3xl); line-height: 1; }
 .home-muted { margin: 0; color: var(--ink-soft); font-size: var(--fs-md); }
@@ -403,7 +336,6 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
 }
 .home-link:hover { text-decoration: underline; }
 
-.home-phrase { margin: 0; }
 .home-phrase-es { margin: 0.2rem 0 0.35rem; font-size: var(--fs-md); }
 .home-phrase-en {
   display: flex;
@@ -414,16 +346,8 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
   font-size: var(--fs-lg);
 }
 
-.home-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin: 0 0 1.4rem;
-  padding: 0.9rem 1.2rem;
-  border: 2px dashed var(--line-strong);
-  border-radius: var(--r-lg);
-}
 .home-stats > div { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-.home-stats > div + div { border-left: 1px solid var(--line); padding-left: 1rem; }
+
 .home-stats dt {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -438,36 +362,24 @@ button.brand:hover .brand-mark { transform: rotate(-6deg); }
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 0.8rem;
 }
-.home-tool {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  text-align: left;
-  font: inherit;
-  color: var(--ink);
-  cursor: pointer;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  border-radius: var(--r-md);
-  padding: 0.85rem 1rem;
-  transition: transform var(--dur-2) var(--ease-out), border-color var(--dur-2) var(--ease),
-    box-shadow var(--dur-2) var(--ease);
-}
-.home-tool:hover {
-  transform: translateY(-2px);
-  border-color: color-mix(in srgb, var(--stamp) 40%, transparent);
-  box-shadow: var(--shadow-sm);
-}
+
 .home-tool-name { font-family: var(--display); font-weight: 600; font-size: var(--fs-lg); }
-.home-tool-desc { font-size: var(--fs-sm); color: var(--ink-faint); }
 
 @media (max-width: 560px) {
   .home-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0.8rem; }
   .home-stats > div:nth-child(3) { border-left: none; padding-left: 0; }
 }
 /* La frase del día ocupa toda la fila: nunca queda huérfana con un hueco al lado */
-.home-phrase { grid-column: 1 / -1; }
-.home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-phrase {
+  margin: 0;
+  grid-column: 1 / -1;
+}
+.home-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 1.4rem 0 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 @media (max-width: 560px) {
   .home-grid { grid-template-columns: minmax(0, 1fr); }
 }

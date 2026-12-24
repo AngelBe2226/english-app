@@ -283,7 +283,6 @@
 .verb-es { margin: 0.3rem 0 0.7rem; font-size: var(--fs-base); color: var(--ink-soft); }
 .verb-guessed { font-size: var(--fs-md); color: var(--stamp); }
 .verb-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-.verb-parts dd { overflow-wrap: anywhere; }
 
 .verb-controls { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 0.9rem; }
 .seg {
@@ -406,14 +405,36 @@
   .verbs-index { position: static; max-height: none; }
   .verbs-list { max-height: 260px; }
 }
-.verb-parts dd { white-space: nowrap; font-size: var(--fs-md); }
+.verb-parts dd {
+  overflow-wrap: anywhere;
+  white-space: nowrap;
+  font-size: var(--fs-md);
+}
 @media (max-width: 560px) {
   .verb-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0.6rem; }
   .verb-parts > div:nth-child(3) { border-left: 0; padding-left: 0; }
 }
 
 /* ---------- Botón de audio (icono propio) ---------- */
-.speak-btn { color: var(--iris); }
+.speak-btn {
+  font: inherit;
+  font-size: var(--fs-xs);
+  line-height: 1;
+  cursor: pointer;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  width: 1.55rem;
+  height: 1.55rem;
+  padding: 0;
+  border-radius: var(--r-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  flex: 0 0 auto;
+  transition: all var(--dur-1);
+  color: var(--iris);
+}
 .speak-ico { display: block; overflow: visible; }
 .speak-stop { opacity: 0; transition: opacity var(--dur-1); }
 .speak-btn.speaking:hover .speak-stop { opacity: 1; }

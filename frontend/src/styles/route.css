@@ -122,21 +122,7 @@
   padding: 1rem 1.2rem;
   margin-bottom: 1.2rem;
 }
-.route-stage-level {
-  display: grid;
-  place-items: center;
-  width: 3.4rem;
-  height: 3.4rem;
-  border-radius: var(--r-md);
-  background: var(--surface);
-  border: 2px solid var(--edge);
-  box-shadow: var(--hard-sm);
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: var(--fs-2xl);
-  color: var(--stage-tone);
-  transform: rotate(-4deg);
-}
+
 .route-stage-kicker {
   font-family: var(--mono);
   font-size: var(--fs-2xs);
@@ -193,24 +179,7 @@
   border-left: 3px dashed color-mix(in srgb, var(--edge) 55%, transparent);
 }
 .route-stop { position: relative; }
-.route-node {
-  position: absolute;
-  left: -3.2rem;
-  top: 0.9rem;
-  display: grid;
-  place-items: center;
-  width: 2.3rem;
-  height: 2.3rem;
-  border-radius: 50%;
-  background: var(--surface);
-  border: 2px solid var(--edge);
-  box-shadow: var(--hard-sm);
-  font-family: var(--mono);
-  font-weight: 700;
-  font-size: var(--fs-xs);
-  color: var(--ink);
-  z-index: 1;
-}
+
 .route-stop.is-done .route-node { background: var(--tone-mint); color: var(--on-accent); }
 .route-stop.is-started .route-node { background: var(--stage); }
 .route-stop.is-here .route-node {
@@ -245,12 +214,7 @@
   padding: 0.15rem 0.5rem 0.2rem;
   transform: rotate(3deg);
 }
-.route-card-top {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.6rem;
-  margin-bottom: 0.15rem;
-}
+
 .route-card-num,
 .route-card-state {
   font-family: var(--mono);
@@ -345,15 +309,6 @@
 .route-sections button:hover { background: color-mix(in srgb, var(--stage) 40%, transparent); }
 .route-sec-idx { font-family: var(--mono); font-size: var(--fs-2xs); color: var(--ink-faint); min-width: 2.6em; }
 .route-sec-title { flex: 1; min-width: 0; }
-.route-sec-level {
-  font-family: var(--mono);
-  font-size: var(--fs-2xs);
-  color: var(--ink-soft);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--r-full);
-  padding: 0 0.4rem;
-  white-space: nowrap;
-}
 
 /* ---------- Consulta ---------- */
 .route-reference { margin: 0 0 2rem; }
@@ -399,7 +354,11 @@
   cursor: pointer;
   transition: transform var(--dur-1) var(--ease), box-shadow var(--dur-1) var(--ease);
 }
-.route-strip:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--hard-c); }
+.route-strip:hover {
+  background: var(--surface-2);
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--hard-c);
+}
 .route-strip-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .route-strip-count { font-family: var(--mono); font-size: var(--fs-xs); color: var(--ink-soft); }
 .route-strip-legs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
