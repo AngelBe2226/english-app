@@ -10,7 +10,7 @@
     "prebuild": "node scripts/bundle-content.mjs",
     "predev": "node scripts/bundle-content.mjs",
     "check": "node --import ./scripts/check/node-resolve.mjs scripts/check/run.mjs",
-    "test": "node --import ./scripts/check/node-resolve.mjs --test tests/"
+    "test": "node --import ./scripts/check/node-resolve.mjs --test \"tests/*.test.mjs\""
   },
   "dependencies": {
     "@supabase/supabase-js": "2.117.3",

@@ -11,7 +11,7 @@ const updateBaseline = process.argv.includes("--update-baseline");
 const results = [contrast(), css({ updateBaseline }), await content(), budget()];
 
 console.log("\n· Tests (node:test)");
-const t = spawnSync(process.execPath, ["--import", "./scripts/check/node-resolve.mjs", "--test", "--test-reporter=dot", "tests/"], { cwd: ROOT, stdio: "inherit" });
+const t = spawnSync(process.execPath, ["--import", "./scripts/check/node-resolve.mjs", "--test", "--test-reporter=dot", "tests/*.test.mjs"], { cwd: ROOT, stdio: "inherit" });
 results.push(t.status === 0);
 
 const ok = results.every(Boolean);
