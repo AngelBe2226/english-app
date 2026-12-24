@@ -219,6 +219,8 @@ b.hl,
    parte, opción, velocidad): relleno naranja + texto blanco. No crear otros. ---------- */
 .ct-level.active,
 .ct-test.active,
+.tv-chip.on,
+.srs-group.active,
 .ct-part.active,
 .pq-opt.chosen,
 .rp-btn.active {

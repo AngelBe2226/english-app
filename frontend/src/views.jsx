@@ -1,4 +1,5 @@
 import { lazy } from "react";
+import { parseHash as parseRoute } from "./routes";
 
 // Registro único de pantallas que no son bloques del temario.
 // Para añadir una pantalla nueva:
@@ -56,14 +57,5 @@ export const VIEWS = {
 };
 
 export const isPanel = (id) => Object.prototype.hasOwnProperty.call(VIEWS, id);
-export const isBlockId = (id) => /^\d{2}$/.test(id);
-
-// ---- Rutas en el hash: #/home · #/09 · #/09/9.3 ----
-export function parseHash(hash = window.location.hash) {
-  const [view, section] = hash.replace(/^#\/?/, "").split("/");
-  if (isPanel(view) || isBlockId(view)) return { view, section: section || null };
-  return { view: "home", section: null };
-}
-export function hashFor(view, section) {
-  return "#/" + view + (section ? "/" + section : "");
-}
+export { isBlockId, hashFor } from "./routes";
+export const parseHash = (hash = window.location.hash) => parseRoute(hash, isPanel);

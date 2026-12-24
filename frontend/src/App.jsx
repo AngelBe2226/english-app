@@ -19,7 +19,7 @@ const AchievementToast = lazy(() => import("./components/AchievementToast"));
 // Pantalla inicial según la URL; su código empieza a bajar ya, en paralelo
 // con el arranque de React.
 const initialRoute = parseHash();
-if (isPanel(initialRoute.view)) VIEWS[initialRoute.view].load();
+if (isPanel(initialRoute.view)) VIEWS[initialRoute.view].load().catch(() => {}); // si falla, la barrera lo muestra al pintar
 
 // Los capítulos muestran un epígrafe cada vez: se pide a la página del
 // bloque que abra ese epígrafe (si aún no ha cargado, lo recoge al montar).

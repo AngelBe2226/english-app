@@ -196,12 +196,12 @@ html { -webkit-text-size-adjust: 100%; }
     overscroll-behavior: contain;
     transform: translateX(-104%);
     visibility: hidden;
-    transition: transform var(--dur-3) var(--ease-out), visibility var(--dur-1) linear var(--dur-3);
+    transition: transform var(--dur-3) var(--ease-out), visibility 0s linear var(--dur-3);
   }
   .menu-open .sidebar {
     transform: none;
     visibility: visible;
-    transition: transform var(--dur-3) var(--ease-out), visibility var(--dur-1);
+    transition: transform var(--dur-3) var(--ease-out), visibility 0s;
   }
   .drawer-scrim {
     display: block;

@@ -23,7 +23,7 @@
   --line-strong:#CDBDA1;
 
   /* ---- acento: sello terracota (texto/detalles) + marino (rellenos) ---- */
-  --iris:#B24E28;
+  --iris:#A8471F;
   --iris-strong:#8E3B1C;
   --iris-2:#C9683D;
   --iris-soft:#F6E4D6;
@@ -33,7 +33,7 @@
 
   /* ---- identidad ---- */
   --navy:#1F2B4A;
-  --stamp:#B24E28;
+  --stamp:#A8471F;
   --marker:rgba(255,206,64,.55);    /* fosforito amarillo */
   --marker-2:rgba(126,207,170,.5);  /* fosforito menta */
   --postit:#FFF0A3;

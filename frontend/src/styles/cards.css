@@ -667,7 +667,7 @@
 .shadow-rec-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; }
 .shadow-audio { height: 2.2rem; max-width: 100%; }
 .shadow-rec-err { font-size: var(--fs-sm); color: var(--no); }
-.rec-on { background: var(--no) !important; }
+.primary-btn.rec-on { background: var(--no); }
 
 /* ---------- Literatura ---------- */
 .lit-timeline { position: relative; height: 3.2rem; margin: 0.5rem 0.6rem 1.4rem; }
