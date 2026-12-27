@@ -16,7 +16,9 @@ import "../styles/cambridge-skills.css";
 export default function CambridgeSkills({ paper, level }) {
   const parts = SKILLS[level][paper];
   const [partIndex, setPartIndex] = useState(0);
-  useEffect(() => setPartIndex(0), [paper, level]);
+  useEffect(() => {
+    document.querySelector(".cs-parts .active")?.scrollIntoView({ inline: "center", block: "nearest" });
+  }, [partIndex]);
   const part = parts[Math.min(partIndex, parts.length - 1)];
   const { getVal } = useProgress();
 
@@ -250,7 +252,7 @@ function WritingPart({ task, level }) {
       </div>
 
       <div className="cs-clock-row">
-        <Timer seconds={task.minutes * 60} label={`Cronómetro de ${task.minutes} minutos`} />
+        <Timer seconds={task.minutes * 60} label="Tiempo" />
       </div>
 
       <div className="produce cs-produce">
@@ -363,8 +365,8 @@ function SpeakingPart({ part, level }) {
       )}
 
       <div className="cs-clock-row">
-        <Timer seconds={part.time} label={part.prompts && !part.center ? "Tiempo por pregunta" : "Tiempo de tu turno"} />
-        {part.decision && <Timer seconds={60} label="Decisión (1 min)" />}
+        <Timer seconds={part.time} label={part.prompts && !part.center ? "Por pregunta" : "Tu turno"} />
+        {part.decision && <Timer seconds={60} label="Decisión" />}
       </div>
 
       {(part.followUp || part.decision) && (

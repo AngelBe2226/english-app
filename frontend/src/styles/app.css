@@ -1256,7 +1256,7 @@ body {
 .cambridge-head h2 { margin: 0 0 0.3rem; }
 .cambridge-sub { color: var(--ink-faint); line-height: 1.6; margin: 0 0 1.1rem; }
 .cambridge-tabs { display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 1.1rem; }
-.ct-levels, .ct-parts { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.ct-levels, .ct-parts, .cs-papers { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .ct-level, .ct-part {
   font: inherit;
   cursor: pointer;

@@ -1,4 +1,4 @@
-import { Fragment, lazy, Suspense, useMemo, useRef, useState } from "react";
+import { Fragment, lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { CAMBRIDGE, partMeta, matchesAny, READING_TYPES } from "../data/cambridge";
 import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
@@ -33,6 +33,10 @@ function splitPassage(text) {
 export default function CambridgeExam() {
   const [paper, setPaper] = useState("rue");
   const [level, setLevel] = useState("B2");
+  // En móvil las pestañas son una fila deslizable: deja visible la activa.
+  useEffect(() => {
+    document.querySelector(".cs-papers .active")?.scrollIntoView({ inline: "center", block: "nearest" });
+  }, [paper]);
   const paperTabs = (
     <div className="cs-papers" role="group" aria-label="Papel del examen">
       {Object.entries(PAPERS).map(([k, p]) => (

@@ -496,6 +496,12 @@ a,
   .tv-filters::-webkit-scrollbar { display: none; }
   .tv-filters .tv-chip { flex: none; }
 
+  /* Simulacro Cambridge: papel y partes en una fila deslizable */
+  .cs-papers, .cs-parts { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--sp-4)); padding: 0 var(--sp-4) var(--sp-1); }
+  .cs-papers::-webkit-scrollbar, .cs-parts::-webkit-scrollbar { display: none; }
+  .cs-papers .ct-level, .cs-parts .ct-part { flex: none; }
+  .cs-papers .ct-level { font-size: var(--fs-sm); }
+
   /* Epígrafe: cabecera tipo billete más compacta */
   .ticket-main .block-intro { font-size: var(--fs-sm); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
   .block-page .ticket-stub { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; padding-inline: var(--sp-3); }
