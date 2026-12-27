@@ -1,0 +1,27 @@
+# Mantiene despierto el proyecto de Supabase: el plan gratuito lo pausa tras
+# 7 días sin actividad (y un proyecto pausado mucho tiempo acaba borrándose).
+# Cada 3 días hace una consulta mínima con la clave pública: por RLS no
+# devuelve datos de nadie, pero cuenta como actividad de la base de datos.
+name: Supabase keep-alive
+
+on:
+  schedule:
+    - cron: "17 6 */3 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consulta mínima
+        env:
+          URL: ${{ vars.VITE_SUPABASE_URL }}
+          KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Sin variables de Supabase: nada que hacer"; exit 0; fi
+          code=$(curl -s -o /dev/null -w "%{http_code}" "$URL/rest/v1/progress?select=key&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY")
+          echo "Respuesta: $code"
+          # 5xx o sin respuesta = proyecto pausado o borrado: que el aviso de fallo llegue por email.
+          case "$code" in 2*|4*) exit 0 ;; *) exit 1 ;; esac

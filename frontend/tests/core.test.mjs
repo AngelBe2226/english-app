@@ -108,3 +108,16 @@ test("Sync: siembra local sin pisar cambios pendientes y propiedad del dispositi
   assert.equal(sync.ownershipAction("u1"), "none");
   assert.equal(sync.ownershipAction("u2"), "wipe");
 });
+
+test("Sync: un dueño de OTRO proyecto de Supabase no borra lo local (se siembra)", () => {
+  const mem = new Map();
+  sync._setStorage({ get: (k) => mem.get(k) ?? null, set: (k, v) => mem.set(k, v) });
+  sync.clearOutbox();
+  // Estado que dejó el proyecto antiguo: dueño sin campo `project`.
+  mem.set("english-app-sync-meta", JSON.stringify({ userId: "viejo", lastPull: 123, lastSync: null }));
+  assert.equal(sync.localOwner(), null);
+  assert.equal(sync.ownershipAction("nuevo"), "seed", "nunca «wipe» por un id de otro proyecto");
+  assert.equal(sync.seedFromLocal({ a: "1" }, "nuevo"), true);
+  assert.equal(sync.ownershipAction("nuevo"), "none");
+  assert.equal(sync.ownershipAction("otra"), "wipe", "dentro del mismo proyecto sí se respeta el dueño");
+});

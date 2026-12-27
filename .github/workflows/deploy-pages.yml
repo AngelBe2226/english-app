@@ -38,10 +38,22 @@ jobs:
         env:
           PWA_BASE: /english-app/
           # Proyecto de Supabase: variables del repositorio (Settings → Secrets and
-          # variables → Actions → Variables). Si están vacías se usa el valor por
-          # defecto de src/sync/config.js. Son públicas por diseño (anon/publishable).
+          # variables → Actions → Variables). Son públicas por diseño
+          # (Project URL y publishable key). Sin ellas, la sincronización se apaga.
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+      - name: Publicar sync-config.json (para que los Macs se configuren solos)
+        working-directory: frontend
+        env:
+          URL: ${{ vars.VITE_SUPABASE_URL }}
+          KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          if [ -n "$URL" ] && [ -n "$KEY" ]; then
+            node -e 'require("fs").writeFileSync("dist/sync-config.json", JSON.stringify({ url: process.env.URL, key: process.env.KEY }))'
+            echo "sync-config.json publicado"
+          else
+            echo "Sin variables de Supabase: sincronización apagada"
+          fi
       - name: Comprobaciones de calidad (contraste, CSS, contenido, peso, tests)
         working-directory: frontend
         # Si falla, NO se publica: ver docs/CALIDAD.md para entender cada aviso.

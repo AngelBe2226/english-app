@@ -116,15 +116,22 @@ export function clearOutbox() {
 // Este dispositivo pasa a ser de `userId` sin subir lo local (se usa cuando lo
 // local era de otra persona o se descarta): el próximo tirón lo trae todo.
 export function claimDevice(userId) {
-  setMeta({ userId, lastPull: 0 });
+  setMeta({ userId, lastPull: 0, project: SUPABASE_URL });
 }
 
 // Qué hacer con lo local cuando entra `userId` en este dispositivo:
 //  "seed" → lo local no tiene dueño: se sube a esta cuenta (unión).
 //  "wipe" → lo local es de otra persona: se vacía y se baja lo de esta cuenta.
 //  "none" → ya era de esta persona: sincronización normal.
+// Si el dueño guardado es de OTRO proyecto de Supabase (p. ej. el de antes,
+// que ya no existe), sus identificadores no significan nada aquí: lo local se
+// trata como sin dueño y se sube («seed»), nunca se borra.
+export function localOwner() {
+  const meta = getMeta();
+  return meta.project === SUPABASE_URL ? meta.userId : null;
+}
 export function ownershipAction(userId) {
-  const owner = getMeta().userId;
+  const owner = localOwner();
   if (owner && owner !== userId) return "wipe";
   if (!owner) return "seed";
   return "none";
@@ -145,13 +152,14 @@ function setMeta(patch) {
 // local con una marca de tiempo mínima (1). Así, si la nube ya tiene esa clave,
 // gana la nube; si no la tiene, se sube. Resultado: la unión de ambos.
 export function seedFromLocal(localMap, userId) {
-  if (getMeta().userId === userId) return false;
+  const meta = getMeta();
+  if (meta.userId === userId && meta.project === SUPABASE_URL) return false;
   const ob = readJSON(OUTBOX_KEY, {});
   for (const [key, value] of Object.entries(localMap)) {
     if (!(key in ob)) ob[key] = { value, ts: 1 };
   }
   writeJSON(OUTBOX_KEY, ob);
-  setMeta({ userId, lastPull: 0 });
+  setMeta({ userId, lastPull: 0, project: SUPABASE_URL });
   return true;
 }
 

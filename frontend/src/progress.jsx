@@ -310,7 +310,7 @@ export function ProgressProvider({ children }) {
     // Progreso de este dispositivo que aún no es de ninguna cuenta (el de antes
     // de sincronizar). Al entrar, la persona decide si es suyo.
     unownedCount:
-      !syncState.email && !sync.getMeta().userId
+      !syncState.email && !sync.localOwner()
         ? Object.keys(progress).filter((k) => k !== K_LAST_BLOCK).length
         : 0,
     // keepLocal = false → ese progreso sin dueño no es de quien entra: se descarta.
@@ -318,7 +318,7 @@ export function ProgressProvider({ children }) {
       switching.current = true;
       try {
         await waitIdle();
-        if (!keepLocal && !sync.getMeta().userId) {
+        if (!keepLocal && !sync.localOwner()) {
           sync.clearOutbox();
           await wipeLocal();
         }
