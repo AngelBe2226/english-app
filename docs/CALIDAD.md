@@ -26,7 +26,9 @@ Si un contador de CSS **baja**, fija el nuevo tope con `npm run check -- --updat
 
 - **Temario** (`backend/app/content/block_XX.json`): los ids de pregunta siguen `bNN-sNqN` y nunca se reutilizan, porque el progreso guardado va por id. `_index.json` solo fija el **orden**: el título y el número de epígrafes se derivan solos (lo hacen tanto `bundle-content.mjs` como `content.py`).
 - **Paneles** (`src/data/*.js`): cada pieza lleva un `id` único y estable, y su nivel en A1–C2. Las preguntas usan `{ options, correctIndex, explain? }`, con tantas explicaciones como opciones. En Trivia la correcta es la opción 0 (se baraja al mostrar).
-- **Objetivo editorial:** 6 piezas por nivel (A1–C1) en comprensión oral, lectura y shadowing. `npm run check` muestra lo que falta como aviso.
+- **Objetivo editorial:** 6 piezas por nivel (A1–C1) en comprensión oral, lectura y shadowing. Está cumplido (30 de cada); `npm run check` avisa si alguna baja. En lectura, cada término del glosario tiene que aparecer en su texto (se admite otra forma: «to soar» encaja con «soared»).
+- **Simulacro Cambridge:** Reading y Use of English en `cambridge*.js`; Listening, Writing y Speaking en `cambridgeSkills.js` (ids con prefijo `L-`, `W-`, `S-`). En Listening la correcta es la opción 0. Claves de progreso: `cam:L-<nivel>-<parte>` (mejor %, cuenta para los logros), `camw:<id>` (borrador) y `cams:<id>` (practicada).
+- **Voz real:** todo lo que se escucha debe estar en `scripts/audio/collect.mjs` (listening, lectura, shadowing, trivia, Cambridge…). Tras añadir contenido, `node scripts/audio/generate.mjs --dry-run` tiene que listar lo pendiente sin error; el agente de audio lo genera solo.
 - **Textos de la interfaz:** en español. Para los números usa `fmtNum()` de `src/format.js`, que da «1.000» y no «1000».
 
 ## Añadir una pantalla
