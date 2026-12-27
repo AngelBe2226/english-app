@@ -97,6 +97,21 @@ export default async function run() {
   // Frases idiomáticas: el ejemplo debe contener la expresión (ejercicio de huecos)
   const { IDIOMS_PLUS, gapped } = await import(new URL("../../src/data/idiomsPlus.js", import.meta.url));
   for (const it of IDIOMS_PLUS) if (!gapped(it)) r.error(`idiomsPlus ${it.id} "${it.en}": el ejemplo no contiene "${it.use}"`);
+  // Lectura graduada: cada término del glosario aparece en su texto
+  const { READING } = await import(new URL("../../src/data/reading.js", import.meta.url));
+  for (const it of READING) {
+    const norm = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’]/g, "'");
+    const text = norm([it.title, ...it.lines.map((l) => l.en)].join(" "));
+    // Tolerante a formas: «to soar» encaja con «soared», «price out» con «priced out»,
+    // «stay up late» con «stays up late» (se admite una palabra intercalada).
+    const stem = (w) => w.replace(/[^a-z0-9']/g, "").slice(0, w.length > 4 ? w.length - 2 : Math.max(3, w.length - 1));
+    const found = (term) => {
+      const words = norm(term).replace(/^to /, "").split(/[\s-]+/).filter(Boolean);
+      const re = new RegExp(words.map((w) => `\\b${stem(w)}[\\w']*`).join("[\\s-]+(?:[\\w']+\\s+)?"));
+      return re.test(text);
+    };
+    for (const [term] of it.glossary || []) if (!found(term)) r.error(`reading ${it.id}: el glosario cita «${term}», que no está en el texto`);
+  }
   // Trivia: la correcta es siempre la opción 0 y hay al menos 2
   const { TRIVIA } = await import(new URL("../../src/data/trivia.js", import.meta.url));
   for (const t of TRIVIA) if (!Array.isArray(t.o) || t.o.length < 2) r.error(`trivia ${t.id}: menos de 2 opciones`);
