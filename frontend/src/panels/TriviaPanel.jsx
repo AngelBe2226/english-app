@@ -67,7 +67,7 @@ export default function TriviaPanel() {
 
   const stamps = (
     <div className="tv-stamps">
-      {["UK", "US"].map((c) => {
+      {Object.keys(COUNTRIES).map((c) => {
         const s = statOf(TRIVIA.filter((t) => t.c === c));
         const co = COUNTRIES[c];
         const on = country === c;
@@ -98,9 +98,9 @@ export default function TriviaPanel() {
     <div className="tv">
       <header className="panel-hero">
         <span className="panel-kicker">Trivia · Idioma, cultura y país</span>
-        <h2>Curiosidades de UK y USA</h2>
+        <h2>Curiosidades del mundo angloparlante</h2>
         <p className="tv-sub">
-          Preguntas cortas sobre cómo se habla, se vive y se celebra en el Reino Unido y en Estados Unidos.
+          Preguntas cortas sobre cómo se habla, se vive y se celebra en el Reino Unido, Estados Unidos, Irlanda, Australia y Canadá.
           Cada respuesta trae su «¿Sabías que…?» y una frase en inglés para escuchar.
         </p>
       </header>
@@ -134,7 +134,7 @@ export default function TriviaPanel() {
             <button className="tv-play" onClick={start} disabled={!pool.length}>
               <span className="tv-play-big">Jugar una ronda</span>
               <span className="tv-play-small">
-                {Math.min(ROUND, pool.length)} preguntas · {country === "ALL" ? "UK y USA" : COUNTRIES[country].name}
+                {Math.min(ROUND, pool.length)} preguntas · {country === "ALL" ? "todos los países" : COUNTRIES[country].name}
                 {cat !== "all" && ` · ${CATS[cat].label}`}
               </span>
             </button>

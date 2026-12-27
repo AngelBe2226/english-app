@@ -34,7 +34,7 @@ export const VIEWS = {
   verbs: view("Verbos", () => import("./panels/VerbsPanel"), (C, x) => <C initialVerb={x.verbToOpen} />),
   shadowing: view("Shadowing", () => import("./panels/ShadowingPanel")),
   literature: view("Literatura", () => import("./panels/LiteraturePanel")),
-  trivia: view("Curiosidades UK y USA", () => import("./panels/TriviaPanel")),
+  trivia: view("Curiosidades", () => import("./panels/TriviaPanel")),
   idioms: view("Frases idiomáticas", () => import("./panels/IdiomsPanel")),
   vocabulary: view("Vocabulario", () => import("./panels/VocabularyPanel")),
   listening: view(

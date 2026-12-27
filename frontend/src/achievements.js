@@ -33,6 +33,9 @@ export function metrics(progress) {
     tvOk: 0,
     tvUK: 0,
     tvUS: 0,
+    tvIE: 0,
+    tvAU: 0,
+    tvCA: 0,
     placement: false,
   };
   for (const [k, v] of Object.entries(progress || {})) {
@@ -59,6 +62,9 @@ export function metrics(progress) {
       if (v === "ok") m.tvOk++;
       if (k.startsWith("tv:uk-")) m.tvUK++;
       else if (k.startsWith("tv:us-")) m.tvUS++;
+      else if (k.startsWith("tv:ie-")) m.tvIE++;
+      else if (k.startsWith("tv:au-")) m.tvAU++;
+      else if (k.startsWith("tv:ca-")) m.tvCA++;
     }
     else if (k.startsWith("cam:")) {
       m.cam++;
@@ -111,6 +117,9 @@ export const ACHIEVEMENTS = [
   { id: "tvOk25", cat: "Cultura y país", icon: "💡", label: "Sabelotodo", desc: "Acierta 25 curiosidades", value: (m) => m.tvOk, goal: 25 },
   { id: "tvUK", cat: "Cultura y país", icon: "🫖", label: "Visado británico", desc: "Todas las curiosidades del Reino Unido", value: (m) => m.tvUK, goal: TRIVIA.filter((t) => t.c === "UK").length },
   { id: "tvUS", cat: "Cultura y país", icon: "🗽", label: "Green card", desc: "Todas las curiosidades de Estados Unidos", value: (m) => m.tvUS, goal: TRIVIA.filter((t) => t.c === "US").length },
+  { id: "tvIE", cat: "Cultura y país", icon: "☘️", label: "Buen craic", desc: "Todas las curiosidades de Irlanda", value: (m) => m.tvIE, goal: TRIVIA.filter((t) => t.c === "IE").length },
+  { id: "tvAU", cat: "Cultura y país", icon: "🦘", label: "No worries", desc: "Todas las curiosidades de Australia", value: (m) => m.tvAU, goal: TRIVIA.filter((t) => t.c === "AU").length },
+  { id: "tvCA", cat: "Cultura y país", icon: "🍁", label: "Double-double", desc: "Todas las curiosidades de Canadá", value: (m) => m.tvCA, goal: TRIVIA.filter((t) => t.c === "CA").length },
 
   // Vocabulario
   { id: "vk25", cat: "Vocabulario", icon: "🔤", label: "Coleccionista", desc: "Marca 25 palabras como sabidas", value: (m) => m.vk, goal: 25 },
