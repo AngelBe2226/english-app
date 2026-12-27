@@ -5,6 +5,7 @@ import { useProgress } from "../progress";
 import { playTexts, stopAll, unlockAudio } from "../audio/player";
 import SpeakButton from "../components/SpeakButton";
 import Recorder from "../components/Recorder";
+import PieceStrip from "../components/PieceStrip";
 import { announce } from "../a11y";
 import "../styles/cambridge-skills.css";
 
@@ -65,6 +66,9 @@ function ListeningPart({ part, level }) {
   const correct = all.filter(({ key }) => resp[key] === 0).length;
   const key = `cam:L-${level}-${part.part}`;
   const best = getVal(key);
+  const headRef = useRef(null);
+  const rootRef = useRef(null);
+  const nAnswered = all.filter(({ key: k }) => resp[k] != null).length;
 
   function check() {
     setChecked(true);
@@ -75,11 +79,27 @@ function ListeningPart({ part, level }) {
   }
 
   return (
-    <div className="exam-task cs-task">
-      <div className="exam-task-head">
+    <div className="exam-task cs-task" ref={rootRef}>
+      <div className="exam-task-head" ref={headRef}>
         <span className="exam-part-name">Listening · Parte {part.part} · {part.name}</span>
         {best != null && <span className="cs-best">mejor nota: {best} %</span>}
       </div>
+      <PieceStrip
+        anchorRef={headRef}
+        rootRef={rootRef}
+        badge={level}
+        kicker={`Listening · Parte ${part.part}`}
+        title={part.name.split(" · ")[1].replace(/^./, (c) => c.toUpperCase())}
+        parts={[["Preguntas", ".cs-extract"], ["Corregir", ".exam-actions"]]}
+        ring={{ value: checked ? correct : nAnswered, total: all.length, label: checked ? `Aciertos: ${correct} de ${all.length}` : `Respondidas: ${nAnswered} de ${all.length}` }}
+        mapLabel="Preguntas"
+        map={all.map(({ key: k }, i) => ({
+          key: k,
+          title: `Pregunta ${i + 1}${resp[k] != null ? " · respondida" : ""}`,
+          done: checked ? resp[k] === 0 : resp[k] != null,
+          onClick: (jump) => jump(`[data-q="${k}"]`),
+        }))}
+      />
       <p className="exam-instr">{part.instr}</p>
 
       {part.items.map((it, ii) => (
@@ -90,7 +110,7 @@ function ListeningPart({ part, level }) {
             const k = `${ii}-${qi}`;
             const order = displayOrder(`${part.id}-${k}`, qq.o.length);
             return (
-              <div className="cs-q" key={k}>
+              <div className="cs-q" key={k} data-q={k}>
                 <p className="cs-q-text">
                   <span className="cs-q-n">{all.findIndex((x) => x.key === k) + 1}</span> {qq.q}
                 </p>

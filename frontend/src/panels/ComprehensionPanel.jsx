@@ -3,6 +3,7 @@ import Quiz from "../components/Quiz";
 import EnText from "../components/EnText";
 import { playTexts, stopAll, unlockAudio } from "../audio/player";
 import { useProgress } from "../progress";
+import PieceStrip from "../components/PieceStrip";
 
 // Comprensión oral (mode="listen") y lectura graduada (mode="read").
 // item = { id, level, title, es, lines: [{ s?, en }], glossary?: [[en, es]], quiz: [...] }
@@ -36,8 +37,16 @@ export default function ComprehensionPanel({ items, mode, intro }) {
   if (open)
     return (
       <Item
+        key={open.id}
         it={open}
         mode={mode}
+        siblings={items.filter((x) => x.level === open.level)}
+        isDone={(x) => score(x) !== null}
+        onOpen={(id) => {
+          stopAll();
+          setOpenId(id);
+          window.scrollTo({ top: 0 });
+        }}
         onBack={() => {
           stopAll();
           setOpenId(null);
@@ -80,7 +89,11 @@ export default function ComprehensionPanel({ items, mode, intro }) {
   );
 }
 
-function Item({ it, mode, onBack }) {
+function Item({ it, mode, onBack, siblings, isDone, onOpen }) {
+  const { getVal } = useProgress();
+  const headRef = useRef(null);
+  const rootRef = useRef(null);
+  const answered = it.quiz.filter((q) => getVal(q.id) !== null).length;
   const [rate, setRate] = useState(1);
   const [playing, setPlaying] = useState(false);
   const [showText, setShowText] = useState(mode === "read");
@@ -105,15 +118,42 @@ function Item({ it, mode, onBack }) {
   };
 
   return (
-    <article className="comp-item">
+    <article className="comp-item" ref={rootRef}>
       <button className="shadow-back" onClick={onBack}>
         ← {mode === "listen" ? "Todas las escuchas" : "Todas las lecturas"}
       </button>
-      <header className="shadow-head">
+      <header className="shadow-head" ref={headRef}>
         <span className="shadow-card-level">{it.level}</span>
         <h3>{it.title}</h3>
         <span className="shadow-card-es">{it.es}</span>
       </header>
+
+      <PieceStrip
+        anchorRef={headRef}
+        rootRef={rootRef}
+        badge={it.level}
+        kicker={mode === "listen" ? "Comprensión oral" : "Lectura graduada"}
+        title={it.title}
+        extra={
+          <button className={"fs-part" + (playing ? " active" : "")} onClick={play} aria-label={playing ? "Parar" : "Escuchar"}>
+            {playing ? "■" : "▶"}
+          </button>
+        }
+        parts={
+          mode === "listen"
+            ? [["Audio", ".comp-player"], ["Transcripción", ".comp-text, .comp-reveal"], ["Preguntas", ".comp-quiz"]]
+            : [["Texto", ".comp-text"], ...(it.glossary?.length ? [["Glosario", ".lit-gloss"]] : []), ["Preguntas", ".comp-quiz"]]
+        }
+        ring={{ value: answered, total: it.quiz.length, label: `Preguntas respondidas: ${answered} de ${it.quiz.length}` }}
+        mapLabel={`Piezas de nivel ${it.level}`}
+        map={siblings.map((x) => ({
+          key: x.id,
+          title: `${x.title}${isDone(x) ? " · hecha" : ""}`,
+          done: isDone(x),
+          here: x.id === it.id,
+          onClick: x.id === it.id ? null : () => onOpen(x.id),
+        }))}
+      />
 
       {mode === "listen" && (
         <div className="comp-player">
