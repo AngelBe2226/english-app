@@ -5,6 +5,10 @@
 //   3 verbos     · formas, ejemplos en afirmativa (activa), formas no personales, modales
 //   4 verbos+    · ejemplos en negativa y pregunta, y toda la voz pasiva
 //   5 tablas     · cada fila de cada tabla de conjugación
+// Los módulos del front usan imports sin extensión (estilo Vite): este hook
+// los resuelve en Node. Sin él, collect fallaba desde que idioms.js importa
+// "./idiomsPlus" (2026-12-23) y no se generaba ningún audio nuevo.
+import "../../frontend/scripts/check/node-resolve.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
