@@ -203,6 +203,7 @@ b.hl, .hl {
 .srs-group.active,
 .ct-part.active,
 .pq-opt.chosen,
+.cs-opt.chosen,
 .rp-btn.active {
   background: var(--grad-iris);
   border-color: transparent;

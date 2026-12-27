@@ -1,4 +1,4 @@
-import { Fragment, useMemo, useRef, useState } from "react";
+import { Fragment, lazy, Suspense, useMemo, useRef, useState } from "react";
 import { CAMBRIDGE, partMeta, matchesAny, READING_TYPES } from "../data/cambridge";
 import ReadingTask, { readingItems, readingCorrect } from "./CambridgeReading";
 import { displayOrder } from "../order";
@@ -6,6 +6,16 @@ import { useProgress } from "../progress";
 import { Explanations } from "../components/Quiz";
 import ExamStrip, { useExamClock, ClockChip } from "../components/ExamStrip";
 import { announce } from "../a11y";
+import { LoadingSkeleton } from "../components/StateViews";
+
+const CambridgeSkills = lazy(() => import("./CambridgeSkills"));
+
+const PAPERS = {
+  rue: { label: "Reading y Use of English" },
+  listening: { label: "Listening" },
+  writing: { label: "Writing" },
+  speaking: { label: "Speaking" },
+};
 
 const LEVELS = ["B2", "C1"];
 
@@ -18,8 +28,52 @@ function splitPassage(text) {
 // responde y pulsa «Comprobar» para corregir y ver las respuestas modelo.
 // Todo offline y autocorregido (las transformaciones muestran modelo para
 // autoevaluar variantes válidas).
+// Contenedor: elige papel (Reading y Use of English · Listening · Writing ·
+// Speaking) y nivel. El nivel se comparte entre papeles.
 export default function CambridgeExam() {
+  const [paper, setPaper] = useState("rue");
   const [level, setLevel] = useState("B2");
+  const paperTabs = (
+    <div className="cs-papers" role="group" aria-label="Papel del examen">
+      {Object.entries(PAPERS).map(([k, p]) => (
+        <button key={k} className={"ct-level" + (k === paper ? " active" : "")} aria-pressed={k === paper} onClick={() => setPaper(k)}>
+          {p.label}
+        </button>
+      ))}
+    </div>
+  );
+  if (paper === "rue") return <ReadingUseOfEnglish level={level} setLevel={setLevel} paperTabs={paperTabs} />;
+  return (
+    <div className="cambridge">
+      <header className="cambridge-head panel-hero">
+        <span className="panel-kicker">Examen · B2 First / C1 Advanced</span>
+        <h2>Simulacro Cambridge — {PAPERS[paper].label}</h2>
+        <p className="cambridge-sub">{PAPER_SUB[paper]}</p>
+      </header>
+      <div className="cambridge-tabs">
+        {paperTabs}
+        <div className="ct-levels" role="group" aria-label="Nivel">
+          {LEVELS.map((lv) => (
+            <button key={lv} className={"ct-level" + (lv === level ? " active" : "")} aria-pressed={lv === level} onClick={() => setLevel(lv)}>
+              {CAMBRIDGE[lv].label}
+            </button>
+          ))}
+        </div>
+      </div>
+      <Suspense fallback={<LoadingSkeleton />}>
+        <CambridgeSkills key={paper + level} paper={paper} level={level} />
+      </Suspense>
+    </div>
+  );
+}
+
+const PAPER_SUB = {
+  listening: "Fragmentos cortos y una entrevista, con preguntas de opción múltiple como en el examen. Escucha (dos veces, como en el examen), responde y corrige; después puedes leer la transcripción.",
+  writing: "La parte 1 (essay, obligatoria) y una tarea de la parte 2. Escribe con el contador de palabras y el cronómetro, revisa con los cuatro criterios de Cambridge y compara con la respuesta modelo.",
+  speaking: "Las cuatro partes de la prueba oral: entrevista, turno largo con fotos, tarea en pareja y debate. Escucha al examinador, cronométrate, grábate y compara con la respuesta modelo.",
+};
+
+function ReadingUseOfEnglish({ level, setLevel, paperTabs }) {
   const [testIndex, setTestIndex] = useState(0);
   const [partIndex, setPartIndex] = useState(0);
   const [resp, setResp] = useState({});
@@ -145,6 +199,7 @@ export default function CambridgeExam() {
       </header>
 
       <div className="cambridge-tabs" ref={tabsRef}>
+        {paperTabs}
         <div className="ct-levels">
           {LEVELS.map((lv) => (
             <button

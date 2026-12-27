@@ -30,6 +30,8 @@ const { LITERATURE } = await import(path.join(SRC, "data/literature.js"));
 const { filledQuestion } = await import(path.join(SRC, "quizText.js"));
 const { LISTENING } = await import(path.join(SRC, "data/listening.js"));
 const { READING } = await import(path.join(SRC, "data/reading.js"));
+const { TRIVIA } = await import(path.join(SRC, "data/trivia.js"));
+const CS = await import(path.join(SRC, "data/cambridgeSkills.js"));
 const V = await import(path.join(SRC, "data/vocabulary.js"));
 const GUIDES = [
   (await import(path.join(SRC, "data/writing.js"))).WRITING,
@@ -54,7 +56,7 @@ function lessonTexts(lesson) {
 export function inputFiles() {
   const list = fs.readdirSync(CONTENT).filter((f) => f.endsWith(".json")).map((f) => path.join(CONTENT, f));
   for (const f of fs.readdirSync(LEX)) list.push(path.join(LEX, f));
-  for (const f of ["data/vocab.js", "data/deck.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "data/listening.js", "data/reading.js", "data/vocabulary.js", "data/writing.js", "data/tenses.js", "data/culture.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
+  for (const f of ["data/vocab.js", "data/deck.js", "data/idioms.js", "data/modals.js", "data/shadowing.js", "data/literature.js", "data/listening.js", "data/reading.js", "data/trivia.js", "data/cambridgeSkills.js", "data/vocabulary.js", "data/writing.js", "data/tenses.js", "data/culture.js", "quizText.js", "audio/key.js"]) list.push(path.join(SRC, f));
   return list.sort();
 }
 
@@ -113,6 +115,8 @@ export function collect() {
   for (const w of LITERATURE)
     for (const t of w.text) if (t !== "…") add(t.replace(/^[A-Z]+:\s*/, ""), 1, "sentence"), wordSources.push(t);
   for (const [, idiom] of IDIOMS) add(idiom, 1, "sentence");
+  for (const t of TRIVIA) if (t.en) add(t.en, 1, "sentence"), wordSources.push(t.en);
+  for (const x of [...CS.listeningTexts(), ...CS.speakingTexts()]) add(x, 1, "sentence"), wordSources.push(x);
 
   // ---- 2 · palabras ----
   for (const src of wordSources) {

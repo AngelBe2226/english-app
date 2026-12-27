@@ -4,6 +4,7 @@ import { playTexts, stopAll, unlockAudio } from "../audio/player";
 import { useProgress } from "../progress";
 import { SpeakerIcon } from "../components/SpeakButton";
 import SpeechCheck from "../components/SpeechCheck";
+import Recorder from "../components/Recorder";
 
 // Shadowing: hablar A LA VEZ que el nativo. Modo karaoke (por defecto): al
 // dar Play suena el pasaje seguido y cada palabra se ilumina justo cuando
@@ -269,61 +270,6 @@ function Drill({ passage, onBack, done, onDone }) {
 }
 
 // Grabarse: micrófono → audio local (no se sube a ninguna parte).
-function Recorder() {
-  const [state, setState] = useState("idle"); // idle | rec | done | error
-  const [url, setUrl] = useState(null);
-  const rec = useRef(null);
-  const supported = typeof window !== "undefined" && !!navigator.mediaDevices?.getUserMedia && typeof window.MediaRecorder === "function";
-
-  useEffect(() => () => {
-    if (url) URL.revokeObjectURL(url);
-    rec.current?.stream?.getTracks().forEach((t) => t.stop());
-  }, [url]);
-
-  if (!supported) return null;
-
-  const start = async () => {
-    try {
-      stopAll();
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const mr = new MediaRecorder(stream);
-      const chunks = [];
-      mr.ondataavailable = (e) => e.data.size && chunks.push(e.data);
-      mr.onstop = () => {
-        stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunks, { type: mr.mimeType || "audio/webm" });
-        setUrl((old) => {
-          if (old) URL.revokeObjectURL(old);
-          return URL.createObjectURL(blob);
-        });
-        setState("done");
-      };
-      rec.current = mr;
-      mr.start();
-      setState("rec");
-    } catch {
-      setState("error");
-    }
-  };
-  const finish = () => rec.current?.state === "recording" && rec.current.stop();
-
-  return (
-    <div className="shadow-rec">
-      <span className="note-tag">grábate</span>
-      <p className="shadow-rec-help">Lee el pasaje en voz alta y escúchate después. La grabación se queda en este dispositivo.</p>
-      <div className="shadow-rec-row">
-        {state === "rec" ? (
-          <button className="primary-btn rec-on" onClick={finish}>■ Terminar</button>
-        ) : (
-          <button className="ghost-btn" onClick={start}>● {state === "done" ? "Grabar otra vez" : "Grabar"}</button>
-        )}
-        {state === "done" && url && <audio controls src={url} className="shadow-audio" />}
-        {state === "error" && <span className="shadow-rec-err">No se pudo usar el micrófono (revisa el permiso).</span>}
-      </div>
-    </div>
-  );
-}
-
 // Una frase del karaoke: las palabras ya dichas se rellenan de tinta, la que
 // suena se ilumina y las siguientes esperan atenuadas. El avance (0–1) se
 // reparte por palabras según su longitud, con un pequeño extra en las pausas
